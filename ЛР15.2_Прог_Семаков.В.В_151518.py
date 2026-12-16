@@ -17,13 +17,13 @@ if system == "nt":
         if args.list:
             subprocess.run("tasklist")
         if args.run:
-            subprocess.run("start {args.run}")
+            subprocess.run(f"start {args.run}")
         if args.kill:
-            subprocess.run("taskkill /F /im {args.kill}")
+            subprocess.run(f"taskkill /F /im {args.kill}")
 else:
     if args.list:
         subprocess.run("ps")
     if args.run:
-        subprocess.run("systemctl enable {args.run}")
+        subprocess.run(f"systemctl enable {args.run}")
     if args.kill:
-        subprocess.run("systemctl disable {args.kill}")
+        subprocess.run(f"systemctl disable {args.kill}")

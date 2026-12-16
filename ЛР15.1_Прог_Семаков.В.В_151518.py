@@ -41,7 +41,7 @@ if args.fc:
             size_request = str(args.search)
             if args.search in i: #По подстроке
                 print(i)
-            elif args.search is end: #По разрешению(с точкой в начале!) === по подстроке(но вдруг py.pdf)
+            elif args.search == end: #По разрешению(с точкой в начале!) === по подстроке(но вдруг py.pdf)
                 print(i)
             elif date_request == date_answer: #По времени
                 print(i)

@@ -9,11 +9,11 @@ ip_last = lst_ips[1].split(".")
 # print(ip_first, ip_last, sep = "\n")
 def ip_pattern(IP, FLAG):
     for i in IP:
-        if 1 < int(i) < 255:
+        if 0 <= int(i) <= 255:
             FLAG = True
         else:
             FLAG = False
-        return FLAG
+    return FLAG
 
 flag = ip_pattern(ip_first, flag)
 flag = ip_pattern(ip_last, flag)
