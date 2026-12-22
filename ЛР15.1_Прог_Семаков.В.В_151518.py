@@ -21,7 +21,7 @@ if args.fc:
     if args.read: #Чтение файла
         with open(f"{os.getcwd()}\\{args.read}", "r") as r:
             read = r.read()
-        r.close
+        r.close()
         print(read)
     if args.replace: #Изменение файла
         with open(f"{os.getcwd()}\\{args.replace}", "w") as w:
