@@ -11,45 +11,73 @@ parser.add_argument("-s", "--search", type=str, help="Поиск файла")
 
 args = parser.parse_args()
 
+
 if args.fc:
-    if args.create: #Создание файла
-        with open(f"{os.getcwd()}\\{args.create}", "w") as w:
-            w.write(f"{args.fc}")
-        w.close()
-    if args.delete: #Удаление файла
-        os.remove(f"{os.getcwd()}\\{args.delete}")
-    if args.read: #Чтение файла
-        with open(f"{os.getcwd()}\\{args.read}", "r") as r:
-            read = r.read()
-        r.close()
-        print(read)
-    if args.replace: #Изменение файла
-        with open(f"{os.getcwd()}\\{args.replace}", "w") as w:
-            w.write(f"{args.fc}")
-        w.close()
-    if args.search: #Поиск файла
-        for i in os.listdir(f"{os.getcwd()}"):
-            end_pattern = re.findall(r"\.\w+$", i)
-            end = "".join(end_pattern)
-            # name = i.replace(end, "")
-            stat = os.stat(i)
-            date_stat = stat.st_mtime
-            date_answer = datetime.date.fromtimestamp(date_stat)
-            date_request = datetime.date.strptime(args.search, "%Y-%m-%d")
-            size_stat = stat.st_size
-            size_answer = str(size_stat) + "kb"
-            size_request = str(args.search)
-            if args.search in i: #По подстроке
+    cwd = os.getcwd()
+    if args.create:  # Создание файла
+        path = os.path.join(cwd, args.create)
+        if not os.path.exists(path):
+            with open(path, "w") as w:
+                w.write(f"{args.fc}")
+    if args.delete:  # Удаление файла
+        path = os.path.join(cwd, args.delete)
+        if os.path.isfile(path):
+            os.remove(path)
+    if args.read:  # Чтение файла
+        path = os.path.join(cwd, args.read)
+        if os.path.isfile(path):
+            with open(path, "r") as r:
+                read = r.read()
+            print(read)
+    if args.replace:  # Изменение файла
+        path = os.path.join(cwd, args.replace)
+        if os.path.isfile(path):
+            with open(path, "w") as w:
+                w.write(f"{args.fc}")
+
+    if args.search:  # Поиск файла
+        req = args.search
+
+
+        date_request = None
+
+        try:
+            date_request = datetime.datetime.strptime(req, "%Y-%m-%d").date()
+        except ValueError:
+            pass
+
+        # тип запроса
+        if req.endswith("kb") and req[:-2].isdigit():
+            kind = "size"
+        elif date_request is not None:
+            kind = "date"
+        elif req.startswith("."):
+            kind = "ext"
+        else:
+            kind = "substr"
+
+        found = False
+        for i in os.listdir(cwd):
+            full = os.path.join(cwd, i)
+            if not os.path.isfile(full):
+                continue
+            stat = os.stat(full)        
+            end = "".join(re.findall(r"\.\w+$", i))
+            date_answer = datetime.date.fromtimestamp(stat.st_mtime)
+            size_answer = str(stat.st_size // 1024) + "kb"
+
+            if kind == "substr" and req in i:
                 print(i)
-            elif args.search == end: #По разрешению(с точкой в начале!) === по подстроке(но вдруг py.pdf)
+                found = True
+            elif kind == "ext" and req == end:
                 print(i)
-            elif date_request == date_answer: #По времени
+                found = True
+            elif kind == "date" and date_request == date_answer:
                 print(i)
-            elif size_request == size_answer: #По размеру
+                found = True
+            elif kind == "size" and req == size_answer:
                 print(i)
-            else:
-                print("Формы поиска:\n-'часть имени'\n-'.(расширение)'\n-'(год)-(месяц)-(день)'\n-'(размер в килобайтах)kb'")
-                break
-                
-            
- 
+                found = True
+
+        if not found:
+            print("Формы поиска:\n-'часть имени'\n-'.(расширение)'\n-'(год)-(месяц)-(день)'\n-'(размер в килобайтах)kb'")

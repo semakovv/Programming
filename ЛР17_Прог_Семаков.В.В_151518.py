@@ -1,35 +1,63 @@
+import datetime as dt
+
 class Sensor():
     "detect noise"
-    def __init__(self, hertz):
-        self.hertz = hertz
-    def SetValue(self, set_hertz):
-        self.hertz = set_hertz
+    def __init__(self, number_flat):
+        self.flat = number_flat
+        self.set_hertz = 0
+    def SetValue(self, hertz):
+        self.set_hertz = hertz
+    def GetValue(self):
+        return self.set_hertz
 
 class Hub():
     "monitoring noise"
-    max_hertz_day = 45
-    max_hertz_night = 55
-    def __init__(self, get_hertz):
-        self.get_hertz = get_hertz
+    def __init__(self, number_flat):
+        self.flat = number_flat
+        self.set_hertz = 0
+        self.max_hertz_day = 45
+        self.max_hertz_night = 55
+        self.quietly = "Тихо..."
+        self.loudly = "Шумно!!!"
+    def SetValue(self, hertz):
+        self.set_hertz = hertz
     def GetValue(self):
-        return self.get_hertz
+        return self.set_hertz
+    def Monitoring(self):
+        if 7 <= dt.datetime.now().hour < 23:
+            if self.set_hertz > self.max_hertz_day:
+                return self.loudly
+            else:
+                return self.quietly
+        else:
+            if self.set_hertz > self.max_hertz_night:
+                return self.loudly
+            else:
+                return self.quietly
 
 class Actuator():
     "show noise"
-    def __init__(self, out_hertz):
-        self.out_hertz = out_hertz
-        self.quietly = "Тихо..."
-        self.loudly = "Шумно!!!"
-    def PrintValue(self):
-        print(self.out_hertz)
+    def __init__(self, number_flat):
+        self.flat = number_flat
+        self.warning = ""
+    def SetValue(self, warning):
+        self.warning = warning
+    def GetValue(self):
+        return self.warning
+    def PrintWarning(self):
+        print(self.warning)
+
 
 if __name__ == "__main__":
-    Sensor1 = Sensor(55)
-    Sensor1.SetValue(66)
-    print(Sensor1.hertz)
-    Hub1 = Hub(55)
-    print(Hub1.GetValue())
-    Actuator1 = Actuator(55)
-    Actuator1.PrintValue()
+    Sensor_1 = Sensor(1)
+    Sensor_1.SetValue(55)
+
+    Hub_1 = Hub(1)
+    Hub_1.SetValue(Sensor_1.GetValue())
+
+    Actuator_1 = Actuator(1)
+    Actuator_1.SetValue(Hub_1.Monitoring())
+    Actuator_1.PrintWarning()
+
 
 
