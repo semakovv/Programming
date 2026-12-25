@@ -1,0 +1,177 @@
+when 2026-12-25 03:30:23.853307: print Тихо... warning
+when 2026-12-25 03:31:56.118931: print Тихо... warning
+when 2026-12-25 03:32:23.412301: print  warning
+when 2026-12-25 03:32:23.450394: print Тихо... warning
+when 2026-12-25 03:32:23.474851: print  warning
+when 2026-12-25 03:32:23.477366: print  warning
+when 2026-12-25 03:32:23.491647: print Тихо... warning
+when 2026-12-25 03:32:23.562544: print  warning
+when 2026-12-25 03:32:23.562544: print  warning
+when 2026-12-25 03:32:23.414482: print  warning
+when 2026-12-25 03:32:23.696067: print Тихо... warning
+when 2026-12-25 03:32:56.791404: print  warning
+when 2026-12-25 03:32:56.851647: print Тихо... warning
+when 2026-12-25 03:32:56.889061: print  warning
+when 2026-12-25 03:32:56.892640: print  warning
+when 2026-12-25 03:32:56.908253: print Тихо... warning
+when 2026-12-25 03:32:56.929688: print  warning
+when 2026-12-25 03:32:56.929688: print  warning
+when 2026-12-25 03:32:56.795680: print  warning
+when 2026-12-25 03:32:57.077877: print Тихо... warning
+when 2026-12-25 03:33:23.279355: print  warning
+when 2026-12-25 03:33:23.344586: print Тихо... warning
+when 2026-12-25 03:33:23.288577: print  warning
+when 2026-12-25 03:33:23.372493: print  warning
+when 2026-12-25 03:33:23.385876: print  warning
+when 2026-12-25 03:33:23.403409: print Тихо... warning
+when 2026-12-25 03:33:23.424632: print  warning
+when 2026-12-25 03:33:23.424632: print  warning
+when 2026-12-25 03:33:23.584672: print Тихо... warning
+when 2026-12-25 04:54:48.705760: print Шумно!!! warning
+when 2026-12-25 04:55:08.026263: print Тихо... warning
+when 2026-12-25 05:44:19.534763: print Шумно!!! warning
+when 2026-12-25 05:45:36.860478: print Шумно!!! warning
+when 2026-12-25 06:03:59.253408: print  warning
+when 2026-12-25 06:03:59.254833: print  warning
+when 2026-12-25 06:03:59.250800: print  warning
+when 2026-12-25 06:03:59.231461: print  warning
+when 2026-12-25 06:03:59.240296: print  warning
+when 2026-12-25 06:03:59.242028: print  warning
+when 2026-12-25 06:03:59.243752: print  warning
+when 2026-12-25 06:03:59.248909: print  warning
+when 2026-12-25 06:04:04.743393: print Шумно!!! warning
+when 2026-12-25 06:04:27.741287: print Шумно!!! warning
+when 2026-12-25 06:05:33.421863: print Шумно!!! warning
+when 2026-12-25 06:06:39.607511: print Шумно!!! warning
+when 2026-12-25 06:08:07.583409: print Шумно!!! warning
+when 2026-12-25 06:18:09.706298: print Тихо... warning
+when 2026-12-25 06:18:09.651997: print  warning
+when 2026-12-25 06:18:10.400948: print  warning
+when 2026-12-25 06:18:10.451607: print  warning
+when 2026-12-25 06:18:10.652716: print Тихо... warning
+when 2026-12-25 06:18:11.380779: print  warning
+when 2026-12-25 06:18:09.645334: print  warning
+when 2026-12-25 06:18:09.648383: print  warning
+when 2026-12-25 06:18:11.289987: print  warning
+when 2026-12-25 06:20:01.294605: print  warning
+when 2026-12-25 06:20:01.465314: print Тихо... warning
+when 2026-12-25 06:20:01.368488: print  warning
+when 2026-12-25 06:20:01.501905: print  warning
+when 2026-12-25 06:20:01.525009: print  warning
+when 2026-12-25 06:20:01.548873: print Тихо... warning
+when 2026-12-25 06:20:01.596157: print  warning
+when 2026-12-25 06:20:01.596157: print  warning
+when 2026-12-25 06:20:01.339297: print  warning
+when 2026-12-25 06:20:01.797468: print Тихо... warning
+when 2026-12-25 06:20:44.515329: print Шумно!!! warning
+when 2026-12-25 06:20:59.344528: print  warning
+when 2026-12-25 06:20:59.412143: print Тихо... warning
+when 2026-12-25 06:20:59.360591: print  warning
+when 2026-12-25 06:20:59.442435: print  warning
+when 2026-12-25 06:20:59.449788: print  warning
+when 2026-12-25 06:20:59.464103: print Тихо... warning
+when 2026-12-25 06:20:59.489988: print  warning
+when 2026-12-25 06:20:59.489988: print  warning
+when 2026-12-25 06:20:59.349864: print  warning
+when 2026-12-25 06:20:59.624187: print Тихо... warning
+when 2026-12-25 06:22:04.990474: print  warning
+when 2026-12-25 06:22:05.088071: print Тихо... warning
+when 2026-12-25 06:22:05.018224: print  warning
+when 2026-12-25 06:22:05.120015: print  warning
+when 2026-12-25 06:22:05.128516: print  warning
+when 2026-12-25 06:22:05.152457: print Тихо... warning
+when 2026-12-25 06:22:05.219797: print  warning
+when 2026-12-25 06:22:05.219797: print  warning
+when 2026-12-25 06:22:05.000566: print  warning
+when 2026-12-25 06:22:05.477154: print Тихо... warning
+when 2026-12-25 06:24:10.382921: print Шумно!!! warning
+when 2026-12-25 06:25:19.256679: print  warning
+when 2026-12-25 06:25:19.262547: print  warning
+when 2026-12-25 06:25:19.351263: print Тихо... warning
+when 2026-12-25 06:25:19.273137: print  warning
+when 2026-12-25 06:25:19.381834: print  warning
+when 2026-12-25 06:25:19.390663: print  warning
+when 2026-12-25 06:25:19.406715: print Тихо... warning
+when 2026-12-25 06:25:19.441094: print  warning
+when 2026-12-25 06:25:19.441094: print  warning
+when 2026-12-25 06:25:19.616207: print Тихо... warning
+when 2026-12-25 06:26:44.028540: print  warning
+when 2026-12-25 06:26:44.034805: print  warning
+when 2026-12-25 06:26:44.144663: print Тихо... warning
+when 2026-12-25 06:26:44.058021: print  warning
+when 2026-12-25 06:26:44.196854: print  warning
+when 2026-12-25 06:26:44.276286: print  warning
+when 2026-12-25 06:26:44.301340: print Тихо... warning
+when 2026-12-25 06:26:44.412299: print  warning
+when 2026-12-25 06:26:44.412299: print  warning
+when 2026-12-25 06:26:44.567691: print Тихо... warning
+when 2026-12-25 06:29:08.337184: print  warning
+when 2026-12-25 06:29:08.415670: print Тихо... warning
+when 2026-12-25 06:29:08.359857: print  warning
+when 2026-12-25 06:29:08.445742: print  warning
+when 2026-12-25 06:29:08.456983: print  warning
+when 2026-12-25 06:29:08.479065: print Тихо... warning
+when 2026-12-25 06:29:08.496962: print  warning
+when 2026-12-25 06:29:08.496962: print  warning
+when 2026-12-25 06:29:08.355757: print  warning
+when 2026-12-25 06:29:08.645709: print Тихо... warning
+when 2026-12-25 06:33:52.245747: print  warning
+when 2026-12-25 06:33:52.338913: print Тихо... warning
+when 2026-12-25 06:33:52.256858: print  warning
+when 2026-12-25 06:33:52.383291: print  warning
+when 2026-12-25 06:33:52.396050: print  warning
+when 2026-12-25 06:33:52.413533: print Тихо... warning
+when 2026-12-25 06:33:52.473174: print  warning
+when 2026-12-25 06:33:52.473174: print  warning
+when 2026-12-25 06:33:52.252243: print  warning
+when 2026-12-25 06:33:52.660994: print Тихо... warning
+when 2026-12-25 06:34:24.348747: print  warning
+when 2026-12-25 06:34:24.478338: print Тихо... warning
+when 2026-12-25 06:34:24.369958: print  warning
+when 2026-12-25 06:34:24.543425: print  warning
+when 2026-12-25 06:34:24.578890: print  warning
+when 2026-12-25 06:34:24.639641: print Тихо... warning
+when 2026-12-25 06:34:24.707401: print  warning
+when 2026-12-25 06:34:24.707401: print  warning
+when 2026-12-25 06:34:24.357505: print  warning
+when 2026-12-25 06:34:24.898464: print Тихо... warning
+when 2026-12-25 06:34:35.883073: print  warning
+when 2026-12-25 06:34:35.951368: print Тихо... warning
+when 2026-12-25 06:34:35.893717: print  warning
+when 2026-12-25 06:34:35.986080: print  warning
+when 2026-12-25 06:34:35.997416: print  warning
+when 2026-12-25 06:34:36.018383: print Тихо... warning
+when 2026-12-25 06:34:36.052662: print  warning
+when 2026-12-25 06:34:36.052662: print  warning
+when 2026-12-25 06:34:35.887591: print  warning
+when 2026-12-25 06:34:36.260912: print Тихо... warning
+when 2026-12-25 06:35:07.399590: print  warning
+when 2026-12-25 06:35:07.410899: print  warning
+when 2026-12-25 06:35:07.512234: print Тихо... warning
+when 2026-12-25 06:35:07.430060: print  warning
+when 2026-12-25 06:35:07.537746: print  warning
+when 2026-12-25 06:35:07.551977: print  warning
+when 2026-12-25 06:35:07.569486: print Тихо... warning
+when 2026-12-25 06:35:07.588493: print  warning
+when 2026-12-25 06:35:07.588493: print  warning
+when 2026-12-25 06:35:07.729547: print Тихо... warning
+when 2026-12-25 06:37:11.600860: print  warning
+when 2026-12-25 06:37:11.633511: print  warning
+when 2026-12-25 06:37:11.861313: print Тихо... warning
+when 2026-12-25 06:37:11.700406: print  warning
+when 2026-12-25 06:37:12.167915: print  warning
+when 2026-12-25 06:37:12.204360: print  warning
+when 2026-12-25 06:37:12.252919: print Тихо... warning
+when 2026-12-25 06:37:12.301854: print  warning
+when 2026-12-25 06:37:12.301854: print  warning
+when 2026-12-25 06:37:12.486526: print Тихо... warning
+when 2026-12-25 06:39:32.596205: print  warning
+when 2026-12-25 06:39:32.638443: print  warning
+when 2026-12-25 06:39:32.757238: print Тихо... warning
+when 2026-12-25 06:39:32.667414: print  warning
+when 2026-12-25 06:39:32.790660: print  warning
+when 2026-12-25 06:39:32.816652: print  warning
+when 2026-12-25 06:39:32.837142: print Тихо... warning
+when 2026-12-25 06:39:32.850624: print  warning
+when 2026-12-25 06:39:32.850624: print  warning
+when 2026-12-25 06:39:33.001924: print Тихо... warning

@@ -1,0 +1,210 @@
+from datetime import datetime as dt
+import pickle
+
+_next = 0
+
+def _next_number_for_node():
+    global _next
+    _next += 1
+    return _next
+
+class Sensor():
+    "detect noise"
+
+    def __init__(self, number_flat = 0):
+        self.id = _next_number_for_node()
+        self.flat = number_flat
+        self.save = 0
+        self.set_decibels = 0
+        self.operation = "detected"
+        self.when = dt.today()
+        self.queue = []
+
+    def __del__(self):
+        with open('detect_log.txt', 'a') as f:
+            f.write(f'when {self.when}: {self.operation} {self.set_decibels} decibels\n')
+
+    def __str__(self):
+        return f'sensor detected {self.set_decibels} decibels'
+    
+    def SetValue(self, decibels):
+        self.save = self.set_decibels
+        self.set_decibels = decibels
+        self.queue.append(NoiseMonitoring(self.save, decibels, self.operation))
+
+    def GetValue(self):
+        return self.set_decibels
+    
+    def GetTransaction(self):
+        for i in range(len(self.queue)):
+            item = self.queue.pop(0)
+            print(f'when {item.when}: {item.operation} {item.new_value}, was {item.old_value} decibels')
+
+    @staticmethod
+    def Serialize(sensor):
+        with open('sensors.pkl', 'wb') as f:
+            pickle.dump(sensor, f)
+
+    @staticmethod
+    def Deserialize():
+        with open('sensors.pkl', 'rb') as f:
+            sensor = pickle.load(f)
+        return sensor
+
+class Hub():
+    "monitoring noise"
+
+    def __init__(self, number_flat = 0):
+        self.id = _next_number_for_node()
+        self.flat = number_flat
+        self.save = 0
+        self.set_decibels = 0
+        self.operation = "got"
+        self.max_decibels_day = 40
+        self.max_decibels_night = 30 
+        self.quietly = "Тихо..."
+        self.loudly = "Шумно!!!"
+        self.when = dt.today()
+        self.queue = []
+
+    def __del__(self):
+        with open('monitoring_log.txt', 'a') as f:
+            f.write(f'when {self.when}: {self.operation} {self.set_decibels} decibels\n')
+
+    def __str__(self):
+        return f'hub got {self.set_decibels} decibels'
+    
+    def SetValue(self, decibels):
+        self.save = self.set_decibels
+        self.set_decibels = decibels
+        self.queue.append(NoiseMonitoring(self.save, decibels, self.operation))
+
+    def GetValue(self):
+        return self.set_decibels
+    
+    def Monitoring(self):
+        if 7 <= dt.now().hour < 23:
+            if self.set_decibels > self.max_decibels_day:
+                return self.loudly
+            else:
+                return self.quietly
+        else:
+            if self.set_decibels > self.max_decibels_night:
+                return self.loudly
+            else:
+                return self.quietly
+            
+    def GetTransaction(self):
+        for i in range(len(self.queue)):
+            item = self.queue.pop(0)
+            print(f'when {item.when}: {item.operation} {item.new_value} decibels, was {item.old_value} decibels')
+    
+    @staticmethod
+    def Serialize(hub):
+        with open('hubs.pkl', 'wb') as f:
+            pickle.dump(hub, f)
+
+    @staticmethod
+    def Deserialize():
+        with open('hubs.pkl', 'rb') as f:
+            hub = pickle.load(f)
+        return hub
+
+class Actuator():
+    "show noise"
+
+    def __init__(self, number_flat = 0):
+        self.id = _next_number_for_node()
+        self.flat = number_flat
+        self.operation = "print"
+        self.save = ""
+        self.warning = ""
+        self.when = dt.today()
+        self.queue = []
+
+    def __del__(self):
+        with open('out_log.txt', 'a', encoding="utf-8") as f:
+            f.write(f'when {self.when}: {self.operation} {self.warning} warning\n')
+
+    def __str__(self):
+        return f'actuator print {self.warning} warning'
+    
+    def SetValue(self, warning):
+        self.save = self.warning
+        self.warning = warning
+        self.queue.append(NoiseMonitoring(self.save, warning, self.operation))
+
+    def GetValue(self):
+        return self.warning
+    
+    def PrintWarning(self):
+        print(self.warning)
+
+    def GetTransaction(self):
+        for i in range(len(self.queue)):
+            item = self.queue.pop(0)
+            print(f'when {item.when}: {item.operation} {item.new_value}, was {item.old_value} warning')
+
+    @staticmethod
+    def Serialize(actuator):
+        with open('actuators.pkl', 'wb') as f:
+            pickle.dump(actuator, f)
+
+    @staticmethod
+    def Deserialize():
+        with open('actuators.pkl', 'rb') as f:
+            actuator = pickle.load(f)
+        return actuator
+
+class NoiseMonitoring():
+
+    def __init__(self, old_value, new_value, operation):
+        self.when = dt.today()
+        self.old_value = old_value
+        self.new_value = new_value
+        self.operation = operation
+
+    def __del__(self):
+        with open('log.txt', 'a', encoding="utf-8") as f:
+            f.write(f'when {self.when} : {self.operation} {self.old_value} old value and {self.new_value} new value\n')
+
+    def __str__(self):
+        return f'monitor log {self.new_value} value'
+
+    @staticmethod
+    def Serialize(monitor):
+        with open('NoiseMonitoring.pkl', 'wb') as f:
+            pickle.dump(monitor, f)
+
+    @staticmethod
+    def Deserialize():
+        with open('NoiseMonitoring.pkl', 'rb') as f:
+            monitor = pickle.load(f)
+        return monitor
+
+
+if __name__ == "__main__":
+    Sensor_1 = Sensor(1)
+    Sensor_1.SetValue(55)
+    Sensor_1.GetTransaction()
+    Sensor.Serialize(Sensor_1)
+    print(Sensor.Deserialize())
+
+    Hub_1 = Hub(1)
+    Hub_1.SetValue(Sensor_1.GetValue())
+    Hub_1.GetTransaction()
+    Hub.Serialize(Hub_1)
+    print(Hub.Deserialize())
+
+    Actuator_1 = Actuator(1)
+    Actuator_1.SetValue(Hub_1.Monitoring())
+    Actuator_1.PrintWarning()
+    Actuator_1.GetTransaction()
+    Actuator.Serialize(Actuator_1)
+    print(Actuator.Deserialize())
+
+
+
+
+
+

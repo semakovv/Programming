@@ -4,33 +4,33 @@ class Sensor():
     "detect noise"
     def __init__(self, number_flat):
         self.flat = number_flat
-        self.set_hertz = 0
-    def SetValue(self, hertz):
-        self.set_hertz = hertz
+        self.set_decibels = 0
+    def SetValue(self, decibels):
+        self.set_decibels = decibels
     def GetValue(self):
-        return self.set_hertz
+        return self.set_decibels
 
 class Hub():
     "monitoring noise"
     def __init__(self, number_flat):
         self.flat = number_flat
-        self.set_hertz = 0
-        self.max_hertz_day = 45
-        self.max_hertz_night = 55
+        self.set_decibels = 0
+        self.max_decibels_day = 40
+        self.max_decibels_night = 30
         self.quietly = "Тихо..."
         self.loudly = "Шумно!!!"
-    def SetValue(self, hertz):
-        self.set_hertz = hertz
+    def SetValue(self, decibels):
+        self.set_decibels = decibels
     def GetValue(self):
-        return self.set_hertz
+        return self.set_decibels
     def Monitoring(self):
         if 7 <= dt.datetime.now().hour < 23:
-            if self.set_hertz > self.max_hertz_day:
+            if self.set_decibels > self.max_decibels_day:
                 return self.loudly
             else:
                 return self.quietly
         else:
-            if self.set_hertz > self.max_hertz_night:
+            if self.set_decibels > self.max_decibels_night:
                 return self.loudly
             else:
                 return self.quietly

@@ -11,20 +11,20 @@ class TestLab(unittest.TestCase):
     def test_default_constructor(self):
 
         self.assertEqual(self.sensor.flat, 0)
-        self.assertEqual(self.sensor.set_hertz, 0)
+        self.assertEqual(self.sensor.set_decibels, 0)
 
         self.assertEqual(self.hub.flat, 0)
-        self.assertEqual(self.hub.set_hertz, 0)
+        self.assertEqual(self.hub.set_decibels, 0)
 
         self.assertEqual(self.actuator.flat, 0)
         self.assertEqual(self.actuator.warning, "")
 
     def test_str(self):
         self.sensor.SetValue(55)
-        self.assertEqual(str(self.sensor), "sensor detected 55 hertz")
+        self.assertEqual(str(self.sensor), "sensor detected 55 decibels")
 
         self.hub.SetValue(55)
-        self.assertEqual(str(self.hub), "hub got 55 hertz")
+        self.assertEqual(str(self.hub), "hub got 55 decibels")
 
         self.actuator.SetValue("Тихо...")
         self.assertEqual(str(self.actuator), "actuator print Тихо... warning")

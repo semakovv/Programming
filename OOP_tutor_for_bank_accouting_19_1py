@@ -1,0 +1,91 @@
+from datetime import date
+import pickle
+
+
+_next = 0
+def _next_number():
+    global _next
+    _next += 1
+    return _next
+
+class BankAccount(object):
+    def __init__(self, balance = 0):
+        self.number = _next_number()
+        self.balance = balance
+        self.queue = []
+    def __str__(self):
+        return 'number: {0}, balance: {1}'.format(self.number, self.balance)
+    def deposit(self, amount):
+        self.balance += amount
+        self.queue.append(BankTransaction(amount))
+    def withdraw(self, amount):
+        self.balance -= amount
+        self.queue.append(BankTransaction(amount))
+    def transfer_from(self, account, amount):
+        account.withdraw(amount)
+        self.deposit(amount)
+    def test_deposit(account):
+        print(account)
+        amount = int(input('enter amount to deposit on number{0}:'.format(account.number)))
+        account.deposit(amount)
+        print(account)
+    def test_withdraw(account):
+            print(account)
+            amount = int(input('enter amount from withdraw on number{0}:'.format(account.number)))
+            account.withdraw(amount)
+            print(account)
+    def get_transaction(self):
+        for i in range(len(self.queue)):
+            item = self.queue.pop(0)
+            print('when {0} : amount {1}'.format(item.when, item.amount))
+    @classmethod
+    def create_bank_account(cls, value):
+        return cls
+
+class BankTransaction(object):
+    def __init__(self, amount):
+        self.when = date.today()
+        self.amount = amount
+    def __del__(self):
+        with open('transaction.txt', 'a') as f:
+            f.write('when {0} : amount {1} \n'.format(self.when, self.amount))
+        f.closed
+
+class PersistenceAccount(object):
+    @staticmethod
+    def serialize(account):
+        with open('bank_account.pkl', 'wb') as f:
+            pickle.dump(account, f)
+        f.closed
+    @staticmethod
+    def deserialize():
+        with open('bank_account.pkl', 'rb') as f:
+            account = pickle.load(f)
+        f.closed
+        return account
+
+
+if __name__ == '__main__':
+    ba1 = BankAccount(100)
+    ba2 = BankAccount(100)
+    print(ba1)
+    print(ba2)
+
+    ba1.transfer_from(ba2, 50)
+    print(ba1)
+    print(ba2)
+
+    ba = BankAccount(100)
+    BankAccount.test_deposit(ba)
+    BankAccount.test_withdraw(ba)
+
+    ba.date = date.today()
+    print(ba.date)
+
+    ba.get_transaction()
+    PersistenceAccount.serialize(ba)
+    print(PersistenceAccount.deserialize())
+
+    ba_123 = BankAccount.create_bank_account(50)
+    print(ba_123)
+
