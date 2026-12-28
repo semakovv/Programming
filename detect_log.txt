@@ -208,3 +208,21 @@ when 2026-12-25 06:39:32.837116: detected 55 decibels
 when 2026-12-25 06:39:32.850595: detected 0 decibels
 when 2026-12-25 06:39:32.850595: detected 0 decibels
 when 2026-12-25 06:39:33.001855: detected 55 decibels
+when 2026-12-28 21:08:08.007070: detected 55 decibels
+when 2026-12-28 21:27:30.018552: detected 55 decibels
+when 2026-12-28 21:44:31.215217: detected 55 decibels
+when 2026-12-28 21:46:10.151594: detected 55 decibels
+when 2026-12-28 21:47:03.151872: detected 55 decibels
+when 2026-12-28 22:00:17.533231: detected 0 decibels
+when 2026-12-28 22:00:36.060535: detected 0 decibels
+when 2026-12-28 22:01:28.021831: detected 0 decibels
+when 2026-12-28 22:02:19.280524: detected 0 decibels
+when 2026-12-28 22:07:08.199441: detected 0 decibels
+when 2026-12-28 22:08:11.819173: detected 0 decibels
+when 2026-12-28 22:12:59.297229: detected 0 decibels
+when 2026-12-28 22:16:09.528830: detected 0 decibels
+when 2026-12-28 22:16:23.499944: detected 0 decibels
+when 2026-12-28 22:16:49.260225: detected 0 decibels
+when 2026-12-28 22:17:01.986935: detected 0 decibels
+when 2026-12-28 22:19:39.246817: detected 0 decibels
+when <__main__.CheckingDate object at 0x000001E386AC42D0>: detected 0 decibels

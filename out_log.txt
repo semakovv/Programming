@@ -175,3 +175,17 @@ when 2026-12-25 06:39:32.837142: print Тихо... warning
 when 2026-12-25 06:39:32.850624: print  warning
 when 2026-12-25 06:39:32.850624: print  warning
 when 2026-12-25 06:39:33.001924: print Тихо... warning
+when 2026-12-28 21:08:08.054723: print Шумно!!! warning
+when 2026-12-28 21:27:30.060395: print Шумно!!! warning
+when 2026-12-28 21:44:31.465463: print Шумно!!! warning
+when 2026-12-28 21:46:10.276901: print Шумно!!! warning
+when 2026-12-28 21:47:03.745516: print Шумно!!! warning
+when 2026-12-28 22:00:17.737959: print Тихо... warning
+when 2026-12-28 22:00:36.142658: print Тихо... warning
+when 2026-12-28 22:01:28.102109: print Тихо... warning
+when 2026-12-28 22:02:19.362316: print Тихо... warning
+when 2026-12-28 22:07:08.527838: print Тихо... warning
+when 2026-12-28 22:08:11.979674: print Тихо... warning
+when 2026-12-28 22:12:59.804757: print Тихо... warning
+when 2026-12-28 22:16:09.599718: print Тихо... warning
+when 2026-12-28 22:16:23.573185: print Тихо... warning

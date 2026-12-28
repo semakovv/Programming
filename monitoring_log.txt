@@ -360,3 +360,17 @@ when 2026-12-25 06:39:32.850644: got 0 decibels
 when 2026-12-25 06:39:33.001913: got 55 decibels
 when 2026-12-25 06:39:33.001936: got 0 decibels
 when 2026-12-25 06:39:33.001951: got 0 decibels
+when 2026-12-28 21:08:08.029104: got 55 decibels
+when 2026-12-28 21:27:30.035232: got 55 decibels
+when 2026-12-28 21:44:31.413017: got 55 decibels
+when 2026-12-28 21:46:10.185835: <bound method Hub.operation of <__main__.Hub object at 0x000001D8EEE04410>> 55 decibels
+when 2026-12-28 21:47:03.189040: <bound method Hub.operation of <__main__.Hub object at 0x00000251E38A4410>> 55 decibels
+when 2026-12-28 22:00:17.586674: <bound method Hub.operation of <__main__.Hub object at 0x000002A8CA26C2D0>> 0 decibels
+when 2026-12-28 22:00:36.097167: <bound method Hub.operation of <__main__.Hub object at 0x0000020C45C3C2D0>> 0 decibels
+when 2026-12-28 22:01:28.056588: <bound method Hub.operation of <__main__.Hub object at 0x000002A5633902D0>> 0 decibels
+when 2026-12-28 22:02:19.310291: <bound method Hub.operation of <__main__.Hub object at 0x000002B2649D42D0>> 0 decibels
+when 2026-12-28 22:07:08.232438: <bound method Hub.operation of <__main__.Hub object at 0x0000022E444342D0>> 0 decibels
+when 2026-12-28 22:08:11.919320: <bound method Hub.operation of <__main__.Hub object at 0x0000020BA92E42D0>> 0 decibels
+when 2026-12-28 22:12:59.410858: <bound method Hub.operation of <__main__.Hub object at 0x000001AC462B42D0>> 0 decibels
+when 2026-12-28 22:16:09.550712: <bound method Hub.operation of <__main__.Hub object at 0x000002AAE71042D0>> 0 decibels
+when 2026-12-28 22:16:23.524829: <bound method Hub.operation of <__main__.Hub object at 0x000001A70C6042D0>> 0 decibels

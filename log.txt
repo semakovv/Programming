@@ -177,3 +177,49 @@ when 2026-12-25 06:39:32.839830 : print  old value and Тихо... new value
 when 2026-12-25 06:39:33.001983 : detected 0 old value and 55 new value
 when 2026-12-25 06:39:33.002007 : got 0 old value and 55 new value
 when 2026-12-25 06:39:33.002026 : print  old value and Тихо... new value
+when 2026-12-28 21:08:08.007097 : detected 0 old value and 55 new value
+when 2026-12-28 21:08:08.029120 : got 0 old value and 55 new value
+when 2026-12-28 21:08:08.054754 : print  old value and Шумно!!! new value
+when 2026-12-28 21:27:30.018582 : detected 0 old value and 55 new value
+when 2026-12-28 21:27:30.035249 : got 0 old value and 55 new value
+when 2026-12-28 21:27:30.060428 : print  old value and Шумно!!! new value
+when 2026-12-28 21:44:31.215259 : detected 0 old value and 55 new value
+when 2026-12-28 21:44:31.413033 : got 0 old value and 55 new value
+when 2026-12-28 21:44:31.465499 : print  old value and Шумно!!! new value
+when 2026-12-28 21:46:10.151651 : detected 0 old value and 55 new value
+when 2026-12-28 21:46:10.276939 : print  old value and Шумно!!! new value
+when 2026-12-28 21:46:10.185854 : <bound method Hub.operation of <__main__.Hub object at 0x000001D8EEE04410>> 0 old value and 55 new value
+when 2026-12-28 21:47:03.151954 : detected 0 old value and 55 new value
+when 2026-12-28 21:47:03.745552 : print  old value and Шумно!!! new value
+when 2026-12-28 21:47:03.194061 : <bound method Hub.operation of <__main__.Hub object at 0x00000251E38A4410>> 0 old value and 55 new value
+when 2026-12-28 22:00:17.533270 : detected 0 old value and 55 new value
+when 2026-12-28 22:00:17.738009 : print  old value and Тихо... new value
+when 2026-12-28 22:00:17.586688 : <bound method Hub.operation of <__main__.Hub object at 0x000002A8CA26C2D0>> 0 old value and 0 new value
+when 2026-12-28 22:00:36.060582 : detected 0 old value and 55 new value
+when 2026-12-28 22:00:36.142692 : print  old value and Тихо... new value
+when 2026-12-28 22:00:36.097184 : <bound method Hub.operation of <__main__.Hub object at 0x0000020C45C3C2D0>> 0 old value and 0 new value
+when 2026-12-28 22:01:28.021871 : detected 0 old value and 55 new value
+when 2026-12-28 22:01:28.102148 : print  old value and Тихо... new value
+when 2026-12-28 22:01:28.056625 : <bound method Hub.operation of <__main__.Hub object at 0x000002A5633902D0>> 0 old value and 0 new value
+when 2026-12-28 22:02:19.280555 : detected 0 old value and 55 new value
+when 2026-12-28 22:02:19.362353 : print  old value and Тихо... new value
+when 2026-12-28 22:02:19.310310 : <bound method Hub.operation of <__main__.Hub object at 0x000002B2649D42D0>> 0 old value and 0 new value
+when 2026-12-28 22:07:08.199495 : detected 0 old value and 55 new value
+when 2026-12-28 22:07:08.527916 : print  old value and Тихо... new value
+when 2026-12-28 22:07:08.232458 : <bound method Hub.operation of <__main__.Hub object at 0x0000022E444342D0>> 0 old value and 0 new value
+when 2026-12-28 22:08:11.819212 : detected 0 old value and 55 new value
+when 2026-12-28 22:08:11.979722 : print  old value and Тихо... new value
+when 2026-12-28 22:08:11.919340 : <bound method Hub.operation of <__main__.Hub object at 0x0000020BA92E42D0>> 0 old value and 0 new value
+when 2026-12-28 22:12:59.297281 : detected 0 old value and 55 new value
+when 2026-12-28 22:12:59.804815 : print  old value and Тихо... new value
+when 2026-12-28 22:12:59.410882 : <bound method Hub.operation of <__main__.Hub object at 0x000001AC462B42D0>> 0 old value and 0 new value
+when 2026-12-28 22:16:09.528862 : detected 0 old value and 55 new value
+when 2026-12-28 22:16:09.599808 : print  old value and Тихо... new value
+when 2026-12-28 22:16:09.550730 : <bound method Hub.operation of <__main__.Hub object at 0x000002AAE71042D0>> 0 old value and 0 new value
+when 2026-12-28 22:16:23.499983 : detected 0 old value and 55 new value
+when 2026-12-28 22:16:23.573247 : print  old value and Тихо... new value
+when 2026-12-28 22:16:23.524854 : <bound method Hub.operation of <__main__.Hub object at 0x000001A70C6042D0>> 0 old value and 0 new value
+when 2026-12-28 22:16:49.260257 : detected 0 old value and 55 new value
+when 2026-12-28 22:17:01.986981 : detected 0 old value and 5dssdb new value
+when 2026-12-28 22:19:39.246848 : detected 0 old value and 5dssdb new value
+when 2026-12-28 22:26:09.873749 : detected 0 old value and 5dssdb new value

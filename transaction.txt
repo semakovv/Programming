@@ -4,3 +4,5 @@ when 2026-12-24 : amount 100
 when 2026-12-24 : amount 50 
 when 2026-12-24 : amount 100 
 when 2026-12-24 : amount 50 
+when 2026-12-28 : amount 50 
+when 2026-12-28 : amount 100 

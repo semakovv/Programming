@@ -36,8 +36,7 @@ class Sensor():
         return self.set_decibels
     
     def GetTransaction(self):
-        for i in range(len(self.queue)):
-            item = self.queue.pop(0)
+        for item in self.queue:
             print(f'when {item.when}: {item.operation} {item.new_value}, was {item.old_value} decibels')
 
     @staticmethod
@@ -64,6 +63,8 @@ class Hub():
         self.max_decibels_night = 30
         self.quietly = "Тихо..."
         self.loudly = "Шумно!!!"
+        self.quiet_hours = 0
+        self.loud_hours = 0
         self.when = dt.today()
         self.queue = []
 
@@ -85,18 +86,25 @@ class Hub():
     def Monitoring(self):
         if 7 <= dt.now().hour < 23:
             if self.set_decibels > self.max_decibels_day:
+                self.loud_hours += 1
                 return self.loudly
             else:
+                self.quiet_hours += 1
                 return self.quietly
         else:
             if self.set_decibels > self.max_decibels_night:
+                self.loud_hours += 1
                 return self.loudly
             else:
+                self.quiet_hours += 1
                 return self.quietly
             
+    def Stats(self):
+        return {"quiet": self.quiet_hours, "loud": self.loud_hours}
+            
+            
     def GetTransaction(self):
-        for i in range(len(self.queue)):
-            item = self.queue.pop(0)
+        for item in self.queue:
             print(f'when {item.when}: {item.operation} {item.new_value} decibels, was {item.old_value} decibels')
     
     @staticmethod
@@ -141,8 +149,7 @@ class Actuator():
         print(self.warning)
 
     def GetTransaction(self):
-        for i in range(len(self.queue)):
-            item = self.queue.pop(0)
+        for item in self.queue:
             print(f'when {item.when}: {item.operation} {item.new_value}, was {item.old_value} warning')
 
     @staticmethod
