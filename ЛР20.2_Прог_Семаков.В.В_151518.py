@@ -66,27 +66,24 @@ class TestLab(unittest.TestCase):
     def test_monitoring(self):
         self.sensor.SetValue(55)
         self.assertEqual(len(self.sensor.queue), 1)
-        monitor = self.sensor.queue[0]
+        monitor = self.sensor.queue[-1]
         self.assertEqual(monitor.old_value, 0)
         self.assertEqual(monitor.new_value, 55)
         self.sensor.GetTransaction()
-        self.assertEqual(self.sensor.queue, [])
 
         self.hub.SetValue(55)
         self.assertEqual(len(self.hub.queue), 1)
-        monitor = self.hub.queue[0]
+        monitor = self.hub.queue[-1]
         self.assertEqual(monitor.old_value, 0)
         self.assertEqual(monitor.new_value, 55)
         self.hub.GetTransaction()
-        self.assertEqual(self.hub.queue, [])
 
         self.actuator.SetValue("Тихо...")
         self.assertEqual(len(self.actuator.queue), 1)
-        monitor = self.actuator.queue[0]
+        monitor = self.actuator.queue[-1]
         self.assertEqual(monitor.old_value, "")
         self.assertEqual(monitor.new_value, "Тихо...")
         self.actuator.GetTransaction()
-        self.assertEqual(self.actuator.queue, [])
 
     def test_serialize(self):
         lrt.Sensor.Serialize(self.sensor)

@@ -226,3 +226,889 @@ when 2026-12-28 22:16:49.260225: detected 0 decibels
 when 2026-12-28 22:17:01.986935: detected 0 decibels
 when 2026-12-28 22:19:39.246817: detected 0 decibels
 when <__main__.CheckingDate object at 0x000001E386AC42D0>: detected 0 decibels
+when <__main__.CheckingDate object at 0x000001AB13A042D0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A594CD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A59C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A595310>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A51DAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A51DD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A569910>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A4D33E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A4D27B0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A46F150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A46E0B0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A50ED50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A598830>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A4A3E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001425A50E950>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F130F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F13C180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F131590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F0BDAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F0BDD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F109A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F0733E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F0727B0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2EFF3230>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2EFF2190>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F0AB550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F134980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F13C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001FF2F0AB150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609CB0F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609CBC180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609CB1590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609C3DAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609C3DD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609C89A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609BF33E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609BF27B0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609B73230>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609B72190>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609C2B550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609CB4980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609CBC050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001A609C2B150>: detected 0 decibels
+when 2026-12-28 22:37:38.822580: detected 0 decibels
+when 2026-12-28 22:37:38.825193: detected 0 decibels
+when 2026-12-28 22:37:38.831694: detected 55 decibels
+when 2026-12-28 22:37:38.831616: detected 0 decibels
+when 2026-12-28 22:37:38.894338: detected 0 decibels
+when 2026-12-28 22:37:38.897596: detected 0 decibels
+when 2026-12-28 22:37:38.897603: detected 0 decibels
+when 2026-12-28 22:37:38.897547: detected 0 decibels
+when 2026-12-28 22:37:38.920647: detected 0 decibels
+when 2026-12-28 22:37:38.920647: detected 0 decibels
+when 2026-12-28 22:37:38.903427: detected 55 decibels
+when 2026-12-28 22:37:39.038575: detected 55 decibels
+when 2026-12-28 22:39:53.252813: detected 0 decibels
+when 2026-12-28 22:39:53.260157: detected 0 decibels
+when 2026-12-28 22:39:53.270476: detected 55 decibels
+when 2026-12-28 22:39:53.270427: detected 0 decibels
+when 2026-12-28 22:39:53.336524: detected 0 decibels
+when 2026-12-28 22:39:53.347671: detected 0 decibels
+when 2026-12-28 22:39:53.347676: detected 0 decibels
+when 2026-12-28 22:39:53.347615: detected 0 decibels
+when 2026-12-28 22:39:53.358504: detected 0 decibels
+when 2026-12-28 22:39:53.358504: detected 0 decibels
+when 2026-12-28 22:39:53.353360: detected 55 decibels
+when 2026-12-28 22:39:53.446208: detected 55 decibels
+when 2026-12-28 22:40:40.067751: detected 0 decibels
+when 2026-12-28 22:40:40.070493: detected 0 decibels
+when 2026-12-28 22:40:40.078306: detected 55 decibels
+when 2026-12-28 22:40:40.078250: detected 0 decibels
+when 2026-12-28 22:40:40.132540: detected 0 decibels
+when 2026-12-28 22:40:40.138665: detected 0 decibels
+when 2026-12-28 22:40:40.138669: detected 0 decibels
+when 2026-12-28 22:40:40.138622: detected 0 decibels
+when 2026-12-28 22:40:40.163629: detected 0 decibels
+when 2026-12-28 22:40:40.163629: detected 0 decibels
+when 2026-12-28 22:40:40.151669: detected 55 decibels
+when 2026-12-28 22:40:40.249726: detected 55 decibels
+when 2026-12-28 22:41:01.764959: detected 0 decibels
+when 2026-12-28 22:41:01.770992: detected 0 decibels
+when 2026-12-28 22:41:01.780578: detected 55 decibels
+when 2026-12-28 22:41:01.780524: detected 0 decibels
+when 2026-12-28 22:41:01.839022: detected 0 decibels
+when 2026-12-28 22:41:01.842677: detected 0 decibels
+when 2026-12-28 22:41:01.842680: detected 0 decibels
+when 2026-12-28 22:41:01.842633: detected 0 decibels
+when 2026-12-28 22:41:01.854173: detected 55 decibels
+when 2026-12-28 22:41:01.860903: detected 0 decibels
+when 2026-12-28 22:41:01.860903: detected 0 decibels
+when 2026-12-28 22:41:01.942653: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B12680F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B1268C180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B12681590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B1260DAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B1260DD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B12659A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B125C33E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B125C27B0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B12543230>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B12542190>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B125FB550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B12684980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B1268C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000022B125FB150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F560F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F56C180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F561590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F4EDAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F4EDD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F539A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F4A33E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F4A33E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F422F90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F422DD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F4DB550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F564980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F56C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002EF2F4DB150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3EA64CD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3EA6C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3EA65310>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E9EDAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E9EDD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3EA39910>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E9A33E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E9A33E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E93EEB0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E93ECF0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E9DED50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3EA68830>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E973E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000029C3E9DE950>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CD00F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CD0C180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CD01590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CC8DAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CC8DD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CCD9A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CC433E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CC433E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CBC2F90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CBC2DD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CC7B550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CD04980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CD0C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002AB0CC7B150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14CD4CD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14CDC050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14CD5310>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14C5DAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14C5DD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14CA9910>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14C133E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14C133E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14BAEEB0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14BAECF0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14C4ED50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14CD8830>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14BE3E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001EC14C4E950>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2EE0F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2EEC180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2EE1590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2E6DAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2E6DD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2EB9A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2E233E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2E233E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2DA2F90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2DA2DD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2E5B550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2EE4980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2EEC050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000294A2E5B150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C35944CD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C3594C050>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C35945310>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C358CDAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C358CDD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C35919910>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C358833E0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C358833E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C3581EEB0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C3581ECF0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C358BED50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C35948830>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C35853E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000025C358BE950>: detected 0 decibels
+when 2026-12-28 22:47:59.531954: detected 0 decibels
+when 2026-12-28 22:47:59.536814: detected 0 decibels
+when 2026-12-28 22:47:59.552999: detected 55 decibels
+when 2026-12-28 22:47:59.552941: detected 0 decibels
+when 2026-12-28 22:47:59.690657: detected 0 decibels
+when 2026-12-28 22:47:59.702365: detected 0 decibels
+when 2026-12-28 22:47:59.702371: detected 0 decibels
+when 2026-12-28 22:47:59.702270: detected 0 decibels
+when 2026-12-28 22:47:59.712744: detected 55 decibels
+when 2026-12-28 22:47:59.723105: detected 0 decibels
+when 2026-12-28 22:47:59.723105: detected 0 decibels
+when 2026-12-28 22:47:59.834581: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED4140F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED414C180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED4141590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED40CDAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED40CDD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED4119A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED40833E0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED40833E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED4002F90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED4002DD0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED40BB550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED4144980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED414C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001DED40BB150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F16F4CD0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F16FC050>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F16F5310>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F167DAE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F167DD00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F16C9910>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F1633200>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F1633200>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F15CEEB0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F15CECF0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F166ED50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F16F8830>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F1603E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000245F166E950>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC630F50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC63C180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC631590>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC5B9AE0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC5B9D00>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC609A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC5AAF50>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC634980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC63C050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC5AAF50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC5733E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000244CC5736B0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACAF4830>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACAF0B90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACAF8050>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACAF11D0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8AC9FFE10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACA79480>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACA796A0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACAC9A30>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACA6A750>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACA33110>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACA6A750>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001F8ACA33110>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477E4980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477E0E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477E8180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477E1450>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477E8050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002094776D480>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002094776D6A0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477B9B50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477235C0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209476A2F90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209477235C0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002094775B150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000002094775B350>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000209476A2F90>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6264980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6260E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6268180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6261450>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6268050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B61ED480>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B61ED6A0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6239B50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B61A35C0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6122F90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B61A35C0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B61DB150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B61DB350>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000220B6122F90>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECAA4980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECAA8180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECAA16D0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECAA8180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECA2D7B0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECA2D9D0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECA79B50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DEC9E35C0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DEC962F90>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DEC9E35C0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECAA0E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECA1B250>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DECA1B550>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000026DEC962F90>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226D44980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226D4C180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226D416D0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226D4C180>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226CCD7B0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226CCD9D0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226D19B50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226C877A0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226C03690>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226C034D0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226D40E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226CBB250>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226C873E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x0000020226AB1E60>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF824980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF820E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF828180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF821450>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF828050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF7AD480>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF7AD6A0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF7F9B50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF7676B0>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF6E2EB0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF6E3150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF79B150>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF7672F0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x00000181CF57DF30>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A4074980>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A4070E10>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A4078180>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A4071450>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A4078050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A3FFD480>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A3FFD6A0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A4049B50>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A3FEB350>: detected 55 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A3FB75C0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A3FB73E0>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A3FEB050>: detected 0 decibels
+when <lr_twenty_one.CheckingDate object at 0x000001B5A3F33230>: detected 55 decibels
+when 2026-12-28 23:07:50.736677: detected 0 decibels
+when 2026-12-28 23:08:52.930683: detected 0 decibels
+when 2026-12-28 23:08:52.945621: detected 55 decibels
+when 2026-12-28 23:08:53.054552: detected 0 decibels
+when 2026-12-28 23:08:53.068383: detected 0 decibels
+when 2026-12-28 23:08:53.068387: detected 0 decibels
+when 2026-12-28 23:08:53.068330: detected 0 decibels
+when 2026-12-28 23:08:52.945571: detected 0 decibels
+when 2026-12-28 23:08:52.858570: detected 0 decibels
+when 2026-12-28 23:08:53.094978: detected 0 decibels
+when 2026-12-28 23:08:53.096995: detected 0 decibels
+when 2026-12-28 23:08:53.098712: detected 55 decibels
+when 2026-12-28 23:08:53.221640: detected 0 decibels
+when 2026-12-28 23:08:53.221640: detected 0 decibels
+when 2026-12-28 23:08:54.146960: detected 55 decibels
+when 2026-12-28 23:09:20.355209: detected 0 decibels
+when 2026-12-28 23:09:20.371145: detected 55 decibels
+when 2026-12-28 23:09:20.480404: detected 0 decibels
+when 2026-12-28 23:09:20.487083: detected 0 decibels
+when 2026-12-28 23:09:20.487088: detected 0 decibels
+when 2026-12-28 23:09:20.487035: detected 0 decibels
+when 2026-12-28 23:09:20.371095: detected 0 decibels
+when 2026-12-28 23:09:20.297381: detected 0 decibels
+when 2026-12-28 23:09:20.504238: detected 0 decibels
+when 2026-12-28 23:09:20.507556: detected 55 decibels
+when 2026-12-28 23:09:20.590319: detected 0 decibels
+when 2026-12-28 23:09:20.590319: detected 0 decibels
+when 2026-12-28 23:09:20.987939: detected 55 decibels
+when 2026-12-28 23:10:41.571604: detected 0 decibels
+when 2026-12-28 23:10:41.605288: detected 55 decibels
+when 2026-12-28 23:10:41.779397: detected 0 decibels
+when 2026-12-28 23:10:41.796617: detected 0 decibels
+when 2026-12-28 23:10:41.796623: detected 0 decibels
+when 2026-12-28 23:10:41.796537: detected 0 decibels
+when 2026-12-28 23:10:41.605233: detected 0 decibels
+when 2026-12-28 23:10:41.461346: detected 0 decibels
+when 2026-12-28 23:10:41.819611: detected 55 decibels
+when 2026-12-28 23:10:41.970081: detected 0 decibels
+when 2026-12-28 23:10:41.970081: detected 0 decibels
+when 2026-12-28 23:10:42.299923: detected 55 decibels
+when 2026-12-28 23:11:10.287414: detected 55 decibels
+when 2026-12-28 23:13:23.119008: detected 55 decibels
+when 2026-12-28 23:14:06.581547: detected 55 decibels
+when 2026-12-28 23:14:23.061856: detected 0 decibels
+when 2026-12-28 23:14:23.064659: detected 0 decibels
+when 2026-12-28 23:14:23.070284: detected 55 decibels
+when 2026-12-28 23:14:23.070220: detected 0 decibels
+when 2026-12-28 23:14:23.134393: detected 0 decibels
+when 2026-12-28 23:14:23.137808: detected 0 decibels
+when 2026-12-28 23:14:23.137815: detected 0 decibels
+when 2026-12-28 23:14:23.137762: detected 0 decibels
+when 2026-12-28 23:14:23.144937: detected 55 decibels
+when 2026-12-28 23:14:23.153556: detected 0 decibels
+when 2026-12-28 23:14:23.153556: detected 0 decibels
+when 2026-12-28 23:14:23.317312: detected 55 decibels
+when 2026-12-28 23:14:32.892724: detected 0 decibels
+when 2026-12-28 23:14:32.897208: detected 0 decibels
+when 2026-12-28 23:14:32.903340: detected 55 decibels
+when 2026-12-28 23:14:32.903220: detected 0 decibels
+when 2026-12-28 23:14:32.953106: detected 0 decibels
+when 2026-12-28 23:14:32.961871: detected 0 decibels
+when 2026-12-28 23:14:32.961875: detected 0 decibels
+when 2026-12-28 23:14:32.961810: detected 0 decibels
+when 2026-12-28 23:14:32.968580: detected 55 decibels
+when 2026-12-28 23:14:32.979669: detected 0 decibels
+when 2026-12-28 23:14:32.979669: detected 0 decibels
+when 2026-12-28 23:14:33.051640: detected 55 decibels
+when 2026-12-28 23:14:37.026522: detected 0 decibels
+when 2026-12-28 23:14:37.029029: detected 0 decibels
+when 2026-12-28 23:14:37.039489: detected 55 decibels
+when 2026-12-28 23:14:37.038819: detected 0 decibels
+when 2026-12-28 23:14:37.094829: detected 0 decibels
+when 2026-12-28 23:14:37.105464: detected 0 decibels
+when 2026-12-28 23:14:37.105468: detected 0 decibels
+when 2026-12-28 23:14:37.105415: detected 0 decibels
+when 2026-12-28 23:14:37.119105: detected 55 decibels
+when 2026-12-28 23:14:37.130566: detected 0 decibels
+when 2026-12-28 23:14:37.130566: detected 0 decibels
+when 2026-12-28 23:14:37.115385: detected 0 decibels
+when 2026-12-28 23:14:37.233073: detected 55 decibels
+when 2026-12-28 23:25:44.061282: detected 0 decibels
+when 2026-12-28 23:25:44.064044: detected 0 decibels
+when 2026-12-28 23:25:44.069392: detected 55 decibels
+when 2026-12-28 23:25:44.069199: detected 0 decibels
+when 2026-12-28 23:25:44.109462: detected 0 decibels
+when 2026-12-28 23:25:44.115976: detected 0 decibels
+when 2026-12-28 23:25:44.115980: detected 0 decibels
+when 2026-12-28 23:25:44.115922: detected 0 decibels
+when 2026-12-28 23:25:44.122057: detected 55 decibels
+when 2026-12-28 23:25:44.127757: detected 0 decibels
+when 2026-12-28 23:25:44.127757: detected 0 decibels
+when 2026-12-28 23:25:44.120134: detected 0 decibels
+when 2026-12-28 23:25:44.187343: detected 55 decibels
+when 2026-12-28 23:25:55.499965: detected 0 decibels
+when 2026-12-28 23:25:55.503450: detected 0 decibels
+when 2026-12-28 23:25:55.513521: detected 55 decibels
+when 2026-12-28 23:25:55.513423: detected 0 decibels
+when 2026-12-28 23:25:55.557968: detected 0 decibels
+when 2026-12-28 23:25:55.565898: detected 0 decibels
+when 2026-12-28 23:25:55.565902: detected 0 decibels
+when 2026-12-28 23:25:55.565849: detected 0 decibels
+when 2026-12-28 23:25:55.571768: detected 55 decibels
+when 2026-12-28 23:25:55.578825: detected 0 decibels
+when 2026-12-28 23:25:55.578825: detected 0 decibels
+when 2026-12-28 23:25:55.570245: detected 0 decibels
+when 2026-12-28 23:25:55.647275: detected 55 decibels
+when 2026-12-28 23:26:01.794465: detected 0 decibels
+when 2026-12-28 23:26:01.798316: detected 0 decibels
+when 2026-12-28 23:26:01.809654: detected 55 decibels
+when 2026-12-28 23:26:01.809606: detected 0 decibels
+when 2026-12-28 23:26:01.928091: detected 0 decibels
+when 2026-12-28 23:26:01.997552: detected 0 decibels
+when 2026-12-28 23:26:01.997556: detected 0 decibels
+when 2026-12-28 23:26:01.997506: detected 0 decibels
+when 2026-12-28 23:26:02.034977: detected 55 decibels
+when 2026-12-28 23:26:02.057118: detected 0 decibels
+when 2026-12-28 23:26:02.057118: detected 0 decibels
+when 2026-12-28 23:26:02.009975: detected 0 decibels
+when 2026-12-28 23:26:02.143342: detected 55 decibels
+when 2026-12-28 23:26:50.851902: detected 0 decibels
+when 2026-12-28 23:26:50.857322: detected 0 decibels
+when 2026-12-28 23:26:50.868430: detected 55 decibels
+when 2026-12-28 23:26:50.868377: detected 0 decibels
+when 2026-12-28 23:26:50.918139: detected 0 decibels
+when 2026-12-28 23:26:50.922109: detected 0 decibels
+when 2026-12-28 23:26:50.922113: detected 0 decibels
+when 2026-12-28 23:26:50.922065: detected 0 decibels
+when 2026-12-28 23:26:50.930737: detected 55 decibels
+when 2026-12-28 23:26:50.937792: detected 0 decibels
+when 2026-12-28 23:26:50.937792: detected 0 decibels
+when 2026-12-28 23:26:50.926739: detected 0 decibels
+when 2026-12-28 23:26:51.021601: detected 55 decibels
+when 2026-12-28 23:28:32.696455: detected 0 decibels
+when 2026-12-28 23:28:32.698987: detected 0 decibels
+when 2026-12-28 23:28:32.704064: detected 55 decibels
+when 2026-12-28 23:28:32.703994: detected 0 decibels
+when 2026-12-28 23:28:32.745052: detected 0 decibels
+when 2026-12-28 23:28:32.747679: detected 0 decibels
+when 2026-12-28 23:28:32.747683: detected 0 decibels
+when 2026-12-28 23:28:32.747635: detected 0 decibels
+when 2026-12-28 23:28:32.753804: detected 55 decibels
+when 2026-12-28 23:28:32.759506: detected 0 decibels
+when 2026-12-28 23:28:32.759506: detected 0 decibels
+when 2026-12-28 23:28:32.751172: detected 0 decibels
+when 2026-12-28 23:28:32.819805: detected 55 decibels
+when 2026-12-28 23:28:53.354325: detected 0 decibels
+when 2026-12-28 23:28:53.358573: detected 0 decibels
+when 2026-12-28 23:28:53.376189: detected 55 decibels
+when 2026-12-28 23:28:53.376051: detected 0 decibels
+when 2026-12-28 23:28:53.457129: detected 0 decibels
+when 2026-12-28 23:28:53.460711: detected 0 decibels
+when 2026-12-28 23:28:53.460716: detected 0 decibels
+when 2026-12-28 23:28:53.460667: detected 0 decibels
+when 2026-12-28 23:28:53.478812: detected 55 decibels
+when 2026-12-28 23:28:53.496196: detected 0 decibels
+when 2026-12-28 23:28:53.496196: detected 0 decibels
+when 2026-12-28 23:28:53.469380: detected 0 decibels
+when 2026-12-28 23:28:53.783848: detected 55 decibels
+when 2026-12-28 23:29:14.119752: detected 55 decibels
+when 2026-12-28 23:56:19.831995: detected 55 decibels
+when 2026-12-28 23:56:36.211999: detected 55 decibels
+when 2026-12-28 23:56:47.781513: detected 0 decibels
+when 2026-12-28 23:56:47.785547: detected 0 decibels
+when 2026-12-28 23:56:47.791173: detected 55 decibels
+when 2026-12-28 23:56:47.791122: detected 0 decibels
+when 2026-12-28 23:56:47.858512: detected 0 decibels
+when 2026-12-28 23:56:47.865311: detected 0 decibels
+when 2026-12-28 23:56:47.865315: detected 0 decibels
+when 2026-12-28 23:56:47.865270: detected 0 decibels
+when 2026-12-28 23:56:47.879599: detected 55 decibels
+when 2026-12-28 23:56:47.919658: detected 0 decibels
+when 2026-12-28 23:56:47.919658: detected 0 decibels
+when 2026-12-28 23:56:47.876826: detected 0 decibels
+when 2026-12-28 23:56:48.390300: detected 55 decibels
+when 2026-12-28 23:57:40.411991: detected 0 decibels
+when 2026-12-28 23:57:40.415050: detected 0 decibels
+when 2026-12-28 23:57:40.428471: detected 55 decibels
+when 2026-12-28 23:57:40.428388: detected 0 decibels
+when 2026-12-28 23:57:40.558231: detected 0 decibels
+when 2026-12-28 23:57:40.627976: detected 0 decibels
+when 2026-12-28 23:57:40.627980: detected 0 decibels
+when 2026-12-28 23:57:40.627927: detected 0 decibels
+when 2026-12-28 23:57:40.694132: detected 55 decibels
+when 2026-12-28 23:57:40.702259: detected 0 decibels
+when 2026-12-28 23:57:40.702259: detected 0 decibels
+when 2026-12-28 23:57:40.661263: detected 0 decibels
+when 2026-12-28 23:57:40.819039: detected 55 decibels
+when 2026-12-29 00:01:05.153344: detected 0 decibels
+when 2026-12-29 00:01:05.157025: detected 0 decibels
+when 2026-12-29 00:01:05.166131: detected 55 decibels
+when 2026-12-29 00:01:05.166071: detected 0 decibels
+when 2026-12-29 00:01:05.223329: detected 0 decibels
+when 2026-12-29 00:01:05.229562: detected 0 decibels
+when 2026-12-29 00:01:05.229565: detected 0 decibels
+when 2026-12-29 00:01:05.229503: detected 0 decibels
+when 2026-12-29 00:01:05.240266: detected 55 decibels
+when 2026-12-29 00:01:05.253191: detected 0 decibels
+when 2026-12-29 00:01:05.253191: detected 0 decibels
+when 2026-12-29 00:01:05.236588: detected 0 decibels
+when 2026-12-29 00:01:05.339183: detected 55 decibels
+when 2026-12-29 00:01:44.398096: detected 0 decibels
+when 2026-12-29 00:01:44.403233: detected 0 decibels
+when 2026-12-29 00:01:44.411124: detected 55 decibels
+when 2026-12-29 00:01:44.411071: detected 0 decibels
+when 2026-12-29 00:01:44.498800: detected 0 decibels
+when 2026-12-29 00:01:44.508229: detected 0 decibels
+when 2026-12-29 00:01:44.508234: detected 0 decibels
+when 2026-12-29 00:01:44.508118: detected 0 decibels
+when 2026-12-29 00:01:44.520304: detected 55 decibels
+when 2026-12-29 00:01:44.526698: detected 0 decibels
+when 2026-12-29 00:01:44.526698: detected 0 decibels
+when 2026-12-29 00:01:44.516006: detected 0 decibels
+when 2026-12-29 00:01:44.860238: detected 55 decibels
+when 2026-12-29 00:01:56.322907: detected 0 decibels
+when 2026-12-29 00:01:56.326718: detected 0 decibels
+when 2026-12-29 00:01:56.335798: detected 55 decibels
+when 2026-12-29 00:01:56.335725: detected 0 decibels
+when 2026-12-29 00:01:56.399718: detected 0 decibels
+when 2026-12-29 00:01:56.406700: detected 0 decibels
+when 2026-12-29 00:01:56.406706: detected 0 decibels
+when 2026-12-29 00:01:56.406641: detected 0 decibels
+when 2026-12-29 00:01:56.422267: detected 55 decibels
+when 2026-12-29 00:01:56.445794: detected 0 decibels
+when 2026-12-29 00:01:56.445794: detected 0 decibels
+when 2026-12-29 00:01:56.412261: detected 0 decibels
+when 2026-12-29 00:01:56.600802: detected 55 decibels
+when 2026-12-29 00:02:56.230735: detected 0 decibels
+when 2026-12-29 00:02:56.233967: detected 0 decibels
+when 2026-12-29 00:02:56.240113: detected 55 decibels
+when 2026-12-29 00:02:56.240038: detected 0 decibels
+when 2026-12-29 00:02:56.303338: detected 0 decibels
+when 2026-12-29 00:02:56.307290: detected 0 decibels
+when 2026-12-29 00:02:56.307297: detected 0 decibels
+when 2026-12-29 00:02:56.307235: detected 0 decibels
+when 2026-12-29 00:02:56.321170: detected 55 decibels
+when 2026-12-29 00:02:56.329962: detected 0 decibels
+when 2026-12-29 00:02:56.329962: detected 0 decibels
+when 2026-12-29 00:02:56.316133: detected 0 decibels
+when 2026-12-29 00:02:56.407972: detected 55 decibels
+when 2026-12-29 00:04:06.648192: detected 0 decibels
+when 2026-12-29 00:04:06.651414: detected 0 decibels
+when 2026-12-29 00:04:06.662073: detected 55 decibels
+when 2026-12-29 00:04:06.662011: detected 0 decibels
+when 2026-12-29 00:04:06.733148: detected 0 decibels
+when 2026-12-29 00:04:06.740899: detected 0 decibels
+when 2026-12-29 00:04:06.740903: detected 0 decibels
+when 2026-12-29 00:04:06.740809: detected 0 decibels
+when 2026-12-29 00:04:06.760453: detected 55 decibels
+when 2026-12-29 00:04:06.765327: detected 0 decibels
+when 2026-12-29 00:04:06.765327: detected 0 decibels
+when 2026-12-29 00:04:06.751161: detected 0 decibels
+when 2026-12-29 00:04:06.851072: detected 55 decibels
+when 2026-12-29 00:04:34.122792: detected 0 decibels
+when 2026-12-29 00:04:34.125730: detected 0 decibels
+when 2026-12-29 00:04:34.137511: detected 55 decibels
+when 2026-12-29 00:04:34.137370: detected 0 decibels
+when 2026-12-29 00:04:34.212114: detected 0 decibels
+when 2026-12-29 00:04:34.216092: detected 0 decibels
+when 2026-12-29 00:04:34.216095: detected 0 decibels
+when 2026-12-29 00:04:34.216036: detected 0 decibels
+when 2026-12-29 00:04:34.230474: detected 55 decibels
+when 2026-12-29 00:04:34.244388: detected 0 decibels
+when 2026-12-29 00:04:34.244388: detected 0 decibels
+when 2026-12-29 00:04:34.220786: detected 0 decibels
+when 2026-12-29 00:04:34.380534: detected 55 decibels
+when 2026-12-29 00:04:43.035316: detected 0 decibels
+when 2026-12-29 00:04:43.057762: detected 0 decibels
+when 2026-12-29 00:04:43.069465: detected 55 decibels
+when 2026-12-29 00:04:43.069401: detected 0 decibels
+when 2026-12-29 00:04:43.146824: detected 0 decibels
+when 2026-12-29 00:04:43.154855: detected 0 decibels
+when 2026-12-29 00:04:43.154859: detected 0 decibels
+when 2026-12-29 00:04:43.154814: detected 0 decibels
+when 2026-12-29 00:04:43.181916: detected 55 decibels
+when 2026-12-29 00:04:43.189047: detected 0 decibels
+when 2026-12-29 00:04:43.189047: detected 0 decibels
+when 2026-12-29 00:04:43.169445: detected 0 decibels
+when 2026-12-29 00:04:43.333659: detected 55 decibels
+when 2026-12-29 00:04:52.284327: detected 0 decibels
+when 2026-12-29 00:04:52.288067: detected 0 decibels
+when 2026-12-29 00:04:52.300140: detected 55 decibels
+when 2026-12-29 00:04:52.300081: detected 0 decibels
+when 2026-12-29 00:04:52.362682: detected 0 decibels
+when 2026-12-29 00:04:52.368639: detected 0 decibels
+when 2026-12-29 00:04:52.368644: detected 0 decibels
+when 2026-12-29 00:04:52.368593: detected 0 decibels
+when 2026-12-29 00:04:52.396635: detected 55 decibels
+when 2026-12-29 00:04:52.401981: detected 0 decibels
+when 2026-12-29 00:04:52.401981: detected 0 decibels
+when 2026-12-29 00:04:52.376443: detected 0 decibels
+when 2026-12-29 00:04:52.494557: detected 55 decibels
+when 2026-12-29 00:05:16.484462: detected 0 decibels
+when 2026-12-29 00:05:16.491463: detected 0 decibels
+when 2026-12-29 00:05:16.522066: detected 55 decibels
+when 2026-12-29 00:05:16.522015: detected 0 decibels
+when 2026-12-29 00:05:16.609702: detected 0 decibels
+when 2026-12-29 00:05:16.619433: detected 0 decibels
+when 2026-12-29 00:05:16.619439: detected 0 decibels
+when 2026-12-29 00:05:16.619386: detected 0 decibels
+when 2026-12-29 00:05:16.654568: detected 55 decibels
+when 2026-12-29 00:05:16.671437: detected 0 decibels
+when 2026-12-29 00:05:16.671437: detected 0 decibels
+when 2026-12-29 00:05:16.624326: detected 0 decibels
+when 2026-12-29 00:05:16.892046: detected 55 decibels
+when 2026-12-29 00:06:18.722197: detected 0 decibels
+when 2026-12-29 00:06:18.727086: detected 0 decibels
+when 2026-12-29 00:06:18.738573: detected 55 decibels
+when 2026-12-29 00:06:18.738436: detected 0 decibels
+when 2026-12-29 00:06:18.805475: detected 0 decibels
+when 2026-12-29 00:06:18.812224: detected 0 decibels
+when 2026-12-29 00:06:18.812230: detected 0 decibels
+when 2026-12-29 00:06:18.812174: detected 0 decibels
+when 2026-12-29 00:06:18.889551: detected 55 decibels
+when 2026-12-29 00:06:19.096268: detected 0 decibels
+when 2026-12-29 00:06:19.096268: detected 0 decibels
+when 2026-12-29 00:06:18.822862: detected 0 decibels
+when 2026-12-29 00:06:19.584673: detected 55 decibels
+when 2026-12-29 00:07:51.107828: detected 0 decibels
+when 2026-12-29 00:07:51.112282: detected 0 decibels
+when 2026-12-29 00:07:51.116967: detected 55 decibels
+when 2026-12-29 00:07:51.116920: detected 0 decibels
+when 2026-12-29 00:07:51.188636: detected 0 decibels
+when 2026-12-29 00:07:51.193211: detected 0 decibels
+when 2026-12-29 00:07:51.193237: detected 0 decibels
+when 2026-12-29 00:07:51.193156: detected 0 decibels
+when 2026-12-29 00:07:51.214066: detected 55 decibels
+when 2026-12-29 00:07:51.221690: detected 0 decibels
+when 2026-12-29 00:07:51.221690: detected 0 decibels
+when 2026-12-29 00:07:51.206710: detected 0 decibels
+when 2026-12-29 00:07:51.423309: detected 55 decibels
+when 2026-12-29 00:08:31.012084: detected 0 decibels
+when 2026-12-29 00:08:31.016562: detected 0 decibels
+when 2026-12-29 00:08:31.022268: detected 55 decibels
+when 2026-12-29 00:08:31.022185: detected 0 decibels
+when 2026-12-29 00:08:31.076005: detected 0 decibels
+when 2026-12-29 00:08:31.080983: detected 0 decibels
+when 2026-12-29 00:08:31.080988: detected 0 decibels
+when 2026-12-29 00:08:31.080793: detected 0 decibels
+when 2026-12-29 00:08:31.089132: detected 55 decibels
+when 2026-12-29 00:08:31.095502: detected 0 decibels
+when 2026-12-29 00:08:31.095502: detected 0 decibels
+when 2026-12-29 00:08:31.084976: detected 0 decibels
+when 2026-12-29 00:08:31.173118: detected 55 decibels
+when 2026-12-29 00:09:14.369403: detected 0 decibels
+when 2026-12-29 00:09:14.373003: detected 0 decibels
+when 2026-12-29 00:09:14.380591: detected 55 decibels
+when 2026-12-29 00:09:14.380540: detected 0 decibels
+when 2026-12-29 00:09:14.480236: detected 0 decibels
+when 2026-12-29 00:09:14.496276: detected 0 decibels
+when 2026-12-29 00:09:14.496282: detected 0 decibels
+when 2026-12-29 00:09:14.496221: detected 0 decibels
+when 2026-12-29 00:09:14.519067: detected 55 decibels
+when 2026-12-29 00:09:14.531518: detected 0 decibels
+when 2026-12-29 00:09:14.531518: detected 0 decibels
+when 2026-12-29 00:09:14.512872: detected 0 decibels
+when 2026-12-29 00:09:14.635080: detected 55 decibels
+when 2026-12-29 00:11:00.285097: detected 0 decibels
+when 2026-12-29 00:11:00.288005: detected 0 decibels
+when 2026-12-29 00:11:00.292891: detected 55 decibels
+when 2026-12-29 00:11:00.292809: detected 0 decibels
+when 2026-12-29 00:11:00.360356: detected 0 decibels
+when 2026-12-29 00:11:00.376220: detected 0 decibels
+when 2026-12-29 00:11:00.376225: detected 0 decibels
+when 2026-12-29 00:11:00.376142: detected 0 decibels
+when 2026-12-29 00:11:00.386937: detected 55 decibels
+when 2026-12-29 00:11:00.449411: detected 0 decibels
+when 2026-12-29 00:11:00.449411: detected 0 decibels
+when 2026-12-29 00:11:00.385297: detected 55 decibels
+when 2026-12-29 00:11:00.620689: detected 55 decibels
+when 2026-12-29 00:11:23.595946: detected 0 decibels
+when 2026-12-29 00:11:23.603450: detected 0 decibels
+when 2026-12-29 00:11:23.637659: detected 55 decibels
+when 2026-12-29 00:11:23.637582: detected 0 decibels
+when 2026-12-29 00:11:23.814234: detected 0 decibels
+when 2026-12-29 00:11:23.866719: detected 0 decibels
+when 2026-12-29 00:11:23.866724: detected 0 decibels
+when 2026-12-29 00:11:23.866672: detected 0 decibels
+when 2026-12-29 00:11:23.877492: detected 55 decibels
+when 2026-12-29 00:11:23.884293: detected 0 decibels
+when 2026-12-29 00:11:23.884293: detected 0 decibels
+when 2026-12-29 00:11:23.873016: detected 55 decibels
+when 2026-12-29 00:11:23.986212: detected 55 decibels
+when 2026-12-29 00:15:04.117228: detected 0 decibels
+when 2026-12-29 00:15:04.130505: detected 0 decibels
+when 2026-12-29 00:15:04.134811: detected 0 decibels
+when 2026-12-29 00:15:04.134816: detected 0 decibels
+when 2026-12-29 00:15:04.134743: detected 0 decibels
+when 2026-12-29 00:15:04.128593: detected 0 decibels
+when 2026-12-29 00:15:04.149282: detected 0 decibels
+when 2026-12-29 00:15:04.149282: detected 0 decibels
+when 2026-12-29 00:15:04.244339: detected 0 decibels
+when 2026-12-29 00:15:04.146053: detected 0 decibels
+when 2026-12-29 00:15:04.122945: detected 0 decibels
+when 2026-12-29 00:15:04.128536: detected 0 decibels
+when 2026-12-29 00:15:04.141741: detected 0 decibels
+when 2026-12-29 00:17:25.586076: detected 0 decibels
+when 2026-12-29 00:17:25.590004: detected 0 decibels
+when 2026-12-29 00:17:25.596740: detected 55 decibels
+when 2026-12-29 00:17:25.596694: detected 0 decibels
+when 2026-12-29 00:17:25.660801: detected 0 decibels
+when 2026-12-29 00:17:25.664498: detected 0 decibels
+when 2026-12-29 00:17:25.664503: detected 0 decibels
+when 2026-12-29 00:17:25.664441: detected 0 decibels
+when 2026-12-29 00:17:25.678266: detected 55 decibels
+when 2026-12-29 00:17:25.688655: detected 0 decibels
+when 2026-12-29 00:17:25.688655: detected 0 decibels
+when 2026-12-29 00:17:25.676299: detected 55 decibels
+when 2026-12-29 00:17:25.891644: detected 55 decibels
+when 2026-12-29 00:17:58.769871: detected 0 decibels
+when 2026-12-29 00:17:58.772611: detected 0 decibels
+when 2026-12-29 00:17:58.778261: detected 55 decibels
+when 2026-12-29 00:17:58.778208: detected 0 decibels
+when 2026-12-29 00:17:58.834823: detected 0 decibels
+when 2026-12-29 00:17:58.842921: detected 0 decibels
+when 2026-12-29 00:17:58.842925: detected 0 decibels
+when 2026-12-29 00:17:58.842860: detected 0 decibels
+when 2026-12-29 00:17:58.851342: detected 55 decibels
+when 2026-12-29 00:17:58.863757: detected 0 decibels
+when 2026-12-29 00:17:58.863757: detected 0 decibels
+when 2026-12-29 00:17:58.848671: detected 55 decibels
+when 2026-12-29 00:17:58.938880: detected 55 decibels
+when 2026-12-29 00:20:04.156998: detected 55 decibels
+when 2026-12-29 00:20:18.040147: detected 0 decibels
+when 2026-12-29 00:20:18.043621: detected 0 decibels
+when 2026-12-29 00:20:18.053044: detected 55 decibels
+when 2026-12-29 00:20:18.052938: detected 0 decibels
+when 2026-12-29 00:20:18.104983: detected 0 decibels
+when 2026-12-29 00:20:18.107847: detected 0 decibels
+when 2026-12-29 00:20:18.107852: detected 0 decibels
+when 2026-12-29 00:20:18.107802: detected 0 decibels
+when 2026-12-29 00:20:18.119723: detected 55 decibels
+when 2026-12-29 00:20:18.133950: detected 0 decibels
+when 2026-12-29 00:20:18.133950: detected 0 decibels
+when 2026-12-29 00:20:18.114915: detected 55 decibels
+when 2026-12-29 00:20:18.234861: detected 55 decibels
+when 2026-12-29 00:23:02.870447: detected 0 decibels
+when 2026-12-29 00:23:02.873692: detected 0 decibels
+when 2026-12-29 00:23:02.893048: detected 55 decibels
+when 2026-12-29 00:23:02.892970: detected 0 decibels
+when 2026-12-29 00:23:03.010081: detected 0 decibels
+when 2026-12-29 00:23:03.018051: detected 0 decibels
+when 2026-12-29 00:23:03.018057: detected 0 decibels
+when 2026-12-29 00:23:03.017992: detected 0 decibels
+when 2026-12-29 00:23:03.034012: detected 0 decibels
+when 2026-12-29 00:23:03.046180: detected 55 decibels
+when 2026-12-29 00:23:03.050988: detected 0 decibels
+when 2026-12-29 00:23:03.050988: detected 0 decibels
+when 2026-12-29 00:23:03.043894: detected 55 decibels
+when 2026-12-29 00:23:03.174764: detected 55 decibels
+when 2026-12-29 00:26:34.188564: detected 0 decibels
+when 2026-12-29 00:26:34.192129: detected 0 decibels
+when 2026-12-29 00:26:34.212713: detected 55 decibels
+when 2026-12-29 00:26:34.212674: detected 0 decibels
+when 2026-12-29 00:26:34.289899: detected 0 decibels
+when 2026-12-29 00:26:34.391370: detected 0 decibels
+when 2026-12-29 00:26:34.391374: detected 0 decibels
+when 2026-12-29 00:26:34.391304: detected 0 decibels
+when 2026-12-29 00:26:34.430610: detected 0 decibels
+when 2026-12-29 00:26:34.518756: detected 55 decibels
+when 2026-12-29 00:26:34.528254: detected 0 decibels
+when 2026-12-29 00:26:34.528254: detected 0 decibels
+when 2026-12-29 00:26:34.457681: detected 55 decibels
+when 2026-12-29 00:26:34.640641: detected 55 decibels
+when 2026-12-29 00:27:30.320033: detected 0 decibels
+when 2026-12-29 00:27:30.324751: detected 0 decibels
+when 2026-12-29 00:27:30.341998: detected 55 decibels
+when 2026-12-29 00:27:30.341939: detected 0 decibels
+when 2026-12-29 00:27:30.456957: detected 0 decibels
+when 2026-12-29 00:27:30.494239: detected 0 decibels
+when 2026-12-29 00:27:30.494243: detected 0 decibels
+when 2026-12-29 00:27:30.494193: detected 0 decibels
+when 2026-12-29 00:27:30.536883: detected 0 decibels
+when 2026-12-29 00:27:30.600860: detected 55 decibels
+when 2026-12-29 00:27:30.698579: detected 0 decibels
+when 2026-12-29 00:27:30.698579: detected 0 decibels
+when 2026-12-29 00:27:30.571115: detected 55 decibels
+when 2026-12-29 00:27:30.812323: detected 55 decibels
+when 2026-12-29 00:28:30.785680: detected 0 decibels
+when 2026-12-29 00:28:30.788479: detected 0 decibels
+when 2026-12-29 00:28:30.798624: detected 55 decibels
+when 2026-12-29 00:28:30.798577: detected 0 decibels
+when 2026-12-29 00:28:30.965767: detected 0 decibels
+when 2026-12-29 00:28:31.034137: detected 0 decibels
+when 2026-12-29 00:28:31.034143: detected 0 decibels
+when 2026-12-29 00:28:31.034084: detected 0 decibels
+when 2026-12-29 00:28:31.084166: detected 0 decibels
+when 2026-12-29 00:28:31.148656: detected 55 decibels
+when 2026-12-29 00:28:31.156735: detected 0 decibels
+when 2026-12-29 00:28:31.156735: detected 0 decibels
+when 2026-12-29 00:28:31.120261: detected 55 decibels
+when 2026-12-29 00:28:31.256347: detected 55 decibels
+when 2026-12-29 00:32:55.850034: detected 0 decibels
+when 2026-12-29 00:32:55.852673: detected 0 decibels
+when 2026-12-29 00:32:55.861166: detected 55 decibels
+when 2026-12-29 00:32:55.861122: detected 0 decibels
+when 2026-12-29 00:32:55.912783: detected 0 decibels
+when 2026-12-29 00:32:55.915813: detected 0 decibels
+when 2026-12-29 00:32:55.915829: detected 0 decibels
+when 2026-12-29 00:32:55.915768: detected 0 decibels
+when 2026-12-29 00:32:55.920458: detected 0 decibels
+when 2026-12-29 00:32:55.939082: detected 0 decibels
+when 2026-12-29 00:32:55.943182: detected 55 decibels
+when 2026-12-29 00:32:55.949299: detected 0 decibels
+when 2026-12-29 00:32:55.949299: detected 0 decibels
+when 2026-12-29 00:32:56.073971: detected 55 decibels
+when 2026-12-29 01:06:42.588101: detected 55 decibels
+when 2026-12-29 01:07:53.630044: detected 55 decibels
+when 2026-12-29 01:08:03.161826: detected 55 decibels
+when 2026-12-29 01:08:08.509820: detected 0 decibels
+when 2026-12-29 01:08:08.514894: detected 55 decibels
+when 2026-12-29 01:08:08.514845: detected 0 decibels
+when 2026-12-29 01:08:08.567407: detected 0 decibels
+when 2026-12-29 01:08:08.572000: detected 0 decibels
+when 2026-12-29 01:08:08.572004: detected 0 decibels
+when 2026-12-29 01:08:08.571952: detected 0 decibels
+when 2026-12-29 01:08:08.579240: detected 0 decibels
+when 2026-12-29 01:08:08.585009: detected 0 decibels
+when 2026-12-29 01:08:08.589830: detected 55 decibels
+when 2026-12-29 01:08:08.606171: detected 0 decibels
+when 2026-12-29 01:08:08.606171: detected 0 decibels
+when 2026-12-29 01:08:08.512574: detected 0 decibels
+when 2026-12-29 01:08:08.687376: detected 55 decibels
+when 2026-12-29 01:09:54.649761: detected 0 decibels
+when 2026-12-29 01:09:54.684369: detected 55 decibels
+when 2026-12-29 01:09:54.684258: detected 0 decibels
+when 2026-12-29 01:09:54.775076: detected 0 decibels
+when 2026-12-29 01:09:54.781066: detected 0 decibels
+when 2026-12-29 01:09:54.781071: detected 0 decibels
+when 2026-12-29 01:09:54.781024: detected 0 decibels
+when 2026-12-29 01:09:54.794950: detected 0 decibels
+when 2026-12-29 01:09:54.801417: detected 0 decibels
+when 2026-12-29 01:09:54.813395: detected 55 decibels
+when 2026-12-29 01:09:54.838238: detected 0 decibels
+when 2026-12-29 01:09:54.838238: detected 0 decibels
+when 2026-12-29 01:09:54.663799: detected 0 decibels
+when 2026-12-29 01:09:54.989916: detected 55 decibels
+when 2026-12-29 01:15:27.854106: detected 0 decibels
+when 2026-12-29 01:15:27.856870: detected 0 decibels
+when 2026-12-29 01:15:27.865658: detected 55 decibels
+when 2026-12-29 01:15:27.865551: detected 0 decibels
+when 2026-12-29 01:15:27.921828: detected 0 decibels
+when 2026-12-29 01:15:27.925831: detected 0 decibels
+when 2026-12-29 01:15:27.925836: detected 0 decibels
+when 2026-12-29 01:15:27.925789: detected 0 decibels
+when 2026-12-29 01:15:27.935042: detected 0 decibels
+when 2026-12-29 01:15:27.943489: detected 0 decibels
+when 2026-12-29 01:15:27.958416: detected 55 decibels
+when 2026-12-29 01:15:27.984873: detected 0 decibels
+when 2026-12-29 01:15:27.984873: detected 0 decibels
+when 2026-12-29 01:15:28.234491: detected 55 decibels

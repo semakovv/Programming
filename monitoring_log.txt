@@ -374,3 +374,2101 @@ when 2026-12-28 22:08:11.919320: <bound method Hub.operation of <__main__.Hub ob
 when 2026-12-28 22:12:59.410858: <bound method Hub.operation of <__main__.Hub object at 0x000001AC462B42D0>> 0 decibels
 when 2026-12-28 22:16:09.550712: <bound method Hub.operation of <__main__.Hub object at 0x000002AAE71042D0>> 0 decibels
 when 2026-12-28 22:16:23.524829: <bound method Hub.operation of <__main__.Hub object at 0x000001A70C6042D0>> 0 decibels
+when 2026-12-28 22:35:37.993622: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A595090>> 0 decibels
+when 2026-12-28 22:35:37.993629: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A5951D0>> 0 decibels
+when 2026-12-28 22:35:37.993605: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A594E10>> 0 decibels
+when 2026-12-28 22:35:37.993642: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A595310>> 700 decibels
+when 2026-12-28 22:35:37.994703: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A595090>> 30 decibels
+when 2026-12-28 22:35:37.998231: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A594F50>> 0 decibels
+when 2026-12-28 22:35:37.998246: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A4A3BB0>> 0 decibels
+when 2026-12-28 22:35:37.998252: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A4A3CE0>> 0 decibels
+when 2026-12-28 22:35:38.052474: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A594690>> 0 decibels
+when 2026-12-28 22:35:38.052484: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A56A570>> 0 decibels
+when 2026-12-28 22:35:38.052489: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A56A690>> 0 decibels
+when 2026-12-28 22:35:38.018306: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A594B90>> 55 decibels
+when 2026-12-28 22:35:38.068428: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A45F9D0>> 0 decibels
+when 2026-12-28 22:35:38.068438: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A50E450>> 0 decibels
+when 2026-12-28 22:35:38.068443: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A50EB50>> 0 decibels
+when 2026-12-28 22:35:38.069889: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A45FB10>> 0 decibels
+when 2026-12-28 22:35:38.069898: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A50E350>> 0 decibels
+when 2026-12-28 22:35:38.069904: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A50F050>> 0 decibels
+when 2026-12-28 22:35:38.069889: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A45F750>> 0 decibels
+when 2026-12-28 22:35:38.117193: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A45F890>> 0 decibels
+when 2026-12-28 22:35:38.117206: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A4D2210>> 0 decibels
+when 2026-12-28 22:35:38.117214: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A4D3890>> 0 decibels
+when 2026-12-28 22:35:38.064908: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A594E10>> 0 decibels
+when 2026-12-28 22:35:38.064919: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A51E360>> 0 decibels
+when 2026-12-28 22:35:38.064924: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A51E470>> 0 decibels
+when 2026-12-28 22:35:37.991634: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A598980>> 0 decibels
+when 2026-12-28 22:35:37.991655: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A598C20>> 0 decibels
+when 2026-12-28 22:35:37.991696: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A598D70>> 0 decibels
+when 2026-12-28 22:35:38.050529: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000014259F25F90>> 0 decibels
+when 2026-12-28 22:35:38.050539: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A59C180>> 0 decibels
+when 2026-12-28 22:35:38.050545: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A59C2B0>> 0 decibels
+when 2026-12-28 22:35:38.058132: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001425A594690>> 0 decibels
+when 2026-12-28 22:35:38.058142: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001425A51DD00>> 0 decibels
+when 2026-12-28 22:35:38.058148: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001425A51D9D0>> 0 decibels
+when 2026-12-28 22:36:43.249215: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F131310>> 0 decibels
+when 2026-12-28 22:36:43.249223: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F131450>> 0 decibels
+when 2026-12-28 22:36:43.249197: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2F131090>> 0 decibels
+when 2026-12-28 22:36:43.249240: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F131590>> 700 decibels
+when 2026-12-28 22:36:43.249975: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F131310>> 30 decibels
+when 2026-12-28 22:36:43.257941: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2F1311D0>> 0 decibels
+when 2026-12-28 22:36:43.257954: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F047CE0>> 0 decibels
+when 2026-12-28 22:36:43.257962: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F047E10>> 0 decibels
+when 2026-12-28 22:36:43.314468: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2F130910>> 0 decibels
+when 2026-12-28 22:36:43.314478: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F10A690>> 0 decibels
+when 2026-12-28 22:36:43.314484: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F10A7B0>> 0 decibels
+when 2026-12-28 22:36:43.270177: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2F130E10>> 55 decibels
+when 2026-12-28 22:36:43.699286: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2EFE3C50>> 0 decibels
+when 2026-12-28 22:36:43.699296: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F0AAC50>> 0 decibels
+when 2026-12-28 22:36:43.699302: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F0AB350>> 0 decibels
+when 2026-12-28 22:36:43.774405: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2EFE3D90>> 0 decibels
+when 2026-12-28 22:36:43.774418: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F0AAB50>> 0 decibels
+when 2026-12-28 22:36:43.774425: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F0AB850>> 0 decibels
+when 2026-12-28 22:36:43.774405: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2EFE39D0>> 0 decibels
+when 2026-12-28 22:36:43.865803: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2EFE3B10>> 0 decibels
+when 2026-12-28 22:36:43.865820: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F072210>> 0 decibels
+when 2026-12-28 22:36:43.865827: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F073890>> 0 decibels
+when 2026-12-28 22:36:43.351385: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2F131090>> 0 decibels
+when 2026-12-28 22:36:43.351396: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F0BE360>> 0 decibels
+when 2026-12-28 22:36:43.351403: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F0BE470>> 0 decibels
+when 2026-12-28 22:36:43.248016: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2F134AD0>> 0 decibels
+when 2026-12-28 22:36:43.248053: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F134D70>> 0 decibels
+when 2026-12-28 22:36:43.248063: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F134EC0>> 0 decibels
+when 2026-12-28 22:36:43.309539: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2EAC5F90>> 0 decibels
+when 2026-12-28 22:36:43.309681: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F13C2B0>> 0 decibels
+when 2026-12-28 22:36:43.309846: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F13C3E0>> 0 decibels
+when 2026-12-28 22:36:43.329558: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001FF2F130910>> 0 decibels
+when 2026-12-28 22:36:43.329617: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001FF2F0BDD00>> 0 decibels
+when 2026-12-28 22:36:43.329624: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001FF2F0BD9D0>> 0 decibels
+when 2026-12-28 22:36:58.820508: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609CB1310>> 0 decibels
+when 2026-12-28 22:36:58.820523: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609CB1450>> 0 decibels
+when 2026-12-28 22:36:58.820431: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609CB1090>> 0 decibels
+when 2026-12-28 22:36:58.820544: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609CB1590>> 700 decibels
+when 2026-12-28 22:36:58.823944: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609CB1310>> 30 decibels
+when 2026-12-28 22:36:58.842231: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609CB11D0>> 0 decibels
+when 2026-12-28 22:36:58.842242: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609BC7CE0>> 0 decibels
+when 2026-12-28 22:36:58.842252: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609BC7E10>> 0 decibels
+when 2026-12-28 22:36:58.946578: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609CB0910>> 0 decibels
+when 2026-12-28 22:36:58.946589: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609C8A690>> 0 decibels
+when 2026-12-28 22:36:58.946594: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609C8A7B0>> 0 decibels
+when 2026-12-28 22:36:58.874500: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609CB0E10>> 55 decibels
+when 2026-12-28 22:36:58.992500: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609B63C50>> 0 decibels
+when 2026-12-28 22:36:58.992512: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609C2AC50>> 0 decibels
+when 2026-12-28 22:36:58.992518: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609C2B350>> 0 decibels
+when 2026-12-28 22:36:58.994187: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609B63D90>> 0 decibels
+when 2026-12-28 22:36:58.994198: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609C2AB50>> 0 decibels
+when 2026-12-28 22:36:58.994204: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609C2B850>> 0 decibels
+when 2026-12-28 22:36:58.994187: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609B639D0>> 0 decibels
+when 2026-12-28 22:36:59.092696: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609B63B10>> 55 decibels
+when 2026-12-28 22:36:59.092712: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609BF2210>> 0 decibels
+when 2026-12-28 22:36:59.092728: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609BF3890>> 0 decibels
+when 2026-12-28 22:36:58.977425: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609CB1090>> 0 decibels
+when 2026-12-28 22:36:58.977445: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609C3E360>> 0 decibels
+when 2026-12-28 22:36:58.977459: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609C3E470>> 0 decibels
+when 2026-12-28 22:36:58.818561: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609CB4AD0>> 0 decibels
+when 2026-12-28 22:36:58.818599: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609CB4D70>> 0 decibels
+when 2026-12-28 22:36:58.818612: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609CB4EC0>> 0 decibels
+when 2026-12-28 22:36:58.929116: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609645F90>> 0 decibels
+when 2026-12-28 22:36:58.929125: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609CBC2B0>> 0 decibels
+when 2026-12-28 22:36:58.929131: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609CBC3E0>> 0 decibels
+when 2026-12-28 22:36:58.973921: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001A609CB0910>> 0 decibels
+when 2026-12-28 22:36:58.973935: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001A609C3DD00>> 0 decibels
+when 2026-12-28 22:36:58.973943: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001A609C3D9D0>> 0 decibels
+when 2026-12-28 22:37:38.822610: got 0 decibels
+when 2026-12-28 22:37:38.822621: got 0 decibels
+when 2026-12-28 22:37:38.822626: got 0 decibels
+when 2026-12-28 22:37:38.825227: got 0 decibels
+when 2026-12-28 22:37:38.825237: got 0 decibels
+when 2026-12-28 22:37:38.825207: got 0 decibels
+when 2026-12-28 22:37:38.825280: got 700 decibels
+when 2026-12-28 22:37:38.826261: got 30 decibels
+when 2026-12-28 22:37:38.853276: got 55 decibels
+when 2026-12-28 22:37:38.831643: got 0 decibels
+when 2026-12-28 22:37:38.831660: got 0 decibels
+when 2026-12-28 22:37:38.831668: got 0 decibels
+when 2026-12-28 22:37:38.894352: got 0 decibels
+when 2026-12-28 22:37:38.894367: got 0 decibels
+when 2026-12-28 22:37:38.894375: got 0 decibels
+when 2026-12-28 22:37:38.897560: got 0 decibels
+when 2026-12-28 22:37:38.897572: got 0 decibels
+when 2026-12-28 22:37:38.897578: got 0 decibels
+when 2026-12-28 22:37:38.920664: got 0 decibels
+when 2026-12-28 22:37:38.920664: got 0 decibels
+when 2026-12-28 22:37:38.920678: got 0 decibels
+when 2026-12-28 22:37:38.920693: got 0 decibels
+when 2026-12-28 22:37:38.903450: got 0 decibels
+when 2026-12-28 22:37:38.903464: got 0 decibels
+when 2026-12-28 22:37:38.903472: got 0 decibels
+when 2026-12-28 22:37:39.038591: got 55 decibels
+when 2026-12-28 22:37:39.038605: got 0 decibels
+when 2026-12-28 22:37:39.038615: got 0 decibels
+when 2026-12-28 22:39:53.252858: got 0 decibels
+when 2026-12-28 22:39:53.252871: got 0 decibels
+when 2026-12-28 22:39:53.252877: got 0 decibels
+when 2026-12-28 22:39:53.260199: got 0 decibels
+when 2026-12-28 22:39:53.260208: got 0 decibels
+when 2026-12-28 22:39:53.260174: got 0 decibels
+when 2026-12-28 22:39:53.260232: got 700 decibels
+when 2026-12-28 22:39:53.263984: got 30 decibels
+when 2026-12-28 22:39:53.294602: got 55 decibels
+when 2026-12-28 22:39:53.270440: got 0 decibels
+when 2026-12-28 22:39:53.270450: got 0 decibels
+when 2026-12-28 22:39:53.270456: got 0 decibels
+when 2026-12-28 22:39:53.336537: got 0 decibels
+when 2026-12-28 22:39:53.336548: got 0 decibels
+when 2026-12-28 22:39:53.336554: got 0 decibels
+when 2026-12-28 22:39:53.347635: got 0 decibels
+when 2026-12-28 22:39:53.347649: got 0 decibels
+when 2026-12-28 22:39:53.347655: got 0 decibels
+when 2026-12-28 22:39:53.358517: got 0 decibels
+when 2026-12-28 22:39:53.358517: got 0 decibels
+when 2026-12-28 22:39:53.358527: got 0 decibels
+when 2026-12-28 22:39:53.358538: got 0 decibels
+when 2026-12-28 22:39:53.353375: got 0 decibels
+when 2026-12-28 22:39:53.353389: got 0 decibels
+when 2026-12-28 22:39:53.353397: got 0 decibels
+when 2026-12-28 22:39:53.446228: got 55 decibels
+when 2026-12-28 22:39:53.446246: got 0 decibels
+when 2026-12-28 22:39:53.446254: got 0 decibels
+when 2026-12-28 22:40:40.067804: got 0 decibels
+when 2026-12-28 22:40:40.067833: got 0 decibels
+when 2026-12-28 22:40:40.067843: got 0 decibels
+when 2026-12-28 22:40:40.070534: got 0 decibels
+when 2026-12-28 22:40:40.070544: got 0 decibels
+when 2026-12-28 22:40:40.070508: got 0 decibels
+when 2026-12-28 22:40:40.070582: got 700 decibels
+when 2026-12-28 22:40:40.071880: got 30 decibels
+when 2026-12-28 22:40:40.097962: got 55 decibels
+when 2026-12-28 22:40:40.078263: got 0 decibels
+when 2026-12-28 22:40:40.078276: got 0 decibels
+when 2026-12-28 22:40:40.078283: got 0 decibels
+when 2026-12-28 22:40:40.132555: got 0 decibels
+when 2026-12-28 22:40:40.132579: got 0 decibels
+when 2026-12-28 22:40:40.132587: got 0 decibels
+when 2026-12-28 22:40:40.138635: got 0 decibels
+when 2026-12-28 22:40:40.138646: got 0 decibels
+when 2026-12-28 22:40:40.138651: got 0 decibels
+when 2026-12-28 22:40:40.163642: got 0 decibels
+when 2026-12-28 22:40:40.163642: got 0 decibels
+when 2026-12-28 22:40:40.163653: got 0 decibels
+when 2026-12-28 22:40:40.163681: got 0 decibels
+when 2026-12-28 22:40:40.151683: got 0 decibels
+when 2026-12-28 22:40:40.151696: got 0 decibels
+when 2026-12-28 22:40:40.151703: got 0 decibels
+when 2026-12-28 22:40:40.249741: got 55 decibels
+when 2026-12-28 22:40:40.249756: got 0 decibels
+when 2026-12-28 22:40:40.249765: got 0 decibels
+when 2026-12-28 22:41:01.765056: got 0 decibels
+when 2026-12-28 22:41:01.765078: got 0 decibels
+when 2026-12-28 22:41:01.765088: got 0 decibels
+when 2026-12-28 22:41:01.771029: got 0 decibels
+when 2026-12-28 22:41:01.771041: got 0 decibels
+when 2026-12-28 22:41:01.771005: got 0 decibels
+when 2026-12-28 22:41:01.771074: got 700 decibels
+when 2026-12-28 22:41:01.774240: got 30 decibels
+when 2026-12-28 22:41:01.798101: got 55 decibels
+when 2026-12-28 22:41:01.780536: got 0 decibels
+when 2026-12-28 22:41:01.780549: got 0 decibels
+when 2026-12-28 22:41:01.780556: got 0 decibels
+when 2026-12-28 22:41:01.839037: got 0 decibels
+when 2026-12-28 22:41:01.839051: got 0 decibels
+when 2026-12-28 22:41:01.839059: got 0 decibels
+when 2026-12-28 22:41:01.842646: got 0 decibels
+when 2026-12-28 22:41:01.842657: got 0 decibels
+when 2026-12-28 22:41:01.842663: got 0 decibels
+when 2026-12-28 22:41:01.854190: got 55 decibels
+when 2026-12-28 22:41:01.854204: got 0 decibels
+when 2026-12-28 22:41:01.854212: got 0 decibels
+when 2026-12-28 22:41:01.860918: got 0 decibels
+when 2026-12-28 22:41:01.860918: got 0 decibels
+when 2026-12-28 22:41:01.860931: got 0 decibels
+when 2026-12-28 22:41:01.860939: got 0 decibels
+when 2026-12-28 22:41:01.942668: got 55 decibels
+when 2026-12-28 22:41:01.942688: got 0 decibels
+when 2026-12-28 22:41:01.942706: got 0 decibels
+when 2026-12-28 22:41:40.256646: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B12681310>> 0 decibels
+when 2026-12-28 22:41:40.256655: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B12681450>> 0 decibels
+when 2026-12-28 22:41:40.256632: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12681090>> 0 decibels
+when 2026-12-28 22:41:40.256666: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B12681590>> 700 decibels
+when 2026-12-28 22:41:40.257340: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B12681310>> 30 decibels
+when 2026-12-28 22:41:40.260722: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B126811D0>> 0 decibels
+when 2026-12-28 22:41:40.260736: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B12597CE0>> 0 decibels
+when 2026-12-28 22:41:40.260743: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B12597E10>> 0 decibels
+when 2026-12-28 22:41:40.311383: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12680910>> 0 decibels
+when 2026-12-28 22:41:40.311393: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B1265A690>> 0 decibels
+when 2026-12-28 22:41:40.311430: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B1265A7B0>> 0 decibels
+when 2026-12-28 22:41:40.276948: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12680E10>> 55 decibels
+when 2026-12-28 22:41:40.329231: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12533C50>> 0 decibels
+when 2026-12-28 22:41:40.329255: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B125FAC50>> 0 decibels
+when 2026-12-28 22:41:40.329262: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B125FB350>> 0 decibels
+when 2026-12-28 22:41:40.330229: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12533D90>> 0 decibels
+when 2026-12-28 22:41:40.330235: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B125FAB50>> 0 decibels
+when 2026-12-28 22:41:40.330239: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B125FB850>> 0 decibels
+when 2026-12-28 22:41:40.330229: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B125339D0>> 0 decibels
+when 2026-12-28 22:41:40.391547: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12533B10>> 55 decibels
+when 2026-12-28 22:41:40.391562: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B125C2210>> 0 decibels
+when 2026-12-28 22:41:40.391574: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B125C3890>> 0 decibels
+when 2026-12-28 22:41:40.325726: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12681090>> 0 decibels
+when 2026-12-28 22:41:40.325736: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B1260E360>> 0 decibels
+when 2026-12-28 22:41:40.325742: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B1260E470>> 0 decibels
+when 2026-12-28 22:41:40.255513: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12684AD0>> 0 decibels
+when 2026-12-28 22:41:40.255525: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B12684D70>> 0 decibels
+when 2026-12-28 22:41:40.255531: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B12684EC0>> 0 decibels
+when 2026-12-28 22:41:40.310349: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12015F90>> 0 decibels
+when 2026-12-28 22:41:40.310359: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B1268C2B0>> 0 decibels
+when 2026-12-28 22:41:40.310365: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B1268C3E0>> 0 decibels
+when 2026-12-28 22:41:40.317604: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000022B12680910>> 0 decibels
+when 2026-12-28 22:41:40.317626: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000022B1260DD00>> 0 decibels
+when 2026-12-28 22:41:40.317635: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000022B1260D9D0>> 0 decibels
+when 2026-12-28 22:41:51.877798: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F561310>> 0 decibels
+when 2026-12-28 22:41:51.877806: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F561450>> 0 decibels
+when 2026-12-28 22:41:51.877779: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F561090>> 0 decibels
+when 2026-12-28 22:41:51.877821: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F561590>> 700 decibels
+when 2026-12-28 22:41:51.878983: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F561310>> 30 decibels
+when 2026-12-28 22:41:51.891511: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F5611D0>> 0 decibels
+when 2026-12-28 22:41:51.891525: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F477CE0>> 0 decibels
+when 2026-12-28 22:41:51.891531: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F477E10>> 0 decibels
+when 2026-12-28 22:41:51.970130: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F560910>> 0 decibels
+when 2026-12-28 22:41:51.970153: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F53A690>> 0 decibels
+when 2026-12-28 22:41:51.970165: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F53A7B0>> 0 decibels
+when 2026-12-28 22:41:51.913916: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F560E10>> 55 decibels
+when 2026-12-28 22:41:52.005173: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F4DAC50>> 0 decibels
+when 2026-12-28 22:41:52.005179: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F4DB350>> 0 decibels
+when 2026-12-28 22:41:52.005163: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F413C50>> 55 decibels
+when 2026-12-28 22:41:52.010259: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F413D90>> 0 decibels
+when 2026-12-28 22:41:52.010275: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F4DAD50>> 0 decibels
+when 2026-12-28 22:41:52.010281: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F4D9F50>> 0 decibels
+when 2026-12-28 22:41:52.010259: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F4139D0>> 0 decibels
+when 2026-12-28 22:41:52.106841: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F413B10>> 0 decibels
+when 2026-12-28 22:41:52.106866: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F4A27B0>> 0 decibels
+when 2026-12-28 22:41:52.106880: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F4A2D50>> 0 decibels
+when 2026-12-28 22:41:51.988261: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F561090>> 0 decibels
+when 2026-12-28 22:41:51.988277: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F4EE360>> 0 decibels
+when 2026-12-28 22:41:51.988287: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F4EE470>> 0 decibels
+when 2026-12-28 22:41:51.876214: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F564AD0>> 0 decibels
+when 2026-12-28 22:41:51.876240: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F564D70>> 0 decibels
+when 2026-12-28 22:41:51.876256: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F564EC0>> 0 decibels
+when 2026-12-28 22:41:51.958760: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2EEF5F90>> 0 decibels
+when 2026-12-28 22:41:51.958769: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F56C2B0>> 0 decibels
+when 2026-12-28 22:41:51.958775: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F56C3E0>> 0 decibels
+when 2026-12-28 22:41:51.977675: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002EF2F560910>> 0 decibels
+when 2026-12-28 22:41:51.977689: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002EF2F4EDD00>> 0 decibels
+when 2026-12-28 22:41:51.977696: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002EF2F4ED9D0>> 0 decibels
+when 2026-12-28 22:43:31.639556: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3EA65090>> 0 decibels
+when 2026-12-28 22:43:31.639569: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3EA651D0>> 0 decibels
+when 2026-12-28 22:43:31.639523: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3EA64E10>> 0 decibels
+when 2026-12-28 22:43:31.639585: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3EA65310>> 700 decibels
+when 2026-12-28 22:43:31.640888: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3EA65090>> 30 decibels
+when 2026-12-28 22:43:31.644645: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3EA64F50>> 0 decibels
+when 2026-12-28 22:43:31.644659: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3E973BB0>> 0 decibels
+when 2026-12-28 22:43:31.644667: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3E973CE0>> 0 decibels
+when 2026-12-28 22:43:31.692267: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3EA64690>> 0 decibels
+when 2026-12-28 22:43:31.692285: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3EA3A570>> 0 decibels
+when 2026-12-28 22:43:31.692297: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3EA3A690>> 0 decibels
+when 2026-12-28 22:43:31.659538: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3EA64B90>> 55 decibels
+when 2026-12-28 22:43:31.705690: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3E9DE450>> 0 decibels
+when 2026-12-28 22:43:31.705695: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3E9DEB50>> 0 decibels
+when 2026-12-28 22:43:31.705666: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3E92F9D0>> 55 decibels
+when 2026-12-28 22:43:31.708630: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3E92FB10>> 0 decibels
+when 2026-12-28 22:43:31.708645: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3E9DE550>> 0 decibels
+when 2026-12-28 22:43:31.708652: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3E9DD750>> 0 decibels
+when 2026-12-28 22:43:31.708630: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3E92F750>> 0 decibels
+when 2026-12-28 22:43:31.773663: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3E92F890>> 0 decibels
+when 2026-12-28 22:43:31.773733: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3E9A27B0>> 0 decibels
+when 2026-12-28 22:43:31.773741: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3E9A2D50>> 0 decibels
+when 2026-12-28 22:43:31.699782: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3EA64E10>> 0 decibels
+when 2026-12-28 22:43:31.699985: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3E9EE360>> 0 decibels
+when 2026-12-28 22:43:31.700014: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3E9EE470>> 0 decibels
+when 2026-12-28 22:43:31.638235: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3EA68980>> 0 decibels
+when 2026-12-28 22:43:31.638246: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3EA68C20>> 0 decibels
+when 2026-12-28 22:43:31.638252: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3EA68D70>> 0 decibels
+when 2026-12-28 22:43:31.691378: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3E3F5F90>> 0 decibels
+when 2026-12-28 22:43:31.691388: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3EA6C180>> 0 decibels
+when 2026-12-28 22:43:31.691394: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3EA6C2B0>> 0 decibels
+when 2026-12-28 22:43:31.695739: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000029C3EA64690>> 0 decibels
+when 2026-12-28 22:43:31.695751: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000029C3E9EDD00>> 0 decibels
+when 2026-12-28 22:43:31.695756: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000029C3E9ED9D0>> 0 decibels
+when 2026-12-28 22:44:08.489350: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CD01310>> 0 decibels
+when 2026-12-28 22:44:08.489354: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CD01450>> 0 decibels
+when 2026-12-28 22:44:08.489342: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CD01090>> 0 decibels
+when 2026-12-28 22:44:08.489365: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CD01590>> 700 decibels
+when 2026-12-28 22:44:08.490076: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CD01310>> 30 decibels
+when 2026-12-28 22:44:08.494068: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CD011D0>> 0 decibels
+when 2026-12-28 22:44:08.494079: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CC17CE0>> 0 decibels
+when 2026-12-28 22:44:08.494085: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CC17E10>> 0 decibels
+when 2026-12-28 22:44:08.555489: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CD00910>> 0 decibels
+when 2026-12-28 22:44:08.555500: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CCDA690>> 0 decibels
+when 2026-12-28 22:44:08.555506: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CCDA7B0>> 0 decibels
+when 2026-12-28 22:44:08.512724: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CD00E10>> 55 decibels
+when 2026-12-28 22:44:08.566325: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CC7AC50>> 0 decibels
+when 2026-12-28 22:44:08.566332: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CC7B350>> 0 decibels
+when 2026-12-28 22:44:08.566313: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CBB3C50>> 55 decibels
+when 2026-12-28 22:44:08.574474: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CBB3D90>> 0 decibels
+when 2026-12-28 22:44:08.574484: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CC7AD50>> 0 decibels
+when 2026-12-28 22:44:08.574490: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CC79F50>> 0 decibels
+when 2026-12-28 22:44:08.574474: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CBB39D0>> 0 decibels
+when 2026-12-28 22:44:08.634920: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CBB3B10>> 55 decibels
+when 2026-12-28 22:44:08.634928: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CC427B0>> 0 decibels
+when 2026-12-28 22:44:08.634933: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CC42D50>> 0 decibels
+when 2026-12-28 22:44:08.563138: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CD01090>> 0 decibels
+when 2026-12-28 22:44:08.563161: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CC8E360>> 0 decibels
+when 2026-12-28 22:44:08.563174: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CC8E470>> 0 decibels
+when 2026-12-28 22:44:08.488077: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CD04AD0>> 0 decibels
+when 2026-12-28 22:44:08.488098: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CD04D70>> 0 decibels
+when 2026-12-28 22:44:08.488109: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CD04EC0>> 0 decibels
+when 2026-12-28 22:44:08.549788: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0C695F90>> 0 decibels
+when 2026-12-28 22:44:08.549798: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CD0C2B0>> 0 decibels
+when 2026-12-28 22:44:08.549803: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CD0C3E0>> 0 decibels
+when 2026-12-28 22:44:08.560594: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000002AB0CD00910>> 0 decibels
+when 2026-12-28 22:44:08.560604: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000002AB0CC8DD00>> 0 decibels
+when 2026-12-28 22:44:08.560610: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000002AB0CC8D9D0>> 0 decibels
+when 2026-12-28 22:45:32.056542: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14CD5090>> 0 decibels
+when 2026-12-28 22:45:32.056553: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14CD51D0>> 0 decibels
+when 2026-12-28 22:45:32.056519: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14CD4E10>> 0 decibels
+when 2026-12-28 22:45:32.056571: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14CD5310>> 700 decibels
+when 2026-12-28 22:45:32.058249: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14CD5090>> 30 decibels
+when 2026-12-28 22:45:32.069578: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14CD4F50>> 0 decibels
+when 2026-12-28 22:45:32.069590: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14BE3BB0>> 0 decibels
+when 2026-12-28 22:45:32.069597: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14BE3CE0>> 0 decibels
+when 2026-12-28 22:45:32.147063: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14CD4690>> 0 decibels
+when 2026-12-28 22:45:32.147073: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14CAA570>> 0 decibels
+when 2026-12-28 22:45:32.147079: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14CAA690>> 0 decibels
+when 2026-12-28 22:45:32.096939: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14CD4B90>> 55 decibels
+when 2026-12-28 22:45:32.165072: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14C4E450>> 0 decibels
+when 2026-12-28 22:45:32.165078: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14C4EB50>> 0 decibels
+when 2026-12-28 22:45:32.165061: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14B9F9D0>> 55 decibels
+when 2026-12-28 22:45:32.174121: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14B9FB10>> 0 decibels
+when 2026-12-28 22:45:32.174132: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14C4E550>> 0 decibels
+when 2026-12-28 22:45:32.174138: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14C4D750>> 0 decibels
+when 2026-12-28 22:45:32.174121: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14B9F750>> 0 decibels
+when 2026-12-28 22:45:32.247824: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14B9F890>> 55 decibels
+when 2026-12-28 22:45:32.247841: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14C127B0>> 0 decibels
+when 2026-12-28 22:45:32.247851: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14C12D50>> 0 decibels
+when 2026-12-28 22:45:32.156283: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14CD4E10>> 0 decibels
+when 2026-12-28 22:45:32.156295: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14C5E360>> 0 decibels
+when 2026-12-28 22:45:32.156305: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14C5E470>> 0 decibels
+when 2026-12-28 22:45:32.055171: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14CD8980>> 0 decibels
+when 2026-12-28 22:45:32.055184: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14CD8C20>> 0 decibels
+when 2026-12-28 22:45:32.055192: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14CD8D70>> 0 decibels
+when 2026-12-28 22:45:32.142150: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14665F90>> 0 decibels
+when 2026-12-28 22:45:32.142170: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14CE0180>> 0 decibels
+when 2026-12-28 22:45:32.142180: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14CE02B0>> 0 decibels
+when 2026-12-28 22:45:32.152115: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001EC14CD4690>> 0 decibels
+when 2026-12-28 22:45:32.152124: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001EC14C5DD00>> 0 decibels
+when 2026-12-28 22:45:32.152130: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001EC14C5D9D0>> 0 decibels
+when 2026-12-28 22:46:00.919871: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2EE1310>> 0 decibels
+when 2026-12-28 22:46:00.919876: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2EE1450>> 0 decibels
+when 2026-12-28 22:46:00.919859: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2EE1090>> 0 decibels
+when 2026-12-28 22:46:00.919890: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2EE1590>> 700 decibels
+when 2026-12-28 22:46:00.920669: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2EE1310>> 30 decibels
+when 2026-12-28 22:46:00.924982: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2EE11D0>> 0 decibels
+when 2026-12-28 22:46:00.924996: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2DF7CE0>> 0 decibels
+when 2026-12-28 22:46:00.925004: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2DF7E10>> 0 decibels
+when 2026-12-28 22:46:00.981022: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2EE0910>> 0 decibels
+when 2026-12-28 22:46:00.981034: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2EBA690>> 0 decibels
+when 2026-12-28 22:46:00.981039: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2EBA7B0>> 0 decibels
+when 2026-12-28 22:46:00.945666: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2EE0E10>> 55 decibels
+when 2026-12-28 22:46:00.994079: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2E5AC50>> 0 decibels
+when 2026-12-28 22:46:00.994086: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2E5B350>> 0 decibels
+when 2026-12-28 22:46:00.994070: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2D93C50>> 55 decibels
+when 2026-12-28 22:46:01.004167: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2D93D90>> 0 decibels
+when 2026-12-28 22:46:01.004181: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2E5AD50>> 0 decibels
+when 2026-12-28 22:46:01.004189: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2E59F50>> 0 decibels
+when 2026-12-28 22:46:01.004167: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2D939D0>> 0 decibels
+when 2026-12-28 22:46:01.094614: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2D93B10>> 0 decibels
+when 2026-12-28 22:46:01.094628: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2E227B0>> 0 decibels
+when 2026-12-28 22:46:01.094637: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2E22D50>> 0 decibels
+when 2026-12-28 22:46:00.989844: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2EE1090>> 0 decibels
+when 2026-12-28 22:46:00.989858: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2E6E360>> 0 decibels
+when 2026-12-28 22:46:00.989866: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2E6E470>> 0 decibels
+when 2026-12-28 22:46:00.918354: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2EE4AD0>> 0 decibels
+when 2026-12-28 22:46:00.918375: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2EE4D70>> 0 decibels
+when 2026-12-28 22:46:00.918384: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2EE4EC0>> 0 decibels
+when 2026-12-28 22:46:00.977166: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2875F90>> 0 decibels
+when 2026-12-28 22:46:00.977180: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2EEC2B0>> 0 decibels
+when 2026-12-28 22:46:00.977186: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2EEC3E0>> 0 decibels
+when 2026-12-28 22:46:00.986876: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000294A2EE0910>> 0 decibels
+when 2026-12-28 22:46:00.986887: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000294A2E6DD00>> 0 decibels
+when 2026-12-28 22:46:00.986892: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000294A2E6D9D0>> 0 decibels
+when 2026-12-28 22:46:47.440292: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C35945090>> 0 decibels
+when 2026-12-28 22:46:47.440298: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C359451D0>> 0 decibels
+when 2026-12-28 22:46:47.440268: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C35944E10>> 0 decibels
+when 2026-12-28 22:46:47.440310: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C35945310>> 700 decibels
+when 2026-12-28 22:46:47.441313: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C35945090>> 30 decibels
+when 2026-12-28 22:46:47.445575: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C35944F50>> 0 decibels
+when 2026-12-28 22:46:47.445588: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C35853BB0>> 0 decibels
+when 2026-12-28 22:46:47.445595: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C35853CE0>> 0 decibels
+when 2026-12-28 22:46:47.512264: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C35944690>> 0 decibels
+when 2026-12-28 22:46:47.512278: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C3591A570>> 0 decibels
+when 2026-12-28 22:46:47.512286: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C3591A690>> 0 decibels
+when 2026-12-28 22:46:47.477969: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C35944B90>> 55 decibels
+when 2026-12-28 22:46:47.542316: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C358BE450>> 0 decibels
+when 2026-12-28 22:46:47.542324: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C358BEB50>> 0 decibels
+when 2026-12-28 22:46:47.542305: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C3580F9D0>> 55 decibels
+when 2026-12-28 22:46:47.556125: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C3580FB10>> 0 decibels
+when 2026-12-28 22:46:47.556136: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C358BE550>> 0 decibels
+when 2026-12-28 22:46:47.556142: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C358BD750>> 0 decibels
+when 2026-12-28 22:46:47.556125: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C3580F750>> 0 decibels
+when 2026-12-28 22:46:47.654580: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C3580F890>> 55 decibels
+when 2026-12-28 22:46:47.654655: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C358827B0>> 0 decibels
+when 2026-12-28 22:46:47.654665: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C35882D50>> 0 decibels
+when 2026-12-28 22:46:47.531169: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C35944E10>> 0 decibels
+when 2026-12-28 22:46:47.531179: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C358CE360>> 0 decibels
+when 2026-12-28 22:46:47.531185: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C358CE470>> 0 decibels
+when 2026-12-28 22:46:47.438976: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C35948980>> 0 decibels
+when 2026-12-28 22:46:47.438990: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C35948C20>> 0 decibels
+when 2026-12-28 22:46:47.438997: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C35948D70>> 0 decibels
+when 2026-12-28 22:46:47.510929: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C352D5F90>> 0 decibels
+when 2026-12-28 22:46:47.510939: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C3594C180>> 0 decibels
+when 2026-12-28 22:46:47.510943: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C3594C2B0>> 0 decibels
+when 2026-12-28 22:46:47.523590: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x0000025C35944690>> 0 decibels
+when 2026-12-28 22:46:47.523600: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x0000025C358CDD00>> 0 decibels
+when 2026-12-28 22:46:47.523605: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x0000025C358CD9D0>> 0 decibels
+when 2026-12-28 22:47:59.531994: got 0 decibels
+when 2026-12-28 22:47:59.532013: got 0 decibels
+when 2026-12-28 22:47:59.532022: got 0 decibels
+when 2026-12-28 22:47:59.536849: got 0 decibels
+when 2026-12-28 22:47:59.536857: got 0 decibels
+when 2026-12-28 22:47:59.536827: got 0 decibels
+when 2026-12-28 22:47:59.536887: got 700 decibels
+when 2026-12-28 22:47:59.539005: got 30 decibels
+when 2026-12-28 22:47:59.605517: got 55 decibels
+when 2026-12-28 22:47:59.552955: got 0 decibels
+when 2026-12-28 22:47:59.552969: got 0 decibels
+when 2026-12-28 22:47:59.552977: got 0 decibels
+when 2026-12-28 22:47:59.690671: got 0 decibels
+when 2026-12-28 22:47:59.690682: got 0 decibels
+when 2026-12-28 22:47:59.690689: got 0 decibels
+when 2026-12-28 22:47:59.702306: got 0 decibels
+when 2026-12-28 22:47:59.702330: got 0 decibels
+when 2026-12-28 22:47:59.702342: got 0 decibels
+when 2026-12-28 22:47:59.712759: got 55 decibels
+when 2026-12-28 22:47:59.712772: got 0 decibels
+when 2026-12-28 22:47:59.712780: got 0 decibels
+when 2026-12-28 22:47:59.723121: got 0 decibels
+when 2026-12-28 22:47:59.723121: got 0 decibels
+when 2026-12-28 22:47:59.723140: got 0 decibels
+when 2026-12-28 22:47:59.723148: got 0 decibels
+when 2026-12-28 22:47:59.834596: got 55 decibels
+when 2026-12-28 22:47:59.834611: got 0 decibels
+when 2026-12-28 22:47:59.834620: got 0 decibels
+when 2026-12-28 22:48:28.529711: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED4141310>> 0 decibels
+when 2026-12-28 22:48:28.529716: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED4141450>> 0 decibels
+when 2026-12-28 22:48:28.529694: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED4141090>> 0 decibels
+when 2026-12-28 22:48:28.529727: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED4141590>> 700 decibels
+when 2026-12-28 22:48:28.530710: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED4141310>> 30 decibels
+when 2026-12-28 22:48:28.539107: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED41411D0>> 0 decibels
+when 2026-12-28 22:48:28.539116: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED4057CE0>> 0 decibels
+when 2026-12-28 22:48:28.539121: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED4057E10>> 0 decibels
+when 2026-12-28 22:48:28.604772: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED4140910>> 0 decibels
+when 2026-12-28 22:48:28.604786: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED411A690>> 0 decibels
+when 2026-12-28 22:48:28.604815: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED411A7B0>> 0 decibels
+when 2026-12-28 22:48:28.561138: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED4140E10>> 55 decibels
+when 2026-12-28 22:48:28.625342: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED40BAC50>> 0 decibels
+when 2026-12-28 22:48:28.625348: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED40BB350>> 0 decibels
+when 2026-12-28 22:48:28.625329: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED3FF3C50>> 55 decibels
+when 2026-12-28 22:48:28.628976: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED3FF3D90>> 0 decibels
+when 2026-12-28 22:48:28.628989: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED40BAD50>> 0 decibels
+when 2026-12-28 22:48:28.628997: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED40B9F50>> 0 decibels
+when 2026-12-28 22:48:28.628976: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED3FF39D0>> 0 decibels
+when 2026-12-28 22:48:28.691283: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED3FF3B10>> 55 decibels
+when 2026-12-28 22:48:28.691291: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED40827B0>> 0 decibels
+when 2026-12-28 22:48:28.691297: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED4082D50>> 0 decibels
+when 2026-12-28 22:48:28.618767: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED4141090>> 0 decibels
+when 2026-12-28 22:48:28.618777: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED40CE360>> 0 decibels
+when 2026-12-28 22:48:28.618782: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED40CE470>> 0 decibels
+when 2026-12-28 22:48:28.528364: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED4144AD0>> 0 decibels
+when 2026-12-28 22:48:28.528381: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED4144D70>> 0 decibels
+when 2026-12-28 22:48:28.528395: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED4144EC0>> 0 decibels
+when 2026-12-28 22:48:28.595731: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED3AD5F90>> 0 decibels
+when 2026-12-28 22:48:28.595743: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED414C2B0>> 0 decibels
+when 2026-12-28 22:48:28.595749: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED414C3E0>> 0 decibels
+when 2026-12-28 22:48:28.611517: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x000001DED4140910>> 0 decibels
+when 2026-12-28 22:48:28.611527: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x000001DED40CDD00>> 0 decibels
+when 2026-12-28 22:48:28.611533: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x000001DED40CD9D0>> 0 decibels
+when 2026-12-28 22:49:58.467704: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F16F5090>> 0 decibels
+when 2026-12-28 22:49:58.467710: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F16F51D0>> 0 decibels
+when 2026-12-28 22:49:58.467685: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F16F4E10>> 0 decibels
+when 2026-12-28 22:49:58.467726: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F16F5310>> 700 decibels
+when 2026-12-28 22:49:58.468996: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F16F5090>> 30 decibels
+when 2026-12-28 22:49:58.474022: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F16F4F50>> 0 decibels
+when 2026-12-28 22:49:58.474036: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F1603BB0>> 0 decibels
+when 2026-12-28 22:49:58.474043: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F1603CE0>> 0 decibels
+when 2026-12-28 22:49:58.537621: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F16F4690>> 0 decibels
+when 2026-12-28 22:49:58.537634: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F16CA570>> 0 decibels
+when 2026-12-28 22:49:58.537641: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F16CA690>> 0 decibels
+when 2026-12-28 22:49:58.496706: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F16F4B90>> 55 decibels
+when 2026-12-28 22:49:58.564266: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F166E450>> 0 decibels
+when 2026-12-28 22:49:58.564272: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F166EB50>> 0 decibels
+when 2026-12-28 22:49:58.564255: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F15BF9D0>> 55 decibels
+when 2026-12-28 22:49:58.574081: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F15BFB10>> 0 decibels
+when 2026-12-28 22:49:58.574093: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F166E550>> 0 decibels
+when 2026-12-28 22:49:58.574104: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F166D750>> 0 decibels
+when 2026-12-28 22:49:58.574081: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F15BF750>> 0 decibels
+when 2026-12-28 22:49:58.714782: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F15BF890>> 55 decibels
+when 2026-12-28 22:49:58.714799: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F16325D0>> 0 decibels
+when 2026-12-28 22:49:58.714810: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F1632B70>> 0 decibels
+when 2026-12-28 22:49:58.550582: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F16F4E10>> 0 decibels
+when 2026-12-28 22:49:58.550594: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F167E360>> 0 decibels
+when 2026-12-28 22:49:58.550601: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F167E470>> 0 decibels
+when 2026-12-28 22:49:58.466049: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F16F8980>> 0 decibels
+when 2026-12-28 22:49:58.466066: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F16F8C20>> 0 decibels
+when 2026-12-28 22:49:58.466075: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F16F8D70>> 0 decibels
+when 2026-12-28 22:49:58.533025: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F1084B90>> 0 decibels
+when 2026-12-28 22:49:58.533037: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F16FC180>> 0 decibels
+when 2026-12-28 22:49:58.533044: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F16FC2B0>> 0 decibels
+when 2026-12-28 22:49:58.544619: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000245F16F4690>> 0 decibels
+when 2026-12-28 22:49:58.544639: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000245F167DD00>> 0 decibels
+when 2026-12-28 22:49:58.544645: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000245F167D9D0>> 0 decibels
+when 2026-12-28 22:50:26.853560: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC631310>> 0 decibels
+when 2026-12-28 22:50:26.853573: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC631450>> 0 decibels
+when 2026-12-28 22:50:26.853545: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC631090>> 0 decibels
+when 2026-12-28 22:50:26.853588: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC631590>> 700 decibels
+when 2026-12-28 22:50:26.854725: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC631310>> 30 decibels
+when 2026-12-28 22:50:26.859031: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC6311D0>> 0 decibels
+when 2026-12-28 22:50:26.859042: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC547CE0>> 0 decibels
+when 2026-12-28 22:50:26.859047: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC547E10>> 0 decibels
+when 2026-12-28 22:50:26.905272: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC630910>> 0 decibels
+when 2026-12-28 22:50:26.905284: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC60A450>> 0 decibels
+when 2026-12-28 22:50:26.905289: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC60A570>> 0 decibels
+when 2026-12-28 22:50:26.910047: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC5B9D00>> 0 decibels
+when 2026-12-28 22:50:26.910055: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC5B99D0>> 0 decibels
+when 2026-12-28 22:50:26.851805: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC634AD0>> 0 decibels
+when 2026-12-28 22:50:26.851827: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC634D70>> 0 decibels
+when 2026-12-28 22:50:26.851839: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC634EC0>> 0 decibels
+when 2026-12-28 22:50:26.880957: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC630E10>> 55 decibels
+when 2026-12-28 22:50:26.904435: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CBFC5F90>> 0 decibels
+when 2026-12-28 22:50:26.904446: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC63C2B0>> 0 decibels
+when 2026-12-28 22:50:26.904451: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC63C3E0>> 0 decibels
+when 2026-12-28 22:50:26.910027: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC630910>> 55 decibels
+when 2026-12-28 22:50:26.917301: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC631090>> 0 decibels
+when 2026-12-28 22:50:26.917315: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC5B98C0>> 0 decibels
+when 2026-12-28 22:50:26.917322: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC5B9AE0>> 0 decibels
+when 2026-12-28 22:50:26.917301: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC6311D0>> 0 decibels
+when 2026-12-28 22:50:26.973319: <bound method Hub.operation of <lr_twenty_one.Hub object at 0x00000244CC631310>> 55 decibels
+when 2026-12-28 22:50:26.973327: <bound method Hub.operation of <lr_twenty_one.RemoteHub object at 0x00000244CC5AB250>> 0 decibels
+when 2026-12-28 22:50:26.973337: <bound method Hub.operation of <lr_twenty_one.ThemeHub object at 0x00000244CC5AB350>> 0 decibels
+when 2026-12-28 22:51:42.189887: got 0 decibels
+when 2026-12-28 22:51:42.189899: got 0 decibels
+when 2026-12-28 22:51:42.189906: got 0 decibels
+when 2026-12-28 22:51:42.192360: got 0 decibels
+when 2026-12-28 22:51:42.192369: got 0 decibels
+when 2026-12-28 22:51:42.192339: got 0 decibels
+when 2026-12-28 22:51:42.192386: got 700 decibels
+when 2026-12-28 22:51:42.194537: got 30 decibels
+when 2026-12-28 22:51:42.227294: got 55 decibels
+when 2026-12-28 22:51:42.203997: got 0 decibels
+when 2026-12-28 22:51:42.204007: got 0 decibels
+when 2026-12-28 22:51:42.204013: got 0 decibels
+when 2026-12-28 22:51:42.261057: got 0 decibels
+when 2026-12-28 22:51:42.261070: got 0 decibels
+when 2026-12-28 22:51:42.261079: got 0 decibels
+when 2026-12-28 22:51:42.264584: got 0 decibels
+when 2026-12-28 22:51:42.264596: got 0 decibels
+when 2026-12-28 22:51:42.264603: got 0 decibels
+when 2026-12-28 22:51:42.271180: got 55 decibels
+when 2026-12-28 22:51:42.271191: got 0 decibels
+when 2026-12-28 22:51:42.271197: got 0 decibels
+when 2026-12-28 22:51:42.277120: got 0 decibels
+when 2026-12-28 22:51:42.277120: got 0 decibels
+when 2026-12-28 22:51:42.277134: got 0 decibels
+when 2026-12-28 22:51:42.277146: got 0 decibels
+when 2026-12-28 22:51:42.372602: got 55 decibels
+when 2026-12-28 22:51:42.372622: got 0 decibels
+when 2026-12-28 22:51:42.372635: got 0 decibels
+when 2026-12-28 22:51:55.075111: got 0 decibels
+when 2026-12-28 22:51:55.075132: got 0 decibels
+when 2026-12-28 22:51:55.075142: got 0 decibels
+when 2026-12-28 22:51:55.101944: got 0 decibels
+when 2026-12-28 22:51:55.101953: got 0 decibels
+when 2026-12-28 22:51:55.101929: got 0 decibels
+when 2026-12-28 22:51:55.101971: got 700 decibels
+when 2026-12-28 22:51:55.111439: got 30 decibels
+when 2026-12-28 22:51:55.375578: got 55 decibels
+when 2026-12-28 22:51:55.231055: got 0 decibels
+when 2026-12-28 22:51:55.231071: got 0 decibels
+when 2026-12-28 22:51:55.231079: got 0 decibels
+when 2026-12-28 22:51:55.489449: got 0 decibels
+when 2026-12-28 22:51:55.489463: got 0 decibels
+when 2026-12-28 22:51:55.489471: got 0 decibels
+when 2026-12-28 22:51:55.493571: got 0 decibels
+when 2026-12-28 22:51:55.493587: got 0 decibels
+when 2026-12-28 22:51:55.493597: got 0 decibels
+when 2026-12-28 22:51:55.520975: got 55 decibels
+when 2026-12-28 22:51:55.520991: got 0 decibels
+when 2026-12-28 22:51:55.521002: got 0 decibels
+when 2026-12-28 22:51:55.525186: got 0 decibels
+when 2026-12-28 22:51:55.525186: got 0 decibels
+when 2026-12-28 22:51:55.525195: got 0 decibels
+when 2026-12-28 22:51:55.525200: got 0 decibels
+when 2026-12-28 22:51:55.503675: got 0 decibels
+when 2026-12-28 22:51:55.503686: got 0 decibels
+when 2026-12-28 22:51:55.503694: got 0 decibels
+when 2026-12-28 22:51:55.510662: got 0 decibels
+when 2026-12-28 22:51:55.510676: got 0 decibels
+when 2026-12-28 22:51:55.510683: got 0 decibels
+when 2026-12-28 22:51:55.640270: got 55 decibels
+when 2026-12-28 22:51:55.640287: got 0 decibels
+when 2026-12-28 22:51:55.640296: got 0 decibels
+when 2026-12-28 22:55:32.944067: got 0 decibels
+when 2026-12-28 22:55:32.944093: got 0 decibels
+when 2026-12-28 22:55:32.944107: got 0 decibels
+when 2026-12-28 22:55:32.946998: got 0 decibels
+when 2026-12-28 22:55:32.947012: got 0 decibels
+when 2026-12-28 22:55:32.946976: got 0 decibels
+when 2026-12-28 22:55:32.947029: got 700 decibels
+when 2026-12-28 22:55:32.948844: got 30 decibels
+when 2026-12-28 22:55:32.985887: got 55 decibels
+when 2026-12-28 22:55:32.960235: got 0 decibels
+when 2026-12-28 22:55:32.960248: got 0 decibels
+when 2026-12-28 22:55:32.960254: got 0 decibels
+when 2026-12-28 22:55:33.025700: got 0 decibels
+when 2026-12-28 22:55:33.025714: got 0 decibels
+when 2026-12-28 22:55:33.025722: got 0 decibels
+when 2026-12-28 22:55:33.033025: got 0 decibels
+when 2026-12-28 22:55:33.033043: got 0 decibels
+when 2026-12-28 22:55:33.033055: got 0 decibels
+when 2026-12-28 22:55:33.051826: got 55 decibels
+when 2026-12-28 22:55:33.051838: got 0 decibels
+when 2026-12-28 22:55:33.051845: got 0 decibels
+when 2026-12-28 22:55:33.062183: got 0 decibels
+when 2026-12-28 22:55:33.062183: got 0 decibels
+when 2026-12-28 22:55:33.062210: got 0 decibels
+when 2026-12-28 22:55:33.062218: got 0 decibels
+when 2026-12-28 22:55:33.043066: got 0 decibels
+when 2026-12-28 22:55:33.043088: got 0 decibels
+when 2026-12-28 22:55:33.043095: got 0 decibels
+when 2026-12-28 22:55:33.050226: got 0 decibels
+when 2026-12-28 22:55:33.050246: got 0 decibels
+when 2026-12-28 22:55:33.050253: got 0 decibels
+when 2026-12-28 22:55:33.162309: got 55 decibels
+when 2026-12-28 22:55:33.162324: got 0 decibels
+when 2026-12-28 22:55:33.162332: got 0 decibels
+when 2026-12-28 22:55:38.098574: got 0 decibels
+when 2026-12-28 22:55:38.098591: got 0 decibels
+when 2026-12-28 22:55:38.098600: got 0 decibels
+when 2026-12-28 22:55:38.101270: got 0 decibels
+when 2026-12-28 22:55:38.118611: got 55 decibels
+when 2026-12-28 22:55:38.104164: got 0 decibels
+when 2026-12-28 22:55:38.104175: got 0 decibels
+when 2026-12-28 22:55:38.104181: got 0 decibels
+when 2026-12-28 22:55:38.147318: got 0 decibels
+when 2026-12-28 22:55:38.147329: got 0 decibels
+when 2026-12-28 22:55:38.147336: got 0 decibels
+when 2026-12-28 22:55:38.150288: got 0 decibels
+when 2026-12-28 22:55:38.150306: got 0 decibels
+when 2026-12-28 22:55:38.150312: got 0 decibels
+when 2026-12-28 22:55:38.165482: got 55 decibels
+when 2026-12-28 22:55:38.165501: got 0 decibels
+when 2026-12-28 22:55:38.165509: got 0 decibels
+when 2026-12-28 22:55:38.169995: got 0 decibels
+when 2026-12-28 22:55:38.169995: got 0 decibels
+when 2026-12-28 22:55:38.170006: got 0 decibels
+when 2026-12-28 22:55:38.170012: got 0 decibels
+when 2026-12-28 22:55:38.101253: got 0 decibels
+when 2026-12-28 22:55:38.101278: got 0 decibels
+when 2026-12-28 22:55:38.101296: got 700 decibels
+when 2026-12-28 22:55:38.157237: got 0 decibels
+when 2026-12-28 22:55:38.157257: got 0 decibels
+when 2026-12-28 22:55:38.157271: got 0 decibels
+when 2026-12-28 22:55:38.160546: got 0 decibels
+when 2026-12-28 22:55:38.160556: got 0 decibels
+when 2026-12-28 22:55:38.160562: got 0 decibels
+when 2026-12-28 22:55:38.279301: got 55 decibels
+when 2026-12-28 22:55:38.279322: got 0 decibels
+when 2026-12-28 22:55:38.279333: got 0 decibels
+when 2026-12-28 22:55:59.769433: got 0 decibels
+when 2026-12-28 22:55:59.769445: got 0 decibels
+when 2026-12-28 22:55:59.769451: got 0 decibels
+when 2026-12-28 22:55:59.772222: got 0 decibels
+when 2026-12-28 22:55:59.798849: got 55 decibels
+when 2026-12-28 22:55:59.775095: got 0 decibels
+when 2026-12-28 22:55:59.775109: got 0 decibels
+when 2026-12-28 22:55:59.775118: got 0 decibels
+when 2026-12-28 22:55:59.828524: got 0 decibels
+when 2026-12-28 22:55:59.828539: got 0 decibels
+when 2026-12-28 22:55:59.828553: got 0 decibels
+when 2026-12-28 22:55:59.833920: got 0 decibels
+when 2026-12-28 22:55:59.833937: got 0 decibels
+when 2026-12-28 22:55:59.833948: got 0 decibels
+when 2026-12-28 22:55:59.842688: got 55 decibels
+when 2026-12-28 22:55:59.842711: got 0 decibels
+when 2026-12-28 22:55:59.842724: got 0 decibels
+when 2026-12-28 22:55:59.849788: got 0 decibels
+when 2026-12-28 22:55:59.849788: got 0 decibels
+when 2026-12-28 22:55:59.849799: got 0 decibels
+when 2026-12-28 22:55:59.849805: got 0 decibels
+when 2026-12-28 22:55:59.772207: got 0 decibels
+when 2026-12-28 22:55:59.772229: got 0 decibels
+when 2026-12-28 22:55:59.772247: got 700 decibels
+when 2026-12-28 22:55:59.838565: got 0 decibels
+when 2026-12-28 22:55:59.838576: got 0 decibels
+when 2026-12-28 22:55:59.838582: got 0 decibels
+when 2026-12-28 22:55:59.841030: got 0 decibels
+when 2026-12-28 22:55:59.841036: got 0 decibels
+when 2026-12-28 22:55:59.841040: got 0 decibels
+when 2026-12-28 22:55:59.933313: got 55 decibels
+when 2026-12-28 22:55:59.933328: got 0 decibels
+when 2026-12-28 22:55:59.933336: got 0 decibels
+when 2026-12-28 22:56:34.730956: got 0 decibels
+when 2026-12-28 22:56:34.730968: got 0 decibels
+when 2026-12-28 22:56:34.730975: got 0 decibels
+when 2026-12-28 22:56:34.737529: got 0 decibels
+when 2026-12-28 22:56:34.737537: got 0 decibels
+when 2026-12-28 22:56:34.737511: got 0 decibels
+when 2026-12-28 22:56:34.737587: got 700 decibels
+when 2026-12-28 22:56:34.739664: got 30 decibels
+when 2026-12-28 22:56:34.760441: got 55 decibels
+when 2026-12-28 22:56:34.745500: got 0 decibels
+when 2026-12-28 22:56:34.745513: got 0 decibels
+when 2026-12-28 22:56:34.745519: got 0 decibels
+when 2026-12-28 22:56:34.798037: got 0 decibels
+when 2026-12-28 22:56:34.798047: got 0 decibels
+when 2026-12-28 22:56:34.798053: got 0 decibels
+when 2026-12-28 22:56:34.807193: got 0 decibels
+when 2026-12-28 22:56:34.807214: got 0 decibels
+when 2026-12-28 22:56:34.807228: got 0 decibels
+when 2026-12-28 22:56:34.826899: got 55 decibels
+when 2026-12-28 22:56:34.826911: got 0 decibels
+when 2026-12-28 22:56:34.826918: got 0 decibels
+when 2026-12-28 22:56:34.832794: got 0 decibels
+when 2026-12-28 22:56:34.832794: got 0 decibels
+when 2026-12-28 22:56:34.832805: got 0 decibels
+when 2026-12-28 22:56:34.832812: got 0 decibels
+when 2026-12-28 22:56:34.820342: got 0 decibels
+when 2026-12-28 22:56:34.820353: got 0 decibels
+when 2026-12-28 22:56:34.820359: got 0 decibels
+when 2026-12-28 22:56:34.825222: got 0 decibels
+when 2026-12-28 22:56:34.825239: got 0 decibels
+when 2026-12-28 22:56:34.825244: got 0 decibels
+when 2026-12-28 22:56:34.925819: got 55 decibels
+when 2026-12-28 22:56:34.925833: got 0 decibels
+when 2026-12-28 22:56:34.925841: got 0 decibels
+when 2026-12-28 22:57:07.216787: got 0 decibels
+when 2026-12-28 22:57:07.216809: got 0 decibels
+when 2026-12-28 22:57:07.216816: got 0 decibels
+when 2026-12-28 22:57:07.219143: got 0 decibels
+when 2026-12-28 22:57:07.219150: got 0 decibels
+when 2026-12-28 22:57:07.219130: got 0 decibels
+when 2026-12-28 22:57:07.219167: got 700 decibels
+when 2026-12-28 22:57:07.220618: got 30 decibels
+when 2026-12-28 22:57:07.247820: got 55 decibels
+when 2026-12-28 22:57:07.224413: got 0 decibels
+when 2026-12-28 22:57:07.224465: got 0 decibels
+when 2026-12-28 22:57:07.224496: got 0 decibels
+when 2026-12-28 22:57:07.321921: got 0 decibels
+when 2026-12-28 22:57:07.321933: got 0 decibels
+when 2026-12-28 22:57:07.321939: got 0 decibels
+when 2026-12-28 22:57:07.326998: got 0 decibels
+when 2026-12-28 22:57:07.327011: got 0 decibels
+when 2026-12-28 22:57:07.327018: got 0 decibels
+when 2026-12-28 22:57:07.338158: got 55 decibels
+when 2026-12-28 22:57:07.338178: got 0 decibels
+when 2026-12-28 22:57:07.338188: got 0 decibels
+when 2026-12-28 22:57:07.350974: got 0 decibels
+when 2026-12-28 22:57:07.350974: got 0 decibels
+when 2026-12-28 22:57:07.350984: got 0 decibels
+when 2026-12-28 22:57:07.350990: got 0 decibels
+when 2026-12-28 22:57:07.332063: got 0 decibels
+when 2026-12-28 22:57:07.332073: got 0 decibels
+when 2026-12-28 22:57:07.332079: got 0 decibels
+when 2026-12-28 22:57:07.432259: got 55 decibels
+when 2026-12-28 22:57:07.432278: got 0 decibels
+when 2026-12-28 22:57:07.432288: got 0 decibels
+when 2026-12-28 23:08:52.930706: got 0 decibels
+when 2026-12-28 23:08:52.930711: got 0 decibels
+when 2026-12-28 23:08:52.930696: got 0 decibels
+when 2026-12-28 23:08:52.930723: got 700 decibels
+when 2026-12-28 23:08:52.931651: got 30 decibels
+when 2026-12-28 23:08:52.961897: got 55 decibels
+when 2026-12-28 23:08:53.054565: got 0 decibels
+when 2026-12-28 23:08:53.054575: got 0 decibels
+when 2026-12-28 23:08:53.054580: got 0 decibels
+when 2026-12-28 23:08:53.068342: got 0 decibels
+when 2026-12-28 23:08:53.068360: got 0 decibels
+when 2026-12-28 23:08:53.068366: got 0 decibels
+when 2026-12-28 23:08:52.945585: got 0 decibels
+when 2026-12-28 23:08:52.945600: got 0 decibels
+when 2026-12-28 23:08:52.945606: got 0 decibels
+when 2026-12-28 23:08:52.858613: got 0 decibels
+when 2026-12-28 23:08:52.858633: got 0 decibels
+when 2026-12-28 23:08:52.858643: got 0 decibels
+when 2026-12-28 23:08:53.094994: got 0 decibels
+when 2026-12-28 23:08:53.095009: got 0 decibels
+when 2026-12-28 23:08:53.095017: got 0 decibels
+when 2026-12-28 23:08:53.097008: got 0 decibels
+when 2026-12-28 23:08:53.097024: got 0 decibels
+when 2026-12-28 23:08:53.097034: got 0 decibels
+when 2026-12-28 23:08:53.098727: got 55 decibels
+when 2026-12-28 23:08:53.098736: got 0 decibels
+when 2026-12-28 23:08:53.098742: got 0 decibels
+when 2026-12-28 23:08:53.221654: got 0 decibels
+when 2026-12-28 23:08:53.221669: got 0 decibels
+when 2026-12-28 23:08:53.221682: got 0 decibels
+when 2026-12-28 23:08:53.221654: got 0 decibels
+when 2026-12-28 23:08:54.146974: got 55 decibels
+when 2026-12-28 23:08:54.146989: got 0 decibels
+when 2026-12-28 23:08:54.146998: got 0 decibels
+when 2026-12-28 23:09:20.355248: got 0 decibels
+when 2026-12-28 23:09:20.355253: got 0 decibels
+when 2026-12-28 23:09:20.355227: got 0 decibels
+when 2026-12-28 23:09:20.355269: got 700 decibels
+when 2026-12-28 23:09:20.356075: got 30 decibels
+when 2026-12-28 23:09:20.389244: got 55 decibels
+when 2026-12-28 23:09:20.480417: got 0 decibels
+when 2026-12-28 23:09:20.480427: got 0 decibels
+when 2026-12-28 23:09:20.480435: got 0 decibels
+when 2026-12-28 23:09:20.487048: got 0 decibels
+when 2026-12-28 23:09:20.487060: got 0 decibels
+when 2026-12-28 23:09:20.487066: got 0 decibels
+when 2026-12-28 23:09:20.371108: got 0 decibels
+when 2026-12-28 23:09:20.371122: got 0 decibels
+when 2026-12-28 23:09:20.371129: got 0 decibels
+when 2026-12-28 23:09:20.297430: got 0 decibels
+when 2026-12-28 23:09:20.297453: got 0 decibels
+when 2026-12-28 23:09:20.297465: got 0 decibels
+when 2026-12-28 23:09:20.504252: got 0 decibels
+when 2026-12-28 23:09:20.504267: got 0 decibels
+when 2026-12-28 23:09:20.504276: got 0 decibels
+when 2026-12-28 23:09:20.507578: got 55 decibels
+when 2026-12-28 23:09:20.507599: got 0 decibels
+when 2026-12-28 23:09:20.507648: got 0 decibels
+when 2026-12-28 23:09:20.590345: got 0 decibels
+when 2026-12-28 23:09:20.590357: got 0 decibels
+when 2026-12-28 23:09:20.590375: got 0 decibels
+when 2026-12-28 23:09:20.590345: got 0 decibels
+when 2026-12-28 23:09:20.987952: got 55 decibels
+when 2026-12-28 23:09:20.987967: got 0 decibels
+when 2026-12-28 23:09:20.987974: got 0 decibels
+when 2026-12-28 23:10:41.571650: got 0 decibels
+when 2026-12-28 23:10:41.571659: got 0 decibels
+when 2026-12-28 23:10:41.571633: got 0 decibels
+when 2026-12-28 23:10:41.571683: got 700 decibels
+when 2026-12-28 23:10:41.572704: got 30 decibels
+when 2026-12-28 23:10:41.624142: got 55 decibels
+when 2026-12-28 23:10:41.779410: got 0 decibels
+when 2026-12-28 23:10:41.779421: got 0 decibels
+when 2026-12-28 23:10:41.779428: got 0 decibels
+when 2026-12-28 23:10:41.796560: got 0 decibels
+when 2026-12-28 23:10:41.796579: got 0 decibels
+when 2026-12-28 23:10:41.796590: got 0 decibels
+when 2026-12-28 23:10:41.605248: got 0 decibels
+when 2026-12-28 23:10:41.605263: got 0 decibels
+when 2026-12-28 23:10:41.605271: got 0 decibels
+when 2026-12-28 23:10:41.461493: got 0 decibels
+when 2026-12-28 23:10:41.461521: got 0 decibels
+when 2026-12-28 23:10:41.461531: got 0 decibels
+when 2026-12-28 23:10:41.819629: got 55 decibels
+when 2026-12-28 23:10:41.819643: got 0 decibels
+when 2026-12-28 23:10:41.819652: got 0 decibels
+when 2026-12-28 23:10:41.970094: got 0 decibels
+when 2026-12-28 23:10:41.970106: got 0 decibels
+when 2026-12-28 23:10:41.970119: got 0 decibels
+when 2026-12-28 23:10:41.970094: got 0 decibels
+when 2026-12-28 23:10:42.299970: got 55 decibels
+when 2026-12-28 23:10:42.300014: got 0 decibels
+when 2026-12-28 23:10:42.300035: got 0 decibels
+when 2026-12-28 23:11:10.313210: got 55 decibels
+when 2026-12-28 23:13:23.143295: got 55 decibels
+when 2026-12-28 23:14:06.610456: got 55 decibels
+when 2026-12-28 23:14:23.061896: got 0 decibels
+when 2026-12-28 23:14:23.061919: got 0 decibels
+when 2026-12-28 23:14:23.061932: got 0 decibels
+when 2026-12-28 23:14:23.064686: got 0 decibels
+when 2026-12-28 23:14:23.064699: got 0 decibels
+when 2026-12-28 23:14:23.064671: got 0 decibels
+when 2026-12-28 23:14:23.064718: got 700 decibels
+when 2026-12-28 23:14:23.066462: got 30 decibels
+when 2026-12-28 23:14:23.094483: got 55 decibels
+when 2026-12-28 23:14:23.070233: got 0 decibels
+when 2026-12-28 23:14:23.070244: got 0 decibels
+when 2026-12-28 23:14:23.070258: got 0 decibels
+when 2026-12-28 23:14:23.134406: got 0 decibels
+when 2026-12-28 23:14:23.134432: got 0 decibels
+when 2026-12-28 23:14:23.134439: got 0 decibels
+when 2026-12-28 23:14:23.137776: got 0 decibels
+when 2026-12-28 23:14:23.137786: got 0 decibels
+when 2026-12-28 23:14:23.137792: got 0 decibels
+when 2026-12-28 23:14:23.144952: got 55 decibels
+when 2026-12-28 23:14:23.144967: got 0 decibels
+when 2026-12-28 23:14:23.144974: got 0 decibels
+when 2026-12-28 23:14:23.153567: got 0 decibels
+when 2026-12-28 23:14:23.153567: got 0 decibels
+when 2026-12-28 23:14:23.153577: got 0 decibels
+when 2026-12-28 23:14:23.153583: got 0 decibels
+when 2026-12-28 23:14:23.317327: got 55 decibels
+when 2026-12-28 23:14:23.317343: got 0 decibels
+when 2026-12-28 23:14:23.317350: got 0 decibels
+when 2026-12-28 23:14:32.892756: got 0 decibels
+when 2026-12-28 23:14:32.892768: got 0 decibels
+when 2026-12-28 23:14:32.892774: got 0 decibels
+when 2026-12-28 23:14:32.897245: got 0 decibels
+when 2026-12-28 23:14:32.897252: got 0 decibels
+when 2026-12-28 23:14:32.897222: got 0 decibels
+when 2026-12-28 23:14:32.897269: got 700 decibels
+when 2026-12-28 23:14:32.898095: got 30 decibels
+when 2026-12-28 23:14:32.917486: got 55 decibels
+when 2026-12-28 23:14:32.903237: got 0 decibels
+when 2026-12-28 23:14:32.903251: got 0 decibels
+when 2026-12-28 23:14:32.903278: got 0 decibels
+when 2026-12-28 23:14:32.953120: got 0 decibels
+when 2026-12-28 23:14:32.953131: got 0 decibels
+when 2026-12-28 23:14:32.953138: got 0 decibels
+when 2026-12-28 23:14:32.961839: got 0 decibels
+when 2026-12-28 23:14:32.961851: got 0 decibels
+when 2026-12-28 23:14:32.961857: got 0 decibels
+when 2026-12-28 23:14:32.968594: got 55 decibels
+when 2026-12-28 23:14:32.968605: got 0 decibels
+when 2026-12-28 23:14:32.968611: got 0 decibels
+when 2026-12-28 23:14:32.979682: got 0 decibels
+when 2026-12-28 23:14:32.979682: got 0 decibels
+when 2026-12-28 23:14:32.979696: got 0 decibels
+when 2026-12-28 23:14:32.979703: got 0 decibels
+when 2026-12-28 23:14:33.051654: got 55 decibels
+when 2026-12-28 23:14:33.051669: got 0 decibels
+when 2026-12-28 23:14:33.051677: got 0 decibels
+when 2026-12-28 23:14:37.026558: got 0 decibels
+when 2026-12-28 23:14:37.026585: got 0 decibels
+when 2026-12-28 23:14:37.026591: got 0 decibels
+when 2026-12-28 23:14:37.029071: got 0 decibels
+when 2026-12-28 23:14:37.029079: got 0 decibels
+when 2026-12-28 23:14:37.029043: got 0 decibels
+when 2026-12-28 23:14:37.029111: got 700 decibels
+when 2026-12-28 23:14:37.030392: got 30 decibels
+when 2026-12-28 23:14:37.050929: got 55 decibels
+when 2026-12-28 23:14:37.039280: got 0 decibels
+when 2026-12-28 23:14:37.039302: got 0 decibels
+when 2026-12-28 23:14:37.039309: got 0 decibels
+when 2026-12-28 23:14:37.094844: got 0 decibels
+when 2026-12-28 23:14:37.094860: got 0 decibels
+when 2026-12-28 23:14:37.094867: got 0 decibels
+when 2026-12-28 23:14:37.105430: got 0 decibels
+when 2026-12-28 23:14:37.105443: got 0 decibels
+when 2026-12-28 23:14:37.105449: got 0 decibels
+when 2026-12-28 23:14:37.119120: got 55 decibels
+when 2026-12-28 23:14:37.119138: got 0 decibels
+when 2026-12-28 23:14:37.119143: got 0 decibels
+when 2026-12-28 23:14:37.130590: got 0 decibels
+when 2026-12-28 23:14:37.130590: got 0 decibels
+when 2026-12-28 23:14:37.130607: got 0 decibels
+when 2026-12-28 23:14:37.130613: got 0 decibels
+when 2026-12-28 23:14:37.115396: got 0 decibels
+when 2026-12-28 23:14:37.115406: got 0 decibels
+when 2026-12-28 23:14:37.115412: got 0 decibels
+when 2026-12-28 23:14:37.233090: got 55 decibels
+when 2026-12-28 23:14:37.233110: got 0 decibels
+when 2026-12-28 23:14:37.233123: got 0 decibels
+when 2026-12-28 23:25:44.061312: got 0 decibels
+when 2026-12-28 23:25:44.061324: got 0 decibels
+when 2026-12-28 23:25:44.061329: got 0 decibels
+when 2026-12-28 23:25:44.064084: got 0 decibels
+when 2026-12-28 23:25:44.064091: got 0 decibels
+when 2026-12-28 23:25:44.064060: got 0 decibels
+when 2026-12-28 23:25:44.064110: got 700 decibels
+when 2026-12-28 23:25:44.065186: got 30 decibels
+when 2026-12-28 23:25:44.084845: got 55 decibels
+when 2026-12-28 23:25:44.069216: got 0 decibels
+when 2026-12-28 23:25:44.069240: got 0 decibels
+when 2026-12-28 23:25:44.069351: got 0 decibels
+when 2026-12-28 23:25:44.109474: got 0 decibels
+when 2026-12-28 23:25:44.109486: got 0 decibels
+when 2026-12-28 23:25:44.109493: got 0 decibels
+when 2026-12-28 23:25:44.115934: got 0 decibels
+when 2026-12-28 23:25:44.115947: got 0 decibels
+when 2026-12-28 23:25:44.115954: got 0 decibels
+when 2026-12-28 23:25:44.122068: got 55 decibels
+when 2026-12-28 23:25:44.122108: got 0 decibels
+when 2026-12-28 23:25:44.122116: got 0 decibels
+when 2026-12-28 23:25:44.127768: got 0 decibels
+when 2026-12-28 23:25:44.127768: got 0 decibels
+when 2026-12-28 23:25:44.127779: got 0 decibels
+when 2026-12-28 23:25:44.127785: got 0 decibels
+when 2026-12-28 23:25:44.120146: got 0 decibels
+when 2026-12-28 23:25:44.120165: got 0 decibels
+when 2026-12-28 23:25:44.120176: got 0 decibels
+when 2026-12-28 23:25:44.187360: got 55 decibels
+when 2026-12-28 23:25:44.187378: got 0 decibels
+when 2026-12-28 23:25:44.187391: got 0 decibels
+when 2026-12-28 23:25:55.499995: got 0 decibels
+when 2026-12-28 23:25:55.500006: got 0 decibels
+when 2026-12-28 23:25:55.500012: got 0 decibels
+when 2026-12-28 23:25:55.503495: got 0 decibels
+when 2026-12-28 23:25:55.503502: got 0 decibels
+when 2026-12-28 23:25:55.503465: got 0 decibels
+when 2026-12-28 23:25:55.503522: got 700 decibels
+when 2026-12-28 23:25:55.504100: got 30 decibels
+when 2026-12-28 23:25:55.522841: got 55 decibels
+when 2026-12-28 23:25:55.513438: got 0 decibels
+when 2026-12-28 23:25:55.513481: got 0 decibels
+when 2026-12-28 23:25:55.513491: got 0 decibels
+when 2026-12-28 23:25:55.557982: got 0 decibels
+when 2026-12-28 23:25:55.557993: got 0 decibels
+when 2026-12-28 23:25:55.558000: got 0 decibels
+when 2026-12-28 23:25:55.565862: got 0 decibels
+when 2026-12-28 23:25:55.565876: got 0 decibels
+when 2026-12-28 23:25:55.565883: got 0 decibels
+when 2026-12-28 23:25:55.571781: got 55 decibels
+when 2026-12-28 23:25:55.571804: got 0 decibels
+when 2026-12-28 23:25:55.571810: got 0 decibels
+when 2026-12-28 23:25:55.578863: got 0 decibels
+when 2026-12-28 23:25:55.578863: got 0 decibels
+when 2026-12-28 23:25:55.578888: got 0 decibels
+when 2026-12-28 23:25:55.578902: got 0 decibels
+when 2026-12-28 23:25:55.570258: got 0 decibels
+when 2026-12-28 23:25:55.570269: got 0 decibels
+when 2026-12-28 23:25:55.570276: got 0 decibels
+when 2026-12-28 23:25:55.647291: got 55 decibels
+when 2026-12-28 23:25:55.647311: got 0 decibels
+when 2026-12-28 23:25:55.647321: got 0 decibels
+when 2026-12-28 23:26:01.794543: got 0 decibels
+when 2026-12-28 23:26:01.794573: got 0 decibels
+when 2026-12-28 23:26:01.794587: got 0 decibels
+when 2026-12-28 23:26:01.798357: got 0 decibels
+when 2026-12-28 23:26:01.798366: got 0 decibels
+when 2026-12-28 23:26:01.798331: got 0 decibels
+when 2026-12-28 23:26:01.798386: got 700 decibels
+when 2026-12-28 23:26:01.805796: got 30 decibels
+when 2026-12-28 23:26:01.831089: got 55 decibels
+when 2026-12-28 23:26:01.809618: got 0 decibels
+when 2026-12-28 23:26:01.809628: got 0 decibels
+when 2026-12-28 23:26:01.809633: got 0 decibels
+when 2026-12-28 23:26:01.928111: got 0 decibels
+when 2026-12-28 23:26:01.928122: got 0 decibels
+when 2026-12-28 23:26:01.928129: got 0 decibels
+when 2026-12-28 23:26:01.997520: got 0 decibels
+when 2026-12-28 23:26:01.997532: got 0 decibels
+when 2026-12-28 23:26:01.997538: got 0 decibels
+when 2026-12-28 23:26:02.034991: got 55 decibels
+when 2026-12-28 23:26:02.035010: got 0 decibels
+when 2026-12-28 23:26:02.035016: got 0 decibels
+when 2026-12-28 23:26:02.057132: got 0 decibels
+when 2026-12-28 23:26:02.057132: got 0 decibels
+when 2026-12-28 23:26:02.057144: got 0 decibels
+when 2026-12-28 23:26:02.057151: got 0 decibels
+when 2026-12-28 23:26:02.009989: got 0 decibels
+when 2026-12-28 23:26:02.009999: got 0 decibels
+when 2026-12-28 23:26:02.010005: got 0 decibels
+when 2026-12-28 23:26:02.143359: got 55 decibels
+when 2026-12-28 23:26:02.143379: got 0 decibels
+when 2026-12-28 23:26:02.143389: got 0 decibels
+when 2026-12-28 23:26:50.851966: got 0 decibels
+when 2026-12-28 23:26:50.851986: got 0 decibels
+when 2026-12-28 23:26:50.851996: got 0 decibels
+when 2026-12-28 23:26:50.857377: got 0 decibels
+when 2026-12-28 23:26:50.857389: got 0 decibels
+when 2026-12-28 23:26:50.857360: got 0 decibels
+when 2026-12-28 23:26:50.857407: got 700 decibels
+when 2026-12-28 23:26:50.860023: got 30 decibels
+when 2026-12-28 23:26:50.881912: got 55 decibels
+when 2026-12-28 23:26:50.868390: got 0 decibels
+when 2026-12-28 23:26:50.868405: got 0 decibels
+when 2026-12-28 23:26:50.868412: got 0 decibels
+when 2026-12-28 23:26:50.918186: got 0 decibels
+when 2026-12-28 23:26:50.918213: got 0 decibels
+when 2026-12-28 23:26:50.918220: got 0 decibels
+when 2026-12-28 23:26:50.922076: got 0 decibels
+when 2026-12-28 23:26:50.922089: got 0 decibels
+when 2026-12-28 23:26:50.922094: got 0 decibels
+when 2026-12-28 23:26:50.930748: got 55 decibels
+when 2026-12-28 23:26:50.930778: got 0 decibels
+when 2026-12-28 23:26:50.930789: got 0 decibels
+when 2026-12-28 23:26:50.937805: got 0 decibels
+when 2026-12-28 23:26:50.937805: got 0 decibels
+when 2026-12-28 23:26:50.937827: got 0 decibels
+when 2026-12-28 23:26:50.937839: got 0 decibels
+when 2026-12-28 23:26:50.926751: got 0 decibels
+when 2026-12-28 23:26:50.926761: got 0 decibels
+when 2026-12-28 23:26:50.926767: got 0 decibels
+when 2026-12-28 23:26:51.021618: got 55 decibels
+when 2026-12-28 23:26:51.021645: got 0 decibels
+when 2026-12-28 23:26:51.021656: got 0 decibels
+when 2026-12-28 23:28:32.696498: got 0 decibels
+when 2026-12-28 23:28:32.696509: got 0 decibels
+when 2026-12-28 23:28:32.696515: got 0 decibels
+when 2026-12-28 23:28:32.699037: got 0 decibels
+when 2026-12-28 23:28:32.699045: got 0 decibels
+when 2026-12-28 23:28:32.699010: got 0 decibels
+when 2026-12-28 23:28:32.699064: got 700 decibels
+when 2026-12-28 23:28:32.700574: got 30 decibels
+when 2026-12-28 23:28:32.718653: got 55 decibels
+when 2026-12-28 23:28:32.704008: got 0 decibels
+when 2026-12-28 23:28:32.704023: got 0 decibels
+when 2026-12-28 23:28:32.704031: got 0 decibels
+when 2026-12-28 23:28:32.745066: got 0 decibels
+when 2026-12-28 23:28:32.745080: got 0 decibels
+when 2026-12-28 23:28:32.745088: got 0 decibels
+when 2026-12-28 23:28:32.747647: got 0 decibels
+when 2026-12-28 23:28:32.747658: got 0 decibels
+when 2026-12-28 23:28:32.747664: got 0 decibels
+when 2026-12-28 23:28:32.753821: got 55 decibels
+when 2026-12-28 23:28:32.753858: got 0 decibels
+when 2026-12-28 23:28:32.753865: got 0 decibels
+when 2026-12-28 23:28:32.759518: got 0 decibels
+when 2026-12-28 23:28:32.759518: got 0 decibels
+when 2026-12-28 23:28:32.759535: got 0 decibels
+when 2026-12-28 23:28:32.759546: got 0 decibels
+when 2026-12-28 23:28:32.751183: got 0 decibels
+when 2026-12-28 23:28:32.751193: got 0 decibels
+when 2026-12-28 23:28:32.751201: got 0 decibels
+when 2026-12-28 23:28:32.819819: got 55 decibels
+when 2026-12-28 23:28:32.819834: got 0 decibels
+when 2026-12-28 23:28:32.819841: got 0 decibels
+when 2026-12-28 23:28:53.354356: got 0 decibels
+when 2026-12-28 23:28:53.354368: got 0 decibels
+when 2026-12-28 23:28:53.354374: got 0 decibels
+when 2026-12-28 23:28:53.358652: got 0 decibels
+when 2026-12-28 23:28:53.358662: got 0 decibels
+when 2026-12-28 23:28:53.358588: got 0 decibels
+when 2026-12-28 23:28:53.358683: got 700 decibels
+when 2026-12-28 23:28:53.363147: got 30 decibels
+when 2026-12-28 23:28:53.403377: got 55 decibels
+when 2026-12-28 23:28:53.376068: got 0 decibels
+when 2026-12-28 23:28:53.376080: got 0 decibels
+when 2026-12-28 23:28:53.376091: got 0 decibels
+when 2026-12-28 23:28:53.457144: got 0 decibels
+when 2026-12-28 23:28:53.457156: got 0 decibels
+when 2026-12-28 23:28:53.457163: got 0 decibels
+when 2026-12-28 23:28:53.460681: got 0 decibels
+when 2026-12-28 23:28:53.460692: got 0 decibels
+when 2026-12-28 23:28:53.460698: got 0 decibels
+when 2026-12-28 23:28:53.478827: got 55 decibels
+when 2026-12-28 23:28:53.478849: got 0 decibels
+when 2026-12-28 23:28:53.478858: got 0 decibels
+when 2026-12-28 23:28:53.496208: got 0 decibels
+when 2026-12-28 23:28:53.496208: got 0 decibels
+when 2026-12-28 23:28:53.496225: got 0 decibels
+when 2026-12-28 23:28:53.496278: got 0 decibels
+when 2026-12-28 23:28:53.469393: got 0 decibels
+when 2026-12-28 23:28:53.469403: got 0 decibels
+when 2026-12-28 23:28:53.469409: got 0 decibels
+when 2026-12-28 23:28:53.783864: got 55 decibels
+when 2026-12-28 23:28:53.783880: got 0 decibels
+when 2026-12-28 23:28:53.783886: got 0 decibels
+when 2026-12-28 23:29:14.143527: got 55 decibels
+when 2026-12-28 23:56:19.856160: got 55 decibels
+when 2026-12-28 23:56:36.248648: got 55 decibels
+when 2026-12-28 23:56:47.781549: got 0 decibels
+when 2026-12-28 23:56:47.781567: got 0 decibels
+when 2026-12-28 23:56:47.781580: got 0 decibels
+when 2026-12-28 23:56:47.785578: got 0 decibels
+when 2026-12-28 23:56:47.785594: got 0 decibels
+when 2026-12-28 23:56:47.785561: got 0 decibels
+when 2026-12-28 23:56:47.785613: got 700 decibels
+when 2026-12-28 23:56:47.787248: got 30 decibels
+when 2026-12-28 23:56:47.814253: got 55 decibels
+when 2026-12-28 23:56:47.791136: got 0 decibels
+when 2026-12-28 23:56:47.791149: got 0 decibels
+when 2026-12-28 23:56:47.791157: got 0 decibels
+when 2026-12-28 23:56:47.858523: got 0 decibels
+when 2026-12-28 23:56:47.858540: got 0 decibels
+when 2026-12-28 23:56:47.858546: got 0 decibels
+when 2026-12-28 23:56:47.865280: got 0 decibels
+when 2026-12-28 23:56:47.865290: got 0 decibels
+when 2026-12-28 23:56:47.865296: got 0 decibels
+when 2026-12-28 23:56:47.879616: got 55 decibels
+when 2026-12-28 23:56:47.879630: got 0 decibels
+when 2026-12-28 23:56:47.879636: got 0 decibels
+when 2026-12-28 23:56:47.919836: got 0 decibels
+when 2026-12-28 23:56:47.919836: got 0 decibels
+when 2026-12-28 23:56:47.919852: got 0 decibels
+when 2026-12-28 23:56:47.919860: got 0 decibels
+when 2026-12-28 23:56:47.876841: got 0 decibels
+when 2026-12-28 23:56:47.876861: got 0 decibels
+when 2026-12-28 23:56:47.876874: got 0 decibels
+when 2026-12-28 23:56:48.390316: got 55 decibels
+when 2026-12-28 23:56:48.390354: got 0 decibels
+when 2026-12-28 23:56:48.390369: got 0 decibels
+when 2026-12-28 23:57:40.412032: got 0 decibels
+when 2026-12-28 23:57:40.412067: got 0 decibels
+when 2026-12-28 23:57:40.412077: got 0 decibels
+when 2026-12-28 23:57:40.415083: got 0 decibels
+when 2026-12-28 23:57:40.415090: got 0 decibels
+when 2026-12-28 23:57:40.415069: got 0 decibels
+when 2026-12-28 23:57:40.415108: got 700 decibels
+when 2026-12-28 23:57:40.422495: got 30 decibels
+when 2026-12-28 23:57:40.447606: got 55 decibels
+when 2026-12-28 23:57:40.428402: got 0 decibels
+when 2026-12-28 23:57:40.428417: got 0 decibels
+when 2026-12-28 23:57:40.428423: got 0 decibels
+when 2026-12-28 23:57:40.558243: got 0 decibels
+when 2026-12-28 23:57:40.558254: got 0 decibels
+when 2026-12-28 23:57:40.558261: got 0 decibels
+when 2026-12-28 23:57:40.627941: got 0 decibels
+when 2026-12-28 23:57:40.627954: got 0 decibels
+when 2026-12-28 23:57:40.627961: got 0 decibels
+when 2026-12-28 23:57:40.694152: got 55 decibels
+when 2026-12-28 23:57:40.694173: got 0 decibels
+when 2026-12-28 23:57:40.694185: got 0 decibels
+when 2026-12-28 23:57:40.702272: got 0 decibels
+when 2026-12-28 23:57:40.702272: got 0 decibels
+when 2026-12-28 23:57:40.702286: got 0 decibels
+when 2026-12-28 23:57:40.702296: got 0 decibels
+when 2026-12-28 23:57:40.661286: got 0 decibels
+when 2026-12-28 23:57:40.661300: got 0 decibels
+when 2026-12-28 23:57:40.661309: got 0 decibels
+when 2026-12-28 23:57:40.819055: got 55 decibels
+when 2026-12-28 23:57:40.819072: got 0 decibels
+when 2026-12-28 23:57:40.819081: got 0 decibels
+when 2026-12-29 00:01:05.153384: got 0 decibels
+when 2026-12-29 00:01:05.153402: got 0 decibels
+when 2026-12-29 00:01:05.153414: got 0 decibels
+when 2026-12-29 00:01:05.157062: got 0 decibels
+when 2026-12-29 00:01:05.157070: got 0 decibels
+when 2026-12-29 00:01:05.157047: got 0 decibels
+when 2026-12-29 00:01:05.157087: got 700 decibels
+when 2026-12-29 00:01:05.159094: got 30 decibels
+when 2026-12-29 00:01:05.189790: got 55 decibels
+when 2026-12-29 00:01:05.166083: got 0 decibels
+when 2026-12-29 00:01:05.166098: got 0 decibels
+when 2026-12-29 00:01:05.166106: got 0 decibels
+when 2026-12-29 00:01:05.223341: got 0 decibels
+when 2026-12-29 00:01:05.223355: got 0 decibels
+when 2026-12-29 00:01:05.223363: got 0 decibels
+when 2026-12-29 00:01:05.229515: got 0 decibels
+when 2026-12-29 00:01:05.229537: got 0 decibels
+when 2026-12-29 00:01:05.229548: got 0 decibels
+when 2026-12-29 00:01:05.240280: got 55 decibels
+when 2026-12-29 00:01:05.240300: got 0 decibels
+when 2026-12-29 00:01:05.240308: got 0 decibels
+when 2026-12-29 00:01:05.253204: got 0 decibels
+when 2026-12-29 00:01:05.253204: got 0 decibels
+when 2026-12-29 00:01:05.253227: got 0 decibels
+when 2026-12-29 00:01:05.253237: got 0 decibels
+when 2026-12-29 00:01:05.236628: got 0 decibels
+when 2026-12-29 00:01:05.236641: got 0 decibels
+when 2026-12-29 00:01:05.236647: got 0 decibels
+when 2026-12-29 00:01:05.339199: got 55 decibels
+when 2026-12-29 00:01:05.339219: got 0 decibels
+when 2026-12-29 00:01:05.339230: got 0 decibels
+when 2026-12-29 00:01:44.398135: got 0 decibels
+when 2026-12-29 00:01:44.398156: got 0 decibels
+when 2026-12-29 00:01:44.398165: got 0 decibels
+when 2026-12-29 00:01:44.403270: got 0 decibels
+when 2026-12-29 00:01:44.403282: got 0 decibels
+when 2026-12-29 00:01:44.403254: got 0 decibels
+when 2026-12-29 00:01:44.403306: got 700 decibels
+when 2026-12-29 00:01:44.406803: got 30 decibels
+when 2026-12-29 00:01:44.434008: got 55 decibels
+when 2026-12-29 00:01:44.411082: got 0 decibels
+when 2026-12-29 00:01:44.411094: got 0 decibels
+when 2026-12-29 00:01:44.411101: got 0 decibels
+when 2026-12-29 00:01:44.498825: got 0 decibels
+when 2026-12-29 00:01:44.498843: got 0 decibels
+when 2026-12-29 00:01:44.498850: got 0 decibels
+when 2026-12-29 00:01:44.508182: got 0 decibels
+when 2026-12-29 00:01:44.508200: got 0 decibels
+when 2026-12-29 00:01:44.508209: got 0 decibels
+when 2026-12-29 00:01:44.520389: got 55 decibels
+when 2026-12-29 00:01:44.520411: got 0 decibels
+when 2026-12-29 00:01:44.520419: got 0 decibels
+when 2026-12-29 00:01:44.526811: got 0 decibels
+when 2026-12-29 00:01:44.526811: got 0 decibels
+when 2026-12-29 00:01:44.526866: got 0 decibels
+when 2026-12-29 00:01:44.526879: got 0 decibels
+when 2026-12-29 00:01:44.516035: got 0 decibels
+when 2026-12-29 00:01:44.516048: got 0 decibels
+when 2026-12-29 00:01:44.516056: got 0 decibels
+when 2026-12-29 00:01:44.860252: got 55 decibels
+when 2026-12-29 00:01:44.860433: got 0 decibels
+when 2026-12-29 00:01:44.860552: got 0 decibels
+when 2026-12-29 00:01:56.322938: got 0 decibels
+when 2026-12-29 00:01:56.322968: got 0 decibels
+when 2026-12-29 00:01:56.322974: got 0 decibels
+when 2026-12-29 00:01:56.326754: got 0 decibels
+when 2026-12-29 00:01:56.326761: got 0 decibels
+when 2026-12-29 00:01:56.326739: got 0 decibels
+when 2026-12-29 00:01:56.326785: got 700 decibels
+when 2026-12-29 00:01:56.328650: got 30 decibels
+when 2026-12-29 00:01:56.357070: got 55 decibels
+when 2026-12-29 00:01:56.335743: got 0 decibels
+when 2026-12-29 00:01:56.335761: got 0 decibels
+when 2026-12-29 00:01:56.335769: got 0 decibels
+when 2026-12-29 00:01:56.399835: got 0 decibels
+when 2026-12-29 00:01:56.399868: got 0 decibels
+when 2026-12-29 00:01:56.399881: got 0 decibels
+when 2026-12-29 00:01:56.406657: got 0 decibels
+when 2026-12-29 00:01:56.406672: got 0 decibels
+when 2026-12-29 00:01:56.406681: got 0 decibels
+when 2026-12-29 00:01:56.422280: got 55 decibels
+when 2026-12-29 00:01:56.422296: got 0 decibels
+when 2026-12-29 00:01:56.422302: got 0 decibels
+when 2026-12-29 00:01:56.445808: got 0 decibels
+when 2026-12-29 00:01:56.445808: got 0 decibels
+when 2026-12-29 00:01:56.445821: got 0 decibels
+when 2026-12-29 00:01:56.445829: got 0 decibels
+when 2026-12-29 00:01:56.412274: got 0 decibels
+when 2026-12-29 00:01:56.412288: got 0 decibels
+when 2026-12-29 00:01:56.412295: got 0 decibels
+when 2026-12-29 00:01:56.600816: got 55 decibels
+when 2026-12-29 00:01:56.600831: got 0 decibels
+when 2026-12-29 00:01:56.600839: got 0 decibels
+when 2026-12-29 00:02:56.230771: got 0 decibels
+when 2026-12-29 00:02:56.230786: got 0 decibels
+when 2026-12-29 00:02:56.230792: got 0 decibels
+when 2026-12-29 00:02:56.234056: got 0 decibels
+when 2026-12-29 00:02:56.234063: got 0 decibels
+when 2026-12-29 00:02:56.234036: got 0 decibels
+when 2026-12-29 00:02:56.234083: got 700 decibels
+when 2026-12-29 00:02:56.235444: got 30 decibels
+when 2026-12-29 00:02:56.269848: got 55 decibels
+when 2026-12-29 00:02:56.240061: got 0 decibels
+when 2026-12-29 00:02:56.240077: got 0 decibels
+when 2026-12-29 00:02:56.240088: got 0 decibels
+when 2026-12-29 00:02:56.303351: got 0 decibels
+when 2026-12-29 00:02:56.303362: got 0 decibels
+when 2026-12-29 00:02:56.303368: got 0 decibels
+when 2026-12-29 00:02:56.307250: got 0 decibels
+when 2026-12-29 00:02:56.307262: got 0 decibels
+when 2026-12-29 00:02:56.307270: got 0 decibels
+when 2026-12-29 00:02:56.321185: got 55 decibels
+when 2026-12-29 00:02:56.321205: got 0 decibels
+when 2026-12-29 00:02:56.321217: got 0 decibels
+when 2026-12-29 00:02:56.329974: got 0 decibels
+when 2026-12-29 00:02:56.329974: got 0 decibels
+when 2026-12-29 00:02:56.329984: got 0 decibels
+when 2026-12-29 00:02:56.329991: got 0 decibels
+when 2026-12-29 00:02:56.316145: got 0 decibels
+when 2026-12-29 00:02:56.316160: got 0 decibels
+when 2026-12-29 00:02:56.316170: got 0 decibels
+when 2026-12-29 00:02:56.407987: got 55 decibels
+when 2026-12-29 00:02:56.408001: got 0 decibels
+when 2026-12-29 00:02:56.408009: got 0 decibels
+when 2026-12-29 00:04:06.648221: got 0 decibels
+when 2026-12-29 00:04:06.648247: got 0 decibels
+when 2026-12-29 00:04:06.648253: got 0 decibels
+when 2026-12-29 00:04:06.651487: got 0 decibels
+when 2026-12-29 00:04:06.651494: got 0 decibels
+when 2026-12-29 00:04:06.651429: got 0 decibels
+when 2026-12-29 00:04:06.651511: got 700 decibels
+when 2026-12-29 00:04:06.656162: got 30 decibels
+when 2026-12-29 00:04:06.692204: got 55 decibels
+when 2026-12-29 00:04:06.662034: got 0 decibels
+when 2026-12-29 00:04:06.662044: got 0 decibels
+when 2026-12-29 00:04:06.662049: got 0 decibels
+when 2026-12-29 00:04:06.733162: got 0 decibels
+when 2026-12-29 00:04:06.733178: got 0 decibels
+when 2026-12-29 00:04:06.733185: got 0 decibels
+when 2026-12-29 00:04:06.740824: got 0 decibels
+when 2026-12-29 00:04:06.740864: got 0 decibels
+when 2026-12-29 00:04:06.740875: got 0 decibels
+when 2026-12-29 00:04:06.760485: got 55 decibels
+when 2026-12-29 00:04:06.760517: got 0 decibels
+when 2026-12-29 00:04:06.760527: got 0 decibels
+when 2026-12-29 00:04:06.765343: got 0 decibels
+when 2026-12-29 00:04:06.765343: got 0 decibels
+when 2026-12-29 00:04:06.765354: got 0 decibels
+when 2026-12-29 00:04:06.765360: got 0 decibels
+when 2026-12-29 00:04:06.751176: got 0 decibels
+when 2026-12-29 00:04:06.751189: got 0 decibels
+when 2026-12-29 00:04:06.751196: got 0 decibels
+when 2026-12-29 00:04:06.851087: got 55 decibels
+when 2026-12-29 00:04:06.851102: got 0 decibels
+when 2026-12-29 00:04:06.851110: got 0 decibels
+when 2026-12-29 00:04:34.122821: got 0 decibels
+when 2026-12-29 00:04:34.122833: got 0 decibels
+when 2026-12-29 00:04:34.122838: got 0 decibels
+when 2026-12-29 00:04:34.125763: got 0 decibels
+when 2026-12-29 00:04:34.125770: got 0 decibels
+when 2026-12-29 00:04:34.125743: got 0 decibels
+when 2026-12-29 00:04:34.125787: got 700 decibels
+when 2026-12-29 00:04:34.130315: got 30 decibels
+when 2026-12-29 00:04:34.165028: got 55 decibels
+when 2026-12-29 00:04:34.137466: got 0 decibels
+when 2026-12-29 00:04:34.137482: got 0 decibels
+when 2026-12-29 00:04:34.137488: got 0 decibels
+when 2026-12-29 00:04:34.212130: got 0 decibels
+when 2026-12-29 00:04:34.212144: got 0 decibels
+when 2026-12-29 00:04:34.212151: got 0 decibels
+when 2026-12-29 00:04:34.216049: got 0 decibels
+when 2026-12-29 00:04:34.216060: got 0 decibels
+when 2026-12-29 00:04:34.216065: got 0 decibels
+when 2026-12-29 00:04:34.230493: got 55 decibels
+when 2026-12-29 00:04:34.230513: got 0 decibels
+when 2026-12-29 00:04:34.230519: got 0 decibels
+when 2026-12-29 00:04:34.244472: got 0 decibels
+when 2026-12-29 00:04:34.244472: got 0 decibels
+when 2026-12-29 00:04:34.244497: got 0 decibels
+when 2026-12-29 00:04:34.244504: got 0 decibels
+when 2026-12-29 00:04:34.220803: got 0 decibels
+when 2026-12-29 00:04:34.220819: got 0 decibels
+when 2026-12-29 00:04:34.220827: got 0 decibels
+when 2026-12-29 00:04:34.380549: got 55 decibels
+when 2026-12-29 00:04:34.380567: got 0 decibels
+when 2026-12-29 00:04:34.380595: got 0 decibels
+when 2026-12-29 00:04:43.035379: got 0 decibels
+when 2026-12-29 00:04:43.035397: got 0 decibels
+when 2026-12-29 00:04:43.035410: got 0 decibels
+when 2026-12-29 00:04:43.058171: got 0 decibels
+when 2026-12-29 00:04:43.058181: got 0 decibels
+when 2026-12-29 00:04:43.057807: got 0 decibels
+when 2026-12-29 00:04:43.058206: got 700 decibels
+when 2026-12-29 00:04:43.061274: got 30 decibels
+when 2026-12-29 00:04:43.094865: got 55 decibels
+when 2026-12-29 00:04:43.069415: got 0 decibels
+when 2026-12-29 00:04:43.069430: got 0 decibels
+when 2026-12-29 00:04:43.069438: got 0 decibels
+when 2026-12-29 00:04:43.146847: got 0 decibels
+when 2026-12-29 00:04:43.146865: got 0 decibels
+when 2026-12-29 00:04:43.146872: got 0 decibels
+when 2026-12-29 00:04:43.154825: got 0 decibels
+when 2026-12-29 00:04:43.154836: got 0 decibels
+when 2026-12-29 00:04:43.154842: got 0 decibels
+when 2026-12-29 00:04:43.181976: got 55 decibels
+when 2026-12-29 00:04:43.182014: got 0 decibels
+when 2026-12-29 00:04:43.182021: got 0 decibels
+when 2026-12-29 00:04:43.189058: got 0 decibels
+when 2026-12-29 00:04:43.189058: got 0 decibels
+when 2026-12-29 00:04:43.189067: got 0 decibels
+when 2026-12-29 00:04:43.189073: got 0 decibels
+when 2026-12-29 00:04:43.169472: got 0 decibels
+when 2026-12-29 00:04:43.169489: got 0 decibels
+when 2026-12-29 00:04:43.169497: got 0 decibels
+when 2026-12-29 00:04:43.333832: got 55 decibels
+when 2026-12-29 00:04:43.333851: got 0 decibels
+when 2026-12-29 00:04:43.333861: got 0 decibels
+when 2026-12-29 00:04:52.284364: got 0 decibels
+when 2026-12-29 00:04:52.284381: got 0 decibels
+when 2026-12-29 00:04:52.284390: got 0 decibels
+when 2026-12-29 00:04:52.288118: got 0 decibels
+when 2026-12-29 00:04:52.288129: got 0 decibels
+when 2026-12-29 00:04:52.288091: got 0 decibels
+when 2026-12-29 00:04:52.288157: got 700 decibels
+when 2026-12-29 00:04:52.291797: got 30 decibels
+when 2026-12-29 00:04:52.319945: got 55 decibels
+when 2026-12-29 00:04:52.300097: got 0 decibels
+when 2026-12-29 00:04:52.300110: got 0 decibels
+when 2026-12-29 00:04:52.300117: got 0 decibels
+when 2026-12-29 00:04:52.362697: got 0 decibels
+when 2026-12-29 00:04:52.362712: got 0 decibels
+when 2026-12-29 00:04:52.362720: got 0 decibels
+when 2026-12-29 00:04:52.368605: got 0 decibels
+when 2026-12-29 00:04:52.368615: got 0 decibels
+when 2026-12-29 00:04:52.368622: got 0 decibels
+when 2026-12-29 00:04:52.396662: got 55 decibels
+when 2026-12-29 00:04:52.396679: got 0 decibels
+when 2026-12-29 00:04:52.396686: got 0 decibels
+when 2026-12-29 00:04:52.401994: got 0 decibels
+when 2026-12-29 00:04:52.401994: got 0 decibels
+when 2026-12-29 00:04:52.402020: got 0 decibels
+when 2026-12-29 00:04:52.402034: got 0 decibels
+when 2026-12-29 00:04:52.376455: got 0 decibels
+when 2026-12-29 00:04:52.376465: got 0 decibels
+when 2026-12-29 00:04:52.376471: got 0 decibels
+when 2026-12-29 00:04:52.494574: got 55 decibels
+when 2026-12-29 00:04:52.494593: got 0 decibels
+when 2026-12-29 00:04:52.494604: got 0 decibels
+when 2026-12-29 00:05:16.484505: got 0 decibels
+when 2026-12-29 00:05:16.484526: got 0 decibels
+when 2026-12-29 00:05:16.484546: got 0 decibels
+when 2026-12-29 00:05:16.491505: got 0 decibels
+when 2026-12-29 00:05:16.491515: got 0 decibels
+when 2026-12-29 00:05:16.491478: got 0 decibels
+when 2026-12-29 00:05:16.491537: got 700 decibels
+when 2026-12-29 00:05:16.493645: got 30 decibels
+when 2026-12-29 00:05:16.556647: got 55 decibels
+when 2026-12-29 00:05:16.522027: got 0 decibels
+when 2026-12-29 00:05:16.522038: got 0 decibels
+when 2026-12-29 00:05:16.522044: got 0 decibels
+when 2026-12-29 00:05:16.609717: got 0 decibels
+when 2026-12-29 00:05:16.609739: got 0 decibels
+when 2026-12-29 00:05:16.609745: got 0 decibels
+when 2026-12-29 00:05:16.619399: got 0 decibels
+when 2026-12-29 00:05:16.619411: got 0 decibels
+when 2026-12-29 00:05:16.619417: got 0 decibels
+when 2026-12-29 00:05:16.654583: got 55 decibels
+when 2026-12-29 00:05:16.654701: got 0 decibels
+when 2026-12-29 00:05:16.654713: got 0 decibels
+when 2026-12-29 00:05:16.671451: got 0 decibels
+when 2026-12-29 00:05:16.671451: got 0 decibels
+when 2026-12-29 00:05:16.671468: got 0 decibels
+when 2026-12-29 00:05:16.671480: got 0 decibels
+when 2026-12-29 00:05:16.624356: got 0 decibels
+when 2026-12-29 00:05:16.624372: got 0 decibels
+when 2026-12-29 00:05:16.624380: got 0 decibels
+when 2026-12-29 00:05:16.892066: got 55 decibels
+when 2026-12-29 00:05:16.892083: got 0 decibels
+when 2026-12-29 00:05:16.892101: got 0 decibels
+when 2026-12-29 00:06:18.722242: got 0 decibels
+when 2026-12-29 00:06:18.722256: got 0 decibels
+when 2026-12-29 00:06:18.722270: got 0 decibels
+when 2026-12-29 00:06:18.727117: got 0 decibels
+when 2026-12-29 00:06:18.727135: got 0 decibels
+when 2026-12-29 00:06:18.727101: got 0 decibels
+when 2026-12-29 00:06:18.727153: got 700 decibels
+when 2026-12-29 00:06:18.729138: got 30 decibels
+when 2026-12-29 00:06:18.769651: got 55 decibels
+when 2026-12-29 00:06:18.738467: got 0 decibels
+when 2026-12-29 00:06:18.738483: got 0 decibels
+when 2026-12-29 00:06:18.738491: got 0 decibels
+when 2026-12-29 00:06:18.805488: got 0 decibels
+when 2026-12-29 00:06:18.805524: got 0 decibels
+when 2026-12-29 00:06:18.805533: got 0 decibels
+when 2026-12-29 00:06:18.812188: got 0 decibels
+when 2026-12-29 00:06:18.812199: got 0 decibels
+when 2026-12-29 00:06:18.812206: got 0 decibels
+when 2026-12-29 00:06:18.889563: got 55 decibels
+when 2026-12-29 00:06:18.889581: got 0 decibels
+when 2026-12-29 00:06:18.889587: got 0 decibels
+when 2026-12-29 00:06:19.096281: got 0 decibels
+when 2026-12-29 00:06:19.096281: got 0 decibels
+when 2026-12-29 00:06:19.096291: got 0 decibels
+when 2026-12-29 00:06:19.096297: got 0 decibels
+when 2026-12-29 00:06:18.822877: got 0 decibels
+when 2026-12-29 00:06:18.822897: got 0 decibels
+when 2026-12-29 00:06:18.822907: got 0 decibels
+when 2026-12-29 00:06:19.584691: got 55 decibels
+when 2026-12-29 00:06:19.584707: got 0 decibels
+when 2026-12-29 00:06:19.584714: got 0 decibels
+when 2026-12-29 00:07:51.107876: got 0 decibels
+when 2026-12-29 00:07:51.107896: got 0 decibels
+when 2026-12-29 00:07:51.107905: got 0 decibels
+when 2026-12-29 00:07:51.112312: got 0 decibels
+when 2026-12-29 00:07:51.112326: got 0 decibels
+when 2026-12-29 00:07:51.112297: got 0 decibels
+when 2026-12-29 00:07:51.112345: got 700 decibels
+when 2026-12-29 00:07:51.113452: got 30 decibels
+when 2026-12-29 00:07:51.139395: got 55 decibels
+when 2026-12-29 00:07:51.116933: got 0 decibels
+when 2026-12-29 00:07:51.116946: got 0 decibels
+when 2026-12-29 00:07:51.116952: got 0 decibels
+when 2026-12-29 00:07:51.188649: got 0 decibels
+when 2026-12-29 00:07:51.188679: got 0 decibels
+when 2026-12-29 00:07:51.188688: got 0 decibels
+when 2026-12-29 00:07:51.193171: got 0 decibels
+when 2026-12-29 00:07:51.193186: got 0 decibels
+when 2026-12-29 00:07:51.193193: got 0 decibels
+when 2026-12-29 00:07:51.214120: got 55 decibels
+when 2026-12-29 00:07:51.214207: got 0 decibels
+when 2026-12-29 00:07:51.214236: got 0 decibels
+when 2026-12-29 00:07:51.221701: got 0 decibels
+when 2026-12-29 00:07:51.221701: got 0 decibels
+when 2026-12-29 00:07:51.221711: got 0 decibels
+when 2026-12-29 00:07:51.221716: got 0 decibels
+when 2026-12-29 00:07:51.206722: got 0 decibels
+when 2026-12-29 00:07:51.206736: got 0 decibels
+when 2026-12-29 00:07:51.206744: got 0 decibels
+when 2026-12-29 00:07:51.423323: got 55 decibels
+when 2026-12-29 00:07:51.423344: got 0 decibels
+when 2026-12-29 00:07:51.423357: got 0 decibels
+when 2026-12-29 00:08:31.012132: got 0 decibels
+when 2026-12-29 00:08:31.012143: got 0 decibels
+when 2026-12-29 00:08:31.012151: got 0 decibels
+when 2026-12-29 00:08:31.016606: got 0 decibels
+when 2026-12-29 00:08:31.016616: got 0 decibels
+when 2026-12-29 00:08:31.016586: got 0 decibels
+when 2026-12-29 00:08:31.016638: got 700 decibels
+when 2026-12-29 00:08:31.017340: got 30 decibels
+when 2026-12-29 00:08:31.042156: got 55 decibels
+when 2026-12-29 00:08:31.022201: got 0 decibels
+when 2026-12-29 00:08:31.022215: got 0 decibels
+when 2026-12-29 00:08:31.022222: got 0 decibels
+when 2026-12-29 00:08:31.076016: got 0 decibels
+when 2026-12-29 00:08:31.076026: got 0 decibels
+when 2026-12-29 00:08:31.076032: got 0 decibels
+when 2026-12-29 00:08:31.080808: got 0 decibels
+when 2026-12-29 00:08:31.080822: got 0 decibels
+when 2026-12-29 00:08:31.080915: got 0 decibels
+when 2026-12-29 00:08:31.089146: got 55 decibels
+when 2026-12-29 00:08:31.089166: got 0 decibels
+when 2026-12-29 00:08:31.089173: got 0 decibels
+when 2026-12-29 00:08:31.095513: got 0 decibels
+when 2026-12-29 00:08:31.095513: got 0 decibels
+when 2026-12-29 00:08:31.095529: got 0 decibels
+when 2026-12-29 00:08:31.095542: got 0 decibels
+when 2026-12-29 00:08:31.084988: got 0 decibels
+when 2026-12-29 00:08:31.085003: got 0 decibels
+when 2026-12-29 00:08:31.085011: got 0 decibels
+when 2026-12-29 00:08:31.173135: got 55 decibels
+when 2026-12-29 00:08:31.173151: got 0 decibels
+when 2026-12-29 00:08:31.173159: got 0 decibels
+when 2026-12-29 00:09:14.369461: got 0 decibels
+when 2026-12-29 00:09:14.369483: got 0 decibels
+when 2026-12-29 00:09:14.369499: got 0 decibels
+when 2026-12-29 00:09:14.373037: got 0 decibels
+when 2026-12-29 00:09:14.373044: got 0 decibels
+when 2026-12-29 00:09:14.373015: got 0 decibels
+when 2026-12-29 00:09:14.373060: got 700 decibels
+when 2026-12-29 00:09:14.374333: got 30 decibels
+when 2026-12-29 00:09:14.419394: got 55 decibels
+when 2026-12-29 00:09:14.380551: got 0 decibels
+when 2026-12-29 00:09:14.380562: got 0 decibels
+when 2026-12-29 00:09:14.380567: got 0 decibels
+when 2026-12-29 00:09:14.480249: got 0 decibels
+when 2026-12-29 00:09:14.480260: got 0 decibels
+when 2026-12-29 00:09:14.480266: got 0 decibels
+when 2026-12-29 00:09:14.496236: got 0 decibels
+when 2026-12-29 00:09:14.496250: got 0 decibels
+when 2026-12-29 00:09:14.496257: got 0 decibels
+when 2026-12-29 00:09:14.519084: got 55 decibels
+when 2026-12-29 00:09:14.519103: got 0 decibels
+when 2026-12-29 00:09:14.519110: got 0 decibels
+when 2026-12-29 00:09:14.531530: got 0 decibels
+when 2026-12-29 00:09:14.531530: got 0 decibels
+when 2026-12-29 00:09:14.531541: got 0 decibels
+when 2026-12-29 00:09:14.531547: got 0 decibels
+when 2026-12-29 00:09:14.512887: got 0 decibels
+when 2026-12-29 00:09:14.512900: got 0 decibels
+when 2026-12-29 00:09:14.512908: got 0 decibels
+when 2026-12-29 00:09:14.635096: got 55 decibels
+when 2026-12-29 00:09:14.635117: got 0 decibels
+when 2026-12-29 00:09:14.635131: got 0 decibels
+when 2026-12-29 00:11:00.285133: got 0 decibels
+when 2026-12-29 00:11:00.285149: got 0 decibels
+when 2026-12-29 00:11:00.285155: got 0 decibels
+when 2026-12-29 00:11:00.288069: got 0 decibels
+when 2026-12-29 00:11:00.288079: got 0 decibels
+when 2026-12-29 00:11:00.288021: got 0 decibels
+when 2026-12-29 00:11:00.288100: got 700 decibels
+when 2026-12-29 00:11:00.288912: got 30 decibels
+when 2026-12-29 00:11:00.312558: got 55 decibels
+when 2026-12-29 00:11:00.292823: got 0 decibels
+when 2026-12-29 00:11:00.292837: got 0 decibels
+when 2026-12-29 00:11:00.292846: got 0 decibels
+when 2026-12-29 00:11:00.360379: got 0 decibels
+when 2026-12-29 00:11:00.360397: got 0 decibels
+when 2026-12-29 00:11:00.360405: got 0 decibels
+when 2026-12-29 00:11:00.376182: got 0 decibels
+when 2026-12-29 00:11:00.376195: got 0 decibels
+when 2026-12-29 00:11:00.376202: got 0 decibels
+when 2026-12-29 00:11:00.386948: got 55 decibels
+when 2026-12-29 00:11:00.386966: got 0 decibels
+when 2026-12-29 00:11:00.386972: got 0 decibels
+when 2026-12-29 00:11:00.449425: got 0 decibels
+when 2026-12-29 00:11:00.449425: got 0 decibels
+when 2026-12-29 00:11:00.449436: got 0 decibels
+when 2026-12-29 00:11:00.449443: got 0 decibels
+when 2026-12-29 00:11:00.385308: got 0 decibels
+when 2026-12-29 00:11:00.385319: got 0 decibels
+when 2026-12-29 00:11:00.385328: got 0 decibels
+when 2026-12-29 00:11:00.620703: got 55 decibels
+when 2026-12-29 00:11:00.620718: got 0 decibels
+when 2026-12-29 00:11:00.620726: got 0 decibels
+when 2026-12-29 00:11:23.595995: got 0 decibels
+when 2026-12-29 00:11:23.596020: got 0 decibels
+when 2026-12-29 00:11:23.596030: got 0 decibels
+when 2026-12-29 00:11:23.603496: got 0 decibels
+when 2026-12-29 00:11:23.603511: got 0 decibels
+when 2026-12-29 00:11:23.603467: got 0 decibels
+when 2026-12-29 00:11:23.603529: got 700 decibels
+when 2026-12-29 00:11:23.606109: got 30 decibels
+when 2026-12-29 00:11:23.737039: got 55 decibels
+when 2026-12-29 00:11:23.637614: got 0 decibels
+when 2026-12-29 00:11:23.637630: got 0 decibels
+when 2026-12-29 00:11:23.637638: got 0 decibels
+when 2026-12-29 00:11:23.814247: got 0 decibels
+when 2026-12-29 00:11:23.814266: got 0 decibels
+when 2026-12-29 00:11:23.814272: got 0 decibels
+when 2026-12-29 00:11:23.866684: got 0 decibels
+when 2026-12-29 00:11:23.866697: got 0 decibels
+when 2026-12-29 00:11:23.866704: got 0 decibels
+when 2026-12-29 00:11:23.877504: got 55 decibels
+when 2026-12-29 00:11:23.877522: got 0 decibels
+when 2026-12-29 00:11:23.877528: got 0 decibels
+when 2026-12-29 00:11:23.884304: got 0 decibels
+when 2026-12-29 00:11:23.884304: got 0 decibels
+when 2026-12-29 00:11:23.884313: got 0 decibels
+when 2026-12-29 00:11:23.884319: got 0 decibels
+when 2026-12-29 00:11:23.873036: got 0 decibels
+when 2026-12-29 00:11:23.873049: got 0 decibels
+when 2026-12-29 00:11:23.873056: got 0 decibels
+when 2026-12-29 00:11:23.986228: got 55 decibels
+when 2026-12-29 00:11:23.986244: got 0 decibels
+when 2026-12-29 00:11:23.986253: got 0 decibels
+when 2026-12-29 00:15:04.117353: got 0 decibels
+when 2026-12-29 00:15:04.117384: got 0 decibels
+when 2026-12-29 00:15:04.117476: got 0 decibels
+when 2026-12-29 00:15:04.122977: got 0 decibels
+when 2026-12-29 00:15:04.130517: got 0 decibels
+when 2026-12-29 00:15:04.130527: got 0 decibels
+when 2026-12-29 00:15:04.130533: got 0 decibels
+when 2026-12-29 00:15:04.134769: got 0 decibels
+when 2026-12-29 00:15:04.134785: got 0 decibels
+when 2026-12-29 00:15:04.134792: got 0 decibels
+when 2026-12-29 00:15:04.149296: got 0 decibels
+when 2026-12-29 00:15:04.149296: got 0 decibels
+when 2026-12-29 00:15:04.149308: got 0 decibels
+when 2026-12-29 00:15:04.149314: got 0 decibels
+when 2026-12-29 00:15:04.244352: got 0 decibels
+when 2026-12-29 00:15:04.244367: got 0 decibels
+when 2026-12-29 00:15:04.244375: got 0 decibels
+when 2026-12-29 00:15:04.146066: got 0 decibels
+when 2026-12-29 00:15:04.146075: got 0 decibels
+when 2026-12-29 00:15:04.146081: got 0 decibels
+when 2026-12-29 00:15:04.122959: got 0 decibels
+when 2026-12-29 00:15:04.123008: got 0 decibels
+when 2026-12-29 00:15:04.122990: got 0 decibels
+when 2026-12-29 00:15:04.128562: got 0 decibels
+when 2026-12-29 00:15:04.128573: got 0 decibels
+when 2026-12-29 00:15:04.128579: got 0 decibels
+when 2026-12-29 00:15:04.141752: got 0 decibels
+when 2026-12-29 00:15:04.141762: got 0 decibels
+when 2026-12-29 00:15:04.141768: got 0 decibels
+when 2026-12-29 00:17:25.586121: got 0 decibels
+when 2026-12-29 00:17:25.586147: got 0 decibels
+when 2026-12-29 00:17:25.586159: got 0 decibels
+when 2026-12-29 00:17:25.590038: got 0 decibels
+when 2026-12-29 00:17:25.590055: got 0 decibels
+when 2026-12-29 00:17:25.590018: got 0 decibels
+when 2026-12-29 00:17:25.590094: got 700 decibels
+when 2026-12-29 00:17:25.591764: got 30 decibels
+when 2026-12-29 00:17:25.614555: got 55 decibels
+when 2026-12-29 00:17:25.596707: got 0 decibels
+when 2026-12-29 00:17:25.596718: got 0 decibels
+when 2026-12-29 00:17:25.596725: got 0 decibels
+when 2026-12-29 00:17:25.660815: got 0 decibels
+when 2026-12-29 00:17:25.660837: got 0 decibels
+when 2026-12-29 00:17:25.660845: got 0 decibels
+when 2026-12-29 00:17:25.664455: got 0 decibels
+when 2026-12-29 00:17:25.664469: got 0 decibels
+when 2026-12-29 00:17:25.664478: got 0 decibels
+when 2026-12-29 00:17:25.678331: got 55 decibels
+when 2026-12-29 00:17:25.678372: got 0 decibels
+when 2026-12-29 00:17:25.678379: got 0 decibels
+when 2026-12-29 00:17:25.688666: got 0 decibels
+when 2026-12-29 00:17:25.688666: got 0 decibels
+when 2026-12-29 00:17:25.688677: got 0 decibels
+when 2026-12-29 00:17:25.688683: got 0 decibels
+when 2026-12-29 00:17:25.676314: got 0 decibels
+when 2026-12-29 00:17:25.676328: got 0 decibels
+when 2026-12-29 00:17:25.676336: got 0 decibels
+when 2026-12-29 00:17:25.891660: got 55 decibels
+when 2026-12-29 00:17:25.891682: got 0 decibels
+when 2026-12-29 00:17:25.891701: got 0 decibels
+when 2026-12-29 00:17:58.769901: got 0 decibels
+when 2026-12-29 00:17:58.769912: got 0 decibels
+when 2026-12-29 00:17:58.769918: got 0 decibels
+when 2026-12-29 00:17:58.772713: got 0 decibels
+when 2026-12-29 00:17:58.772730: got 0 decibels
+when 2026-12-29 00:17:58.772643: got 0 decibels
+when 2026-12-29 00:17:58.772994: got 700 decibels
+when 2026-12-29 00:17:58.774446: got 30 decibels
+when 2026-12-29 00:17:58.797946: got 55 decibels
+when 2026-12-29 00:17:58.778221: got 0 decibels
+when 2026-12-29 00:17:58.778232: got 0 decibels
+when 2026-12-29 00:17:58.778238: got 0 decibels
+when 2026-12-29 00:17:58.834837: got 0 decibels
+when 2026-12-29 00:17:58.834852: got 0 decibels
+when 2026-12-29 00:17:58.834859: got 0 decibels
+when 2026-12-29 00:17:58.842873: got 0 decibels
+when 2026-12-29 00:17:58.842884: got 0 decibels
+when 2026-12-29 00:17:58.842890: got 0 decibels
+when 2026-12-29 00:17:58.851356: got 55 decibels
+when 2026-12-29 00:17:58.851372: got 0 decibels
+when 2026-12-29 00:17:58.851377: got 0 decibels
+when 2026-12-29 00:17:58.863767: got 0 decibels
+when 2026-12-29 00:17:58.863767: got 0 decibels
+when 2026-12-29 00:17:58.863777: got 0 decibels
+when 2026-12-29 00:17:58.863783: got 0 decibels
+when 2026-12-29 00:17:58.848690: got 0 decibels
+when 2026-12-29 00:17:58.849445: got 0 decibels
+when 2026-12-29 00:17:58.849461: got 0 decibels
+when 2026-12-29 00:17:58.938906: got 55 decibels
+when 2026-12-29 00:17:58.939081: got 0 decibels
+when 2026-12-29 00:17:58.939094: got 0 decibels
+when 2026-12-29 00:20:04.206385: got 55 decibels
+when 2026-12-29 00:20:18.040190: got 0 decibels
+when 2026-12-29 00:20:18.040202: got 0 decibels
+when 2026-12-29 00:20:18.040208: got 0 decibels
+when 2026-12-29 00:20:18.043649: got 0 decibels
+when 2026-12-29 00:20:18.043668: got 0 decibels
+when 2026-12-29 00:20:18.043635: got 0 decibels
+when 2026-12-29 00:20:18.043686: got 700 decibels
+when 2026-12-29 00:20:18.047762: got 30 decibels
+when 2026-12-29 00:20:18.068583: got 55 decibels
+when 2026-12-29 00:20:18.052957: got 0 decibels
+when 2026-12-29 00:20:18.052993: got 0 decibels
+when 2026-12-29 00:20:18.053006: got 0 decibels
+when 2026-12-29 00:20:18.104997: got 0 decibels
+when 2026-12-29 00:20:18.105019: got 0 decibels
+when 2026-12-29 00:20:18.105035: got 0 decibels
+when 2026-12-29 00:20:18.107814: got 0 decibels
+when 2026-12-29 00:20:18.107826: got 0 decibels
+when 2026-12-29 00:20:18.107832: got 0 decibels
+when 2026-12-29 00:20:18.119735: got 55 decibels
+when 2026-12-29 00:20:18.119767: got 0 decibels
+when 2026-12-29 00:20:18.119776: got 0 decibels
+when 2026-12-29 00:20:18.133961: got 0 decibels
+when 2026-12-29 00:20:18.133961: got 0 decibels
+when 2026-12-29 00:20:18.133972: got 0 decibels
+when 2026-12-29 00:20:18.133978: got 0 decibels
+when 2026-12-29 00:20:18.114926: got 0 decibels
+when 2026-12-29 00:20:18.114936: got 0 decibels
+when 2026-12-29 00:20:18.114942: got 0 decibels
+when 2026-12-29 00:20:18.234875: got 55 decibels
+when 2026-12-29 00:20:18.234894: got 0 decibels
+when 2026-12-29 00:20:18.234903: got 0 decibels
+when 2026-12-29 00:23:02.870500: got 0 decibels
+when 2026-12-29 00:23:02.870593: got 0 decibels
+when 2026-12-29 00:23:02.870611: got 0 decibels
+when 2026-12-29 00:23:02.873742: got 0 decibels
+when 2026-12-29 00:23:02.873752: got 0 decibels
+when 2026-12-29 00:23:02.873705: got 0 decibels
+when 2026-12-29 00:23:02.873772: got 700 decibels
+when 2026-12-29 00:23:02.881895: got 30 decibels
+when 2026-12-29 00:23:02.935913: got 55 decibels
+when 2026-12-29 00:23:02.892987: got 0 decibels
+when 2026-12-29 00:23:02.893004: got 0 decibels
+when 2026-12-29 00:23:02.893010: got 0 decibels
+when 2026-12-29 00:23:03.010119: got 0 decibels
+when 2026-12-29 00:23:03.010134: got 0 decibels
+when 2026-12-29 00:23:03.010141: got 0 decibels
+when 2026-12-29 00:23:03.018004: got 0 decibels
+when 2026-12-29 00:23:03.018024: got 0 decibels
+when 2026-12-29 00:23:03.018033: got 0 decibels
+when 2026-12-29 00:23:03.034035: got 0 decibels
+when 2026-12-29 00:23:03.034051: got 0 decibels
+when 2026-12-29 00:23:03.034059: got 0 decibels
+when 2026-12-29 00:23:03.046192: got 55 decibels
+when 2026-12-29 00:23:03.046205: got 0 decibels
+when 2026-12-29 00:23:03.046218: got 0 decibels
+when 2026-12-29 00:23:03.051002: got 0 decibels
+when 2026-12-29 00:23:03.051002: got 0 decibels
+when 2026-12-29 00:23:03.051016: got 0 decibels
+when 2026-12-29 00:23:03.051023: got 0 decibels
+when 2026-12-29 00:23:03.043908: got 0 decibels
+when 2026-12-29 00:23:03.043920: got 0 decibels
+when 2026-12-29 00:23:03.043927: got 0 decibels
+when 2026-12-29 00:23:03.174779: got 55 decibels
+when 2026-12-29 00:23:03.174794: got 0 decibels
+when 2026-12-29 00:23:03.174804: got 0 decibels
+when 2026-12-29 00:26:34.188610: got 0 decibels
+when 2026-12-29 00:26:34.188633: got 0 decibels
+when 2026-12-29 00:26:34.188645: got 0 decibels
+when 2026-12-29 00:26:34.192158: got 0 decibels
+when 2026-12-29 00:26:34.192172: got 0 decibels
+when 2026-12-29 00:26:34.192143: got 0 decibels
+when 2026-12-29 00:26:34.192193: got 700 decibels
+when 2026-12-29 00:26:34.196624: got 30 decibels
+when 2026-12-29 00:26:34.228981: got 55 decibels
+when 2026-12-29 00:26:34.212686: got 0 decibels
+when 2026-12-29 00:26:34.212695: got 0 decibels
+when 2026-12-29 00:26:34.212700: got 0 decibels
+when 2026-12-29 00:26:34.289922: got 0 decibels
+when 2026-12-29 00:26:34.289963: got 0 decibels
+when 2026-12-29 00:26:34.289972: got 0 decibels
+when 2026-12-29 00:26:34.391325: got 0 decibels
+when 2026-12-29 00:26:34.391343: got 0 decibels
+when 2026-12-29 00:26:34.391350: got 0 decibels
+when 2026-12-29 00:26:34.430773: got 0 decibels
+when 2026-12-29 00:26:34.430876: got 0 decibels
+when 2026-12-29 00:26:34.430885: got 0 decibels
+when 2026-12-29 00:26:34.518826: got 55 decibels
+when 2026-12-29 00:26:34.518884: got 0 decibels
+when 2026-12-29 00:26:34.518910: got 0 decibels
+when 2026-12-29 00:26:34.528266: got 0 decibels
+when 2026-12-29 00:26:34.528266: got 0 decibels
+when 2026-12-29 00:26:34.528281: got 0 decibels
+when 2026-12-29 00:26:34.528289: got 0 decibels
+when 2026-12-29 00:26:34.457695: got 0 decibels
+when 2026-12-29 00:26:34.457844: got 0 decibels
+when 2026-12-29 00:26:34.457969: got 0 decibels
+when 2026-12-29 00:26:34.640657: got 55 decibels
+when 2026-12-29 00:26:34.640674: got 0 decibels
+when 2026-12-29 00:26:34.640685: got 0 decibels
+when 2026-12-29 00:27:30.320087: got 0 decibels
+when 2026-12-29 00:27:30.320110: got 0 decibels
+when 2026-12-29 00:27:30.320120: got 0 decibels
+when 2026-12-29 00:27:30.324775: got 0 decibels
+when 2026-12-29 00:27:30.324791: got 0 decibels
+when 2026-12-29 00:27:30.324762: got 0 decibels
+when 2026-12-29 00:27:30.324807: got 700 decibels
+when 2026-12-29 00:27:30.332681: got 30 decibels
+when 2026-12-29 00:27:30.392959: got 55 decibels
+when 2026-12-29 00:27:30.341954: got 0 decibels
+when 2026-12-29 00:27:30.341969: got 0 decibels
+when 2026-12-29 00:27:30.341977: got 0 decibels
+when 2026-12-29 00:27:30.456973: got 0 decibels
+when 2026-12-29 00:27:30.456989: got 0 decibels
+when 2026-12-29 00:27:30.456998: got 0 decibels
+when 2026-12-29 00:27:30.494207: got 0 decibels
+when 2026-12-29 00:27:30.494217: got 0 decibels
+when 2026-12-29 00:27:30.494223: got 0 decibels
+when 2026-12-29 00:27:30.536942: got 0 decibels
+when 2026-12-29 00:27:30.536966: got 0 decibels
+when 2026-12-29 00:27:30.536980: got 0 decibels
+when 2026-12-29 00:27:30.600873: got 55 decibels
+when 2026-12-29 00:27:30.600884: got 0 decibels
+when 2026-12-29 00:27:30.600890: got 0 decibels
+when 2026-12-29 00:27:30.698618: got 0 decibels
+when 2026-12-29 00:27:30.698618: got 0 decibels
+when 2026-12-29 00:27:30.698629: got 0 decibels
+when 2026-12-29 00:27:30.698634: got 0 decibels
+when 2026-12-29 00:27:30.571128: got 0 decibels
+when 2026-12-29 00:27:30.571142: got 0 decibels
+when 2026-12-29 00:27:30.571148: got 0 decibels
+when 2026-12-29 00:27:30.812344: got 55 decibels
+when 2026-12-29 00:27:30.812364: got 0 decibels
+when 2026-12-29 00:27:30.812375: got 0 decibels
+when 2026-12-29 00:28:30.785725: got 0 decibels
+when 2026-12-29 00:28:30.785749: got 0 decibels
+when 2026-12-29 00:28:30.785759: got 0 decibels
+when 2026-12-29 00:28:30.788506: got 0 decibels
+when 2026-12-29 00:28:30.788520: got 0 decibels
+when 2026-12-29 00:28:30.788491: got 0 decibels
+when 2026-12-29 00:28:30.788539: got 700 decibels
+when 2026-12-29 00:28:30.790359: got 30 decibels
+when 2026-12-29 00:28:30.820617: got 55 decibels
+when 2026-12-29 00:28:30.798588: got 0 decibels
+when 2026-12-29 00:28:30.798601: got 0 decibels
+when 2026-12-29 00:28:30.798608: got 0 decibels
+when 2026-12-29 00:28:30.965786: got 0 decibels
+when 2026-12-29 00:28:30.965801: got 0 decibels
+when 2026-12-29 00:28:30.965809: got 0 decibels
+when 2026-12-29 00:28:31.034097: got 0 decibels
+when 2026-12-29 00:28:31.034112: got 0 decibels
+when 2026-12-29 00:28:31.034120: got 0 decibels
+when 2026-12-29 00:28:31.084182: got 0 decibels
+when 2026-12-29 00:28:31.084192: got 0 decibels
+when 2026-12-29 00:28:31.084198: got 0 decibels
+when 2026-12-29 00:28:31.148670: got 55 decibels
+when 2026-12-29 00:28:31.148681: got 0 decibels
+when 2026-12-29 00:28:31.148699: got 0 decibels
+when 2026-12-29 00:28:31.156746: got 0 decibels
+when 2026-12-29 00:28:31.156746: got 0 decibels
+when 2026-12-29 00:28:31.156755: got 0 decibels
+when 2026-12-29 00:28:31.156761: got 0 decibels
+when 2026-12-29 00:28:31.120279: got 0 decibels
+when 2026-12-29 00:28:31.120293: got 0 decibels
+when 2026-12-29 00:28:31.120307: got 0 decibels
+when 2026-12-29 00:28:31.256361: got 55 decibels
+when 2026-12-29 00:28:31.256376: got 0 decibels
+when 2026-12-29 00:28:31.256383: got 0 decibels
+when 2026-12-29 00:32:55.850078: got 0 decibels
+when 2026-12-29 00:32:55.850102: got 0 decibels
+when 2026-12-29 00:32:55.850111: got 0 decibels
+when 2026-12-29 00:32:55.852700: got 0 decibels
+when 2026-12-29 00:32:55.852716: got 0 decibels
+when 2026-12-29 00:32:55.852685: got 0 decibels
+when 2026-12-29 00:32:55.852734: got 700 decibels
+when 2026-12-29 00:32:55.853665: got 30 decibels
+when 2026-12-29 00:32:55.876945: got 55 decibels
+when 2026-12-29 00:32:55.861135: got 0 decibels
+when 2026-12-29 00:32:55.861145: got 0 decibels
+when 2026-12-29 00:32:55.861151: got 0 decibels
+when 2026-12-29 00:32:55.912813: got 0 decibels
+when 2026-12-29 00:32:55.912832: got 0 decibels
+when 2026-12-29 00:32:55.912839: got 0 decibels
+when 2026-12-29 00:32:55.915780: got 0 decibels
+when 2026-12-29 00:32:55.915791: got 0 decibels
+when 2026-12-29 00:32:55.915797: got 0 decibels
+when 2026-12-29 00:32:55.920484: got 0 decibels
+when 2026-12-29 00:32:55.920495: got 0 decibels
+when 2026-12-29 00:32:55.920501: got 0 decibels
+when 2026-12-29 00:32:55.939098: got 0 decibels
+when 2026-12-29 00:32:55.939112: got 0 decibels
+when 2026-12-29 00:32:55.939120: got 0 decibels
+when 2026-12-29 00:32:55.943194: got 55 decibels
+when 2026-12-29 00:32:55.943205: got 0 decibels
+when 2026-12-29 00:32:55.943211: got 0 decibels
+when 2026-12-29 00:32:55.949314: got 0 decibels
+when 2026-12-29 00:32:55.949314: got 0 decibels
+when 2026-12-29 00:32:55.949328: got 0 decibels
+when 2026-12-29 00:32:55.949333: got 0 decibels
+when 2026-12-29 00:32:56.073986: got 55 decibels
+when 2026-12-29 00:32:56.074004: got 0 decibels
+when 2026-12-29 00:32:56.074018: got 0 decibels
+when 2026-12-29 01:06:42.794956: got 55 decibels
+when 2026-12-29 01:07:53.656453: got 55 decibels
+when 2026-12-29 01:08:03.182046: got 55 decibels
+when 2026-12-29 01:08:08.509872: got 0 decibels
+when 2026-12-29 01:08:08.509887: got 0 decibels
+when 2026-12-29 01:08:08.509893: got 0 decibels
+when 2026-12-29 01:08:08.512603: got 0 decibels
+when 2026-12-29 01:08:08.533612: got 55 decibels
+when 2026-12-29 01:08:08.514859: got 0 decibels
+when 2026-12-29 01:08:08.514869: got 0 decibels
+when 2026-12-29 01:08:08.514878: got 0 decibels
+when 2026-12-29 01:08:08.567423: got 0 decibels
+when 2026-12-29 01:08:08.567438: got 0 decibels
+when 2026-12-29 01:08:08.567445: got 0 decibels
+when 2026-12-29 01:08:08.571969: got 0 decibels
+when 2026-12-29 01:08:08.571980: got 0 decibels
+when 2026-12-29 01:08:08.571985: got 0 decibels
+when 2026-12-29 01:08:08.579251: got 0 decibels
+when 2026-12-29 01:08:08.579262: got 0 decibels
+when 2026-12-29 01:08:08.579268: got 0 decibels
+when 2026-12-29 01:08:08.585078: got 0 decibels
+when 2026-12-29 01:08:08.585101: got 0 decibels
+when 2026-12-29 01:08:08.585108: got 0 decibels
+when 2026-12-29 01:08:08.589845: got 55 decibels
+when 2026-12-29 01:08:08.589860: got 0 decibels
+when 2026-12-29 01:08:08.589868: got 0 decibels
+when 2026-12-29 01:08:08.606184: got 0 decibels
+when 2026-12-29 01:08:08.606184: got 0 decibels
+when 2026-12-29 01:08:08.606194: got 0 decibels
+when 2026-12-29 01:08:08.606200: got 0 decibels
+when 2026-12-29 01:08:08.512588: got 0 decibels
+when 2026-12-29 01:08:08.512619: got 0 decibels
+when 2026-12-29 01:08:08.512645: got 700 decibels
+when 2026-12-29 01:08:08.687391: got 55 decibels
+when 2026-12-29 01:08:08.687412: got 0 decibels
+when 2026-12-29 01:08:08.687427: got 0 decibels
+when 2026-12-29 01:09:54.649825: got 0 decibels
+when 2026-12-29 01:09:54.649850: got 0 decibels
+when 2026-12-29 01:09:54.649864: got 0 decibels
+when 2026-12-29 01:09:54.663829: got 0 decibels
+when 2026-12-29 01:09:54.715345: got 55 decibels
+when 2026-12-29 01:09:54.684332: got 0 decibels
+when 2026-12-29 01:09:54.684349: got 0 decibels
+when 2026-12-29 01:09:54.684354: got 0 decibels
+when 2026-12-29 01:09:54.775086: got 0 decibels
+when 2026-12-29 01:09:54.775096: got 0 decibels
+when 2026-12-29 01:09:54.775101: got 0 decibels
+when 2026-12-29 01:09:54.781036: got 0 decibels
+when 2026-12-29 01:09:54.781046: got 0 decibels
+when 2026-12-29 01:09:54.781051: got 0 decibels
+when 2026-12-29 01:09:54.794961: got 0 decibels
+when 2026-12-29 01:09:54.794971: got 0 decibels
+when 2026-12-29 01:09:54.794976: got 0 decibels
+when 2026-12-29 01:09:54.801430: got 0 decibels
+when 2026-12-29 01:09:54.801442: got 0 decibels
+when 2026-12-29 01:09:54.801449: got 0 decibels
+when 2026-12-29 01:09:54.813405: got 55 decibels
+when 2026-12-29 01:09:54.813416: got 0 decibels
+when 2026-12-29 01:09:54.813421: got 0 decibels
+when 2026-12-29 01:09:54.838249: got 0 decibels
+when 2026-12-29 01:09:54.838249: got 0 decibels
+when 2026-12-29 01:09:54.838260: got 0 decibels
+when 2026-12-29 01:09:54.838265: got 0 decibels
+when 2026-12-29 01:09:54.663814: got 0 decibels
+when 2026-12-29 01:09:54.663844: got 0 decibels
+when 2026-12-29 01:09:54.663866: got 700 decibels
+when 2026-12-29 01:09:54.989980: got 55 decibels
+when 2026-12-29 01:09:54.990045: got 0 decibels
+when 2026-12-29 01:09:54.990064: got 0 decibels
+when 2026-12-29 01:15:27.854145: got 0 decibels
+when 2026-12-29 01:15:27.854162: got 0 decibels
+when 2026-12-29 01:15:27.854172: got 0 decibels
+when 2026-12-29 01:15:27.856899: got 0 decibels
+when 2026-12-29 01:15:27.856915: got 0 decibels
+when 2026-12-29 01:15:27.856884: got 0 decibels
+when 2026-12-29 01:15:27.856934: got 700 decibels
+when 2026-12-29 01:15:27.857856: got 30 decibels
+when 2026-12-29 01:15:27.889522: got 55 decibels
+when 2026-12-29 01:15:27.865566: got 0 decibels
+when 2026-12-29 01:15:27.865629: got 0 decibels
+when 2026-12-29 01:15:27.865639: got 0 decibels
+when 2026-12-29 01:15:27.921839: got 0 decibels
+when 2026-12-29 01:15:27.921850: got 0 decibels
+when 2026-12-29 01:15:27.921855: got 0 decibels
+when 2026-12-29 01:15:27.925801: got 0 decibels
+when 2026-12-29 01:15:27.925811: got 0 decibels
+when 2026-12-29 01:15:27.925817: got 0 decibels
+when 2026-12-29 01:15:27.935054: got 0 decibels
+when 2026-12-29 01:15:27.935064: got 0 decibels
+when 2026-12-29 01:15:27.935070: got 0 decibels
+when 2026-12-29 01:15:27.943539: got 0 decibels
+when 2026-12-29 01:15:27.943551: got 0 decibels
+when 2026-12-29 01:15:27.943556: got 0 decibels
+when 2026-12-29 01:15:27.958428: got 55 decibels
+when 2026-12-29 01:15:27.958447: got 0 decibels
+when 2026-12-29 01:15:27.958457: got 0 decibels
+when 2026-12-29 01:15:27.984885: got 0 decibels
+when 2026-12-29 01:15:27.984885: got 0 decibels
+when 2026-12-29 01:15:27.984896: got 0 decibels
+when 2026-12-29 01:15:27.984901: got 0 decibels
+when 2026-12-29 01:15:28.234515: got 55 decibels
+when 2026-12-29 01:15:28.234534: got 0 decibels
+when 2026-12-29 01:15:28.234541: got 0 decibels

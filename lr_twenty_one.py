@@ -17,7 +17,7 @@ class Sensor():
         self.__save = 0
         self.__set_decibels = 0
         self.__operation = "detected"
-        self.__when = CheckingDate()
+        self.__when = dt.today()
         self.__queue = []
 
     def __del__(self):
@@ -42,9 +42,9 @@ class Sensor():
     @save.setter
     def save(self, value):
         if not isinstance(value, int):
-            TypeError('decibels is integer value')
+            raise InvalidDecibelsError(value)
         else:
-            self._balance = value
+            self.__save = value
 
     @property
     def set_decibels(self):
@@ -53,9 +53,9 @@ class Sensor():
     @set_decibels.setter
     def set_decibels(self, value):
         if not isinstance(value, int):
-            TypeError('decibels is integer value')
+            raise InvalidDecibelsError(value)
         else:
-            self._balance = value
+            self.__set_decibels = value
     
     @property
     def operation(self):
@@ -68,13 +68,6 @@ class Sensor():
     @property
     def queue(self):
         return self.__queue
-
-    @queue.setter
-    def queue(self, value):
-        if not isinstance(value, str):
-            TypeError('transaction is string value')
-        else:
-            self._queue = value
     
     def SetValue(self, decibels):
         self.save = self.set_decibels
@@ -106,16 +99,16 @@ class Hub():
         self.__id = _next_number_for_node()
         self.__flat = number_flat
         self.__save = 0
-        self.set_decibels = 0
+        self.__set_decibels = 0
         self.__operation = "got"
-        self.max_decibels_day = 40
-        self.max_decibels_night = 30
-        self.quietly = "Тихо..."
-        self.loudly = "Шумно!!!"
-        self.quiet_hours = 0
-        self.loud_hours = 0
-        self.when = dt.today()
-        self.queue = []
+        self.__max_decibels_day = 40
+        self.__max_decibels_night = 30
+        self.__quietly = "Тихо..."
+        self.__loudly = "Шумно!!!"
+        self.__quiet_hours = 0
+        self.__loud_hours = 0
+        self.__when = dt.today()
+        self.__queue = []
 
     def __del__(self):
         with open('monitoring_log.txt', 'a') as f:
@@ -124,8 +117,113 @@ class Hub():
     def __str__(self):
         return f'hub got {self.set_decibels} decibels'
 
+    @property
+    def id(self):
+        return self.__id
+    
+    @property
+    def flat(self):
+        return self.__flat
+
+    @property
+    def save(self):
+        return self.__save
+
+    @save.setter
+    def save(self, value):
+        if not isinstance(value, int):
+            raise InvalidDecibelsError(value)
+        else:
+            self.__save = value
+
+    @property
+    def set_decibels(self):
+        return self.__set_decibels
+    
+    @set_decibels.setter
+    def set_decibels(self, value):
+        if not isinstance(value, int):
+            raise InvalidDecibelsError(value)
+        else:
+            self.__set_decibels = value
+    
+    @property
     def operation(self):
         return self.__operation
+
+    @property
+    def max_decibels_day(self):
+        return self.__max_decibels_day
+
+    @max_decibels_day.setter
+    def max_decibels_day(self, value):
+        if not isinstance(value, int):
+            raise TypeError('maximum decibels on day is integer value')
+        else:
+            self.__max_decibels_day = value
+
+    @property
+    def max_decibels_night(self):
+        return self.__max_decibels_night
+
+    @max_decibels_night.setter
+    def max_decibels_night(self, value):
+        if not isinstance(value, int):
+            raise TypeError('maximum decibels on night is integer value')
+        else:
+            self.__max_decibels_night = value
+        
+    @property
+    def quietly(self):
+        return self.__quietly
+
+    @quietly.setter
+    def quietly(self, value):
+        if not isinstance(value, str):
+            raise TypeError('quietly warning is string value')
+        else:
+            self.__quietly = value
+
+    @property
+    def loudly(self):
+        return self.__loudly
+
+    @loudly.setter
+    def loudly(self, value):
+        if not isinstance(value, str):
+            raise TypeError('loudly warning is string value')
+        else:
+            self.__loudly = value
+
+    @property
+    def quiet_hours(self):
+        return self.__quiet_hours
+
+    @quiet_hours.setter
+    def quiet_hours(self, value):
+        if not isinstance(value, int):
+            raise TypeError('quiet hours is integer value')
+        else:
+            self.__quiet_hours = value
+
+    @property
+    def loud_hours(self):
+        return self.__loud_hours
+
+    @loud_hours.setter
+    def loud_hours(self, value):
+        if not isinstance(value, int):
+            raise TypeError('loud hours is integer value')
+        else:
+            self.__loud_hours = value
+
+    @property
+    def when(self):
+        return self.__when
+
+    @property
+    def queue(self):
+        return self.__queue
     
     def SetValue(self, decibels):
         self.save = self.set_decibels
@@ -154,7 +252,6 @@ class Hub():
     def Stats(self):
         return {"quiet": self.quiet_hours, "loud": self.loud_hours}
             
-            
     def GetTransaction(self):
         for item in self.queue:
             print(f'when {item.when}: {item.operation} {item.new_value} decibels, was {item.old_value} decibels')
@@ -174,13 +271,13 @@ class Actuator():
     "show noise"
 
     def __init__(self, number_flat = 0):
-        self.id = _next_number_for_node()
-        self.flat = number_flat
-        self.operation = "print"
-        self.save = ""
-        self.warning = ""
-        self.when = dt.today()
-        self.queue = []
+        self.__id = _next_number_for_node()
+        self.__flat = number_flat
+        self.__operation = "print"
+        self.__save = ""
+        self.__warning = ""
+        self.__when = dt.today()
+        self.__queue = []
 
     def __del__(self):
         with open('out_log.txt', 'a', encoding="utf-8") as f:
@@ -188,7 +285,51 @@ class Actuator():
 
     def __str__(self):
         return f'actuator print {self.warning} warning'
+
+
+    @property
+    def id(self):
+        return self.__id
     
+    @property
+    def flat(self):
+        return self.__flat
+
+    @property
+    def save(self):
+        return self.__save
+
+
+    @save.setter
+    def save(self, value):
+        if not isinstance(value, str):
+            raise InvalidWarningError(value)
+        else:
+            self.__save = value
+
+    @property
+    def warning(self):
+        return self.__warning
+    
+    @warning.setter
+    def warning(self, value):
+        if not isinstance(value, str):
+            raise InvalidWarningError(value)
+        else:
+            self.__warning = value
+    
+    @property
+    def operation(self):
+        return self.__operation
+
+    @property
+    def when(self):
+        return self.__when
+
+    @property
+    def queue(self):
+        return self.__queue
+
     def SetValue(self, warning):
         self.save = self.warning
         self.warning = warning
@@ -307,56 +448,51 @@ class ThemeHub(Hub):
             else:
                 return f"{self.quietly} - {self.set_decibels}/{self.max_decibels_night} decibels"
 
-class InvalidDecidelsError(Exception):
+class InvalidDecibelsError(Exception):
     def __init__(self, value):
         self.value = value
     def __str__(self):
         return f'invalid decibels {self.value}'
 
-class CheckingDate(object):
-    def __init__(self):
-        self.maxdate = dt.today()
-    def __get__(self, instance, cls):
-        return instance._date
-    def __set__(self, instance, value):
-        if self.maxdate < value:
-            instance._date = self.maxdate
-        else:
-            instance._date = value
+class InvalidWarningError(Exception):
+    def __init__(self, value):
+        self.value = value
+    def __str__(self):
+        return f'invalid warning {self.value}'
 
 
 
 if __name__ == "__main__":
     Sensor_1 = Sensor(1)
-    Sensor_1.SetValue("5dssdb")
+    Sensor_1.SetValue(55)
     Sensor_1.GetTransaction()
     Sensor.Serialize(Sensor_1)
     print(Sensor.Deserialize())
 
-    # Hub_1 = Hub(1)
-    # Hub_1.SetValue(Sensor_1.GetValue())
-    # Hub_1.GetTransaction()
-    # Hub.Serialize(Hub_1)
-    # print(Hub.Deserialize())
+    Hub_1 = Hub(1)
+    Hub_1.SetValue(Sensor_1.GetValue())
+    Hub_1.GetTransaction()
+    Hub.Serialize(Hub_1)
+    print(Hub.Deserialize())
 
-    # Actuator_1 = Actuator(1)
-    # Actuator_1.SetValue(Hub_1.Monitoring())
-    # Actuator_1.PrintWarning()
-    # Actuator_1.GetTransaction()
-    # Actuator.Serialize(Actuator_1)
-    # print(Actuator.Deserialize())
+    Actuator_1 = Actuator(1)
+    Actuator_1.SetValue(Hub_1.Monitoring())
+    Actuator_1.PrintWarning()
+    Actuator_1.GetTransaction()
+    Actuator.Serialize(Actuator_1)
+    print(Actuator.Deserialize())
 
-    # RemoteHub_1 = RemoteHub()
-    # RemoteHub_1.SetVolumeDay(100)
-    # RemoteHub_1.SetVolumeNight(50)
-    # RemoteHub_1.SetValue(70)
-    # print(RemoteHub_1.Monitoring())
+    RemoteHub_1 = RemoteHub()
+    RemoteHub_1.SetVolumeDay(100)
+    RemoteHub_1.SetVolumeNight(50)
+    RemoteHub_1.SetValue(70)
+    print(RemoteHub_1.Monitoring())
 
-    # ThemeHub_1 = ThemeHub()
-    # ThemeHub_1.SetLoudlyTheme("ШУМНО")
-    # ThemeHub_1.SetQuietlyTheme("тихо")
-    # ThemeHub_1.SetValue(70)
-    # print(ThemeHub_1.Monitoring())
+    ThemeHub_1 = ThemeHub()
+    ThemeHub_1.SetLoudlyTheme("ШУМНО")
+    ThemeHub_1.SetQuietlyTheme("тихо")
+    ThemeHub_1.SetValue(70)
+    print(ThemeHub_1.Monitoring())
 
 
 
