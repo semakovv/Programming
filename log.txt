@@ -803,3 +803,324 @@ when 2026-12-29 01:15:27.972607 : print  old value and Тихо... new value
 when 2026-12-29 01:15:28.234566 : detected 0 old value and 55 new value
 when 2026-12-29 01:15:28.234602 : got 0 old value and 55 new value
 when 2026-12-29 01:15:28.234617 : print  old value and Тихо... new value
+when 2026-12-29 02:55:54.370299 : detected 0 old value and 55 new value
+when 2026-12-29 02:55:54.387850 : got 0 old value and 55 new value
+when 2026-12-29 02:55:54.410041 : print  old value and Тихо... new value
+when 2026-12-29 02:55:54.460628 : detected 0 old value and 55 new value
+when 2026-12-29 02:55:54.461156 : got 0 old value and 55 new value
+when 2026-12-29 02:55:54.461479 : print  old value and Тихо... new value
+when 2026-12-29 02:55:54.603300 : detected 0 old value and 55 new value
+when 2026-12-29 02:55:54.603322 : got 0 old value and 55 new value
+when 2026-12-29 02:55:54.603351 : print  old value and Тихо... new value
+when 2026-12-29 02:57:10.541030 : detected 0 old value and 55 new value
+when 2026-12-29 02:57:10.561304 : got 0 old value and 55 new value
+when 2026-12-29 02:57:10.582164 : print  old value and Тихо... new value
+when 2026-12-29 02:57:10.651354 : detected 0 old value and 55 new value
+when 2026-12-29 02:57:10.652679 : got 0 old value and 55 new value
+when 2026-12-29 02:57:10.653252 : print  old value and Тихо... new value
+when 2026-12-29 02:57:10.766183 : detected 0 old value and 55 new value
+when 2026-12-29 02:57:10.766206 : got 0 old value and 55 new value
+when 2026-12-29 02:57:10.766221 : print  old value and Тихо... new value
+when 2026-12-29 02:59:43.589950 : detected 0 old value and 55 new value
+when 2026-12-29 02:59:43.599981 : got 0 old value and 55 new value
+when 2026-12-29 02:59:43.619089 : print  old value and Тихо... new value
+when 2026-12-29 02:59:43.665585 : detected 0 old value and 55 new value
+when 2026-12-29 02:59:43.667630 : got 0 old value and 55 new value
+when 2026-12-29 02:59:43.667851 : print  old value and Тихо... new value
+when 2026-12-29 02:59:43.890078 : detected 0 old value and 55 new value
+when 2026-12-29 02:59:43.890099 : got 0 old value and 55 new value
+when 2026-12-29 02:59:43.890116 : print  old value and Тихо... new value
+when 2026-12-29 03:01:06.790168 : detected 0 old value and 55 new value
+when 2026-12-29 03:01:06.865195 : got 0 old value and 55 new value
+when 2026-12-29 03:01:06.905647 : print  old value and Тихо... new value
+when 2026-12-29 03:01:07.262032 : detected 0 old value and 55 new value
+when 2026-12-29 03:01:07.343019 : got 0 old value and 55 new value
+when 2026-12-29 03:01:07.399054 : print  old value and Тихо... new value
+when 2026-12-29 03:01:07.809136 : detected 0 old value and 55 new value
+when 2026-12-29 03:01:07.809157 : got 0 old value and 55 new value
+when 2026-12-29 03:01:07.809171 : print  old value and Тихо... new value
+when 2026-12-29 03:03:26.099481 : detected 0 old value and 55 new value
+when 2026-12-29 03:03:26.117331 : got 0 old value and 55 new value
+when 2026-12-29 03:03:26.134576 : print  old value and Тихо... new value
+when 2026-12-29 03:03:26.172446 : detected 0 old value and 55 new value
+when 2026-12-29 03:03:26.172920 : got 0 old value and 55 new value
+when 2026-12-29 03:03:26.173096 : print  old value and Тихо... new value
+when 2026-12-29 03:03:26.266297 : detected 0 old value and 55 new value
+when 2026-12-29 03:03:26.266318 : got 0 old value and 55 new value
+when 2026-12-29 03:03:26.266334 : print  old value and Тихо... new value
+when 2026-12-29 03:05:14.885473 : detected 0 old value and 55 new value
+when 2026-12-29 03:05:14.912071 : got 0 old value and 55 new value
+when 2026-12-29 03:05:14.939296 : print  old value and Тихо... new value
+when 2026-12-29 03:05:15.012582 : detected 0 old value and 55 new value
+when 2026-12-29 03:05:15.018128 : got 0 old value and 55 new value
+when 2026-12-29 03:05:15.019534 : print  old value and Тихо... new value
+when 2026-12-29 03:05:15.213934 : detected 0 old value and 55 new value
+when 2026-12-29 03:05:15.213956 : got 0 old value and 55 new value
+when 2026-12-29 03:05:15.213974 : print  old value and Тихо... new value
+when 2026-12-29 03:05:50.737412 : detected 0 old value and 55 new value
+when 2026-12-29 03:05:50.756784 : got 0 old value and 55 new value
+when 2026-12-29 03:05:50.774085 : print  old value and Тихо... new value
+when 2026-12-29 03:05:50.818291 : detected 0 old value and 55 new value
+when 2026-12-29 03:05:50.820999 : got 0 old value and 55 new value
+when 2026-12-29 03:05:50.821528 : print  old value and Тихо... new value
+when 2026-12-29 03:05:50.908119 : detected 0 old value and 55 new value
+when 2026-12-29 03:05:50.908137 : got 0 old value and 55 new value
+when 2026-12-29 03:05:50.908160 : print  old value and Тихо... new value
+when 2026-12-29 03:06:12.986458 : detected 0 old value and 55 new value
+when 2026-12-29 03:06:13.003340 : got 0 old value and 55 new value
+when 2026-12-29 03:06:13.021100 : print  old value and Тихо... new value
+when 2026-12-29 03:06:13.076128 : detected 0 old value and 55 new value
+when 2026-12-29 03:06:13.084417 : got 0 old value and 55 new value
+when 2026-12-29 03:06:13.084753 : print  old value and Тихо... new value
+when 2026-12-29 03:06:13.236171 : detected 0 old value and 55 new value
+when 2026-12-29 03:06:13.236192 : got 0 old value and 55 new value
+when 2026-12-29 03:06:13.236206 : print  old value and Тихо... new value
+when 2026-12-29 03:07:49.793649 : detected 0 old value and 55 new value
+when 2026-12-29 03:07:49.804595 : got 0 old value and 55 new value
+when 2026-12-29 03:07:49.826977 : print  old value and Тихо... new value
+when 2026-12-29 03:07:49.870777 : detected 0 old value and 55 new value
+when 2026-12-29 03:07:49.871074 : got 0 old value and 55 new value
+when 2026-12-29 03:07:49.871258 : print  old value and Тихо... new value
+when 2026-12-29 03:07:49.963044 : detected 0 old value and 55 new value
+when 2026-12-29 03:07:49.963062 : got 0 old value and 55 new value
+when 2026-12-29 03:07:49.963077 : print  old value and Тихо... new value
+when 2026-12-29 03:10:42.584843 : detected 0 old value and 55 new value
+when 2026-12-29 03:10:42.602113 : got 0 old value and 55 new value
+when 2026-12-29 03:10:42.625180 : print  old value and Тихо... new value
+when 2026-12-29 03:10:42.696209 : detected 0 old value and 55 new value
+when 2026-12-29 03:10:42.703192 : got 0 old value and 55 new value
+when 2026-12-29 03:10:42.703502 : print  old value and Тихо... new value
+when 2026-12-29 03:10:42.818843 : detected 0 old value and 55 new value
+when 2026-12-29 03:10:42.818861 : got 0 old value and 55 new value
+when 2026-12-29 03:10:42.818875 : print  old value and Тихо... new value
+when 2026-12-29 03:11:12.261292 : detected 0 old value and 55 new value
+when 2026-12-29 03:11:12.278536 : got 0 old value and 55 new value
+when 2026-12-29 03:11:12.298754 : print  old value and Тихо... new value
+when 2026-12-29 03:11:12.341081 : detected 0 old value and 55 new value
+when 2026-12-29 03:11:12.341709 : got 0 old value and 55 new value
+when 2026-12-29 03:11:12.341902 : print  old value and Тихо... new value
+when 2026-12-29 03:11:12.420552 : detected 0 old value and 55 new value
+when 2026-12-29 03:11:12.420570 : got 0 old value and 55 new value
+when 2026-12-29 03:11:12.420583 : print  old value and Тихо... new value
+when 2026-12-29 03:12:19.460879 : detected 0 old value and 55 new value
+when 2026-12-29 03:12:19.489526 : got 0 old value and 55 new value
+when 2026-12-29 03:12:19.510062 : print  old value and Тихо... new value
+when 2026-12-29 03:12:19.573243 : detected 0 old value and 55 new value
+when 2026-12-29 03:12:19.573446 : got 0 old value and 55 new value
+when 2026-12-29 03:12:19.573661 : print  old value and Тихо... new value
+when 2026-12-29 03:12:19.658990 : detected 0 old value and 55 new value
+when 2026-12-29 03:12:19.659007 : got 0 old value and 55 new value
+when 2026-12-29 03:12:19.659021 : print  old value and Тихо... new value
+when 2026-12-29 03:12:54.872673 : detected 0 old value and 55 new value
+when 2026-12-29 03:12:54.900954 : got 0 old value and 55 new value
+when 2026-12-29 03:12:54.956828 : print  old value and Тихо... new value
+when 2026-12-29 03:12:55.638879 : detected 0 old value and 55 new value
+when 2026-12-29 03:12:55.642315 : got 0 old value and 55 new value
+when 2026-12-29 03:12:55.643057 : print  old value and Тихо... new value
+when 2026-12-29 03:12:55.784467 : detected 0 old value and 55 new value
+when 2026-12-29 03:12:55.784487 : got 0 old value and 55 new value
+when 2026-12-29 03:12:55.784504 : print  old value and Тихо... new value
+when 2026-12-29 03:13:06.061693 : detected 0 old value and 55 new value
+when 2026-12-29 03:13:06.089757 : got 0 old value and 55 new value
+when 2026-12-29 03:13:06.129773 : print  old value and Тихо... new value
+when 2026-12-29 03:13:06.237592 : detected 0 old value and 55 new value
+when 2026-12-29 03:13:06.246282 : got 0 old value and 55 new value
+when 2026-12-29 03:13:06.260641 : print  old value and Тихо... new value
+when 2026-12-29 03:13:06.573560 : detected 0 old value and 55 new value
+when 2026-12-29 03:13:06.573581 : got 0 old value and 55 new value
+when 2026-12-29 03:13:06.573594 : print  old value and Тихо... new value
+when 2026-12-29 03:13:54.491535 : detected 0 old value and 55 new value
+when 2026-12-29 03:13:54.510159 : got 0 old value and 55 new value
+when 2026-12-29 03:13:54.527527 : print  old value and Тихо... new value
+when 2026-12-29 03:13:54.579431 : detected 0 old value and 55 new value
+when 2026-12-29 03:13:54.581177 : got 0 old value and 55 new value
+when 2026-12-29 03:13:54.581423 : print  old value and Тихо... new value
+when 2026-12-29 03:13:54.661806 : detected 0 old value and 55 new value
+when 2026-12-29 03:13:54.661825 : got 0 old value and 55 new value
+when 2026-12-29 03:13:54.661839 : print  old value and Тихо... new value
+when 2026-12-29 03:14:08.971927 : detected 0 old value and 55 new value
+when 2026-12-29 03:14:09.006604 : got 0 old value and 55 new value
+when 2026-12-29 03:14:09.038143 : print  old value and Тихо... new value
+when 2026-12-29 03:14:09.105667 : detected 0 old value and 55 new value
+when 2026-12-29 03:14:09.105794 : got 0 old value and 55 new value
+when 2026-12-29 03:14:09.106014 : print  old value and Тихо... new value
+when 2026-12-29 03:14:09.205774 : detected 0 old value and 55 new value
+when 2026-12-29 03:14:09.205796 : got 0 old value and 55 new value
+when 2026-12-29 03:14:09.205814 : print  old value and Тихо... new value
+when 2026-12-29 03:14:58.019184 : detected 0 old value and 55 new value
+when 2026-12-29 03:14:58.047077 : got 0 old value and 55 new value
+when 2026-12-29 03:14:58.070034 : print  old value and Тихо... new value
+when 2026-12-29 03:14:58.142893 : detected 0 old value and 55 new value
+when 2026-12-29 03:14:58.150389 : got 0 old value and 55 new value
+when 2026-12-29 03:14:58.151334 : print  old value and Тихо... new value
+when 2026-12-29 03:14:58.253068 : detected 0 old value and 55 new value
+when 2026-12-29 03:14:58.253086 : got 0 old value and 55 new value
+when 2026-12-29 03:14:58.253099 : print  old value and Тихо... new value
+when 2026-12-29 03:15:49.789478 : detected 0 old value and 55 new value
+when 2026-12-29 03:15:49.820600 : got 0 old value and 55 new value
+when 2026-12-29 03:15:49.852208 : print Тихо... old value and Тихо... new value
+when 2026-12-29 03:15:50.161502 : detected 0 old value and 55 new value
+when 2026-12-29 03:15:50.175638 : got 0 old value and 55 new value
+when 2026-12-29 03:15:50.181615 : print Тихо... old value and Тихо... new value
+when 2026-12-29 03:15:50.297047 : detected 0 old value and 55 new value
+when 2026-12-29 03:15:50.297069 : got 0 old value and 55 new value
+when 2026-12-29 03:15:50.297087 : print Тихо... old value and Тихо... new value
+when 2026-12-29 03:16:52.386249 : detected 0 old value and 55 new value
+when 2026-12-29 03:16:52.401863 : got 0 old value and 55 new value
+when 2026-12-29 03:16:52.421740 : print Тихо... old value and Тихо... new value
+when 2026-12-29 03:16:52.467604 : detected 0 old value and 55 new value
+when 2026-12-29 03:16:52.471564 : got 0 old value and 55 new value
+when 2026-12-29 03:16:52.471794 : print Тихо... old value and Тихо... new value
+when 2026-12-29 03:16:52.555317 : detected 0 old value and 55 new value
+when 2026-12-29 03:16:52.555338 : got 0 old value and 55 new value
+when 2026-12-29 03:16:52.555357 : print Тихо... old value and Тихо... new value
+when 2026-12-29 03:17:13.820870 : detected 0 old value and 55 new value
+when 2026-12-29 03:17:13.854435 : got 0 old value and 55 new value
+when 2026-12-29 03:17:13.879636 : print  old value and Тихо... new value
+when 2026-12-29 03:17:13.948146 : detected 0 old value and 55 new value
+when 2026-12-29 03:17:13.953767 : got 0 old value and 55 new value
+when 2026-12-29 03:17:13.954631 : print  old value and Тихо... new value
+when 2026-12-29 03:17:14.056813 : detected 0 old value and 55 new value
+when 2026-12-29 03:17:14.056832 : got 0 old value and 55 new value
+when 2026-12-29 03:17:14.056847 : print  old value and Тихо... new value
+when 2026-12-29 03:18:02.796764 : detected 0 old value and 55 new value
+when 2026-12-29 03:18:02.844807 : got 0 old value and 55 new value
+when 2026-12-29 03:18:02.904298 : print  old value and Тихо... new value
+when 2026-12-29 03:18:03.062392 : detected 0 old value and 55 new value
+when 2026-12-29 03:18:03.063195 : got 0 old value and 55 new value
+when 2026-12-29 03:18:03.063412 : print  old value and Тихо... new value
+when 2026-12-29 03:18:03.206782 : detected 0 old value and 55 new value
+when 2026-12-29 03:18:03.206803 : got 0 old value and 55 new value
+when 2026-12-29 03:18:03.206816 : print  old value and Тихо... new value
+when 2026-12-29 03:21:07.943587 : detected 0 old value and 55 new value
+when 2026-12-29 03:21:07.961352 : got 0 old value and 55 new value
+when 2026-12-29 03:21:07.977744 : print  old value and Тихо... new value
+when 2026-12-29 03:21:08.028225 : detected 0 old value and 55 new value
+when 2026-12-29 03:21:08.030085 : got 0 old value and 55 new value
+when 2026-12-29 03:21:08.030422 : print  old value and Тихо... new value
+when 2026-12-29 03:21:08.114370 : detected 0 old value and 55 new value
+when 2026-12-29 03:21:08.114397 : got 0 old value and 55 new value
+when 2026-12-29 03:21:08.114427 : print  old value and Тихо... new value
+when 2026-12-29 03:23:17.753561 : detected 0 old value and 55 new value
+when 2026-12-29 03:23:17.772582 : got 0 old value and 55 new value
+when 2026-12-29 03:23:17.796457 : print  old value and Тихо... new value
+when 2026-12-29 03:23:17.849417 : detected 0 old value and 55 new value
+when 2026-12-29 03:23:17.865232 : got 0 old value and 55 new value
+when 2026-12-29 03:23:17.867954 : print  old value and Тихо... new value
+when 2026-12-29 03:23:18.013988 : detected 0 old value and 55 new value
+when 2026-12-29 03:23:18.014009 : got 0 old value and 55 new value
+when 2026-12-29 03:23:18.014027 : print  old value and Тихо... new value
+when 2026-12-29 03:32:25.852177 : detected 0 old value and 55 new value
+when 2026-12-29 03:32:25.866438 : got 0 old value and 55 new value
+when 2026-12-29 03:32:25.876879 : print  old value and Тихо... new value
+when 2026-12-29 03:32:25.914146 : detected 0 old value and 55 new value
+when 2026-12-29 03:32:25.917549 : got 0 old value and 55 new value
+when 2026-12-29 03:32:25.917777 : print  old value and Тихо... new value
+when 2026-12-29 03:32:25.993432 : detected 0 old value and 55 new value
+when 2026-12-29 03:32:25.993448 : got 0 old value and 55 new value
+when 2026-12-29 03:32:25.993459 : print  old value and Тихо... new value
+when 2026-12-29 03:32:59.723408 : detected 0 old value and 55 new value
+when 2026-12-29 03:32:59.741048 : got 0 old value and 55 new value
+when 2026-12-29 03:32:59.757075 : print  old value and Тихо... new value
+when 2026-12-29 03:32:59.799609 : detected 0 old value and 55 new value
+when 2026-12-29 03:32:59.801554 : got 0 old value and 55 new value
+when 2026-12-29 03:32:59.801932 : print  old value and Тихо... new value
+when 2026-12-29 03:32:59.901237 : detected 0 old value and 55 new value
+when 2026-12-29 03:32:59.901257 : got 0 old value and 55 new value
+when 2026-12-29 03:32:59.901272 : print  old value and Тихо... new value
+when 2026-12-29 03:35:51.119218 : detected 0 old value and 55 new value
+when 2026-12-29 03:35:51.132967 : got 0 old value and 55 new value
+when 2026-12-29 03:35:51.146365 : print  old value and Тихо... new value
+when 2026-12-29 03:35:51.181069 : detected 0 old value and 55 new value
+when 2026-12-29 03:35:51.182375 : got 0 old value and 55 new value
+when 2026-12-29 03:35:51.182585 : print  old value and Тихо... new value
+when 2026-12-29 03:35:51.252501 : detected 0 old value and 55 new value
+when 2026-12-29 03:35:51.252521 : got 0 old value and 55 new value
+when 2026-12-29 03:35:51.252535 : print  old value and Тихо... new value
+when 2026-12-29 03:37:05.023951 : detected 0 old value and 55 new value
+when 2026-12-29 03:37:05.037164 : got 0 old value and 55 new value
+when 2026-12-29 03:37:05.052769 : print  old value and Тихо... new value
+when 2026-12-29 03:37:05.149862 : detected 0 old value and 55 new value
+when 2026-12-29 03:37:05.153105 : got 0 old value and 55 new value
+when 2026-12-29 03:37:05.156911 : print  old value and Тихо... new value
+when 2026-12-29 03:37:05.228078 : detected 0 old value and 55 new value
+when 2026-12-29 03:37:05.228100 : got 0 old value and 55 new value
+when 2026-12-29 03:37:05.228118 : print  old value and Тихо... new value
+when 2026-12-29 03:38:35.388356 : detected 0 old value and 55 new value
+when 2026-12-29 03:38:35.406286 : got 0 old value and 55 new value
+when 2026-12-29 03:38:35.427131 : print  old value and Тихо... new value
+when 2026-12-29 03:38:35.479591 : detected 0 old value and 55 new value
+when 2026-12-29 03:38:35.479981 : got 0 old value and 55 new value
+when 2026-12-29 03:38:35.480246 : print  old value and Тихо... new value
+when 2026-12-29 03:38:35.571423 : detected 0 old value and 55 new value
+when 2026-12-29 03:38:35.571453 : got 0 old value and 55 new value
+when 2026-12-29 03:38:35.571469 : print  old value and Тихо... new value
+when 2026-12-29 03:39:46.342821 : detected 0 old value and 55 new value
+when 2026-12-29 03:39:46.359509 : got 0 old value and 55 new value
+when 2026-12-29 03:39:46.380784 : print  old value and Тихо... new value
+when 2026-12-29 03:39:46.425713 : detected 0 old value and 55 new value
+when 2026-12-29 03:39:46.432101 : got 0 old value and 55 new value
+when 2026-12-29 03:39:46.432366 : print  old value and Тихо... new value
+when 2026-12-29 03:39:46.633968 : detected 0 old value and 55 new value
+when 2026-12-29 03:39:46.633999 : got 0 old value and 55 new value
+when 2026-12-29 03:39:46.634026 : print  old value and Тихо... new value
+when 2026-12-29 04:18:21.655881 : detected 0 old value and 55 new value
+when 2026-12-29 04:18:21.689313 : got 0 old value and 55 new value
+when 2026-12-29 04:18:21.723598 : print  old value and Шумно!!! new value
+when 2026-12-29 04:18:32.583293 : detected 0 old value and 55 new value
+when 2026-12-29 04:18:32.594088 : got 0 old value and 55 new value
+when 2026-12-29 04:18:32.613833 : print  old value and Тихо... new value
+when 2026-12-29 04:18:32.681448 : detected 0 old value and 55 new value
+when 2026-12-29 04:18:32.683790 : got 0 old value and 55 new value
+when 2026-12-29 04:18:32.684232 : print  old value and Тихо... new value
+when 2026-12-29 04:18:32.798326 : detected 0 old value and 55 new value
+when 2026-12-29 04:18:32.798344 : got 0 old value and 55 new value
+when 2026-12-29 04:18:32.798357 : print  old value and Тихо... new value
+when 2026-12-29 04:25:25.873837 : detected 0 old value and 55 new value
+when 2026-12-29 04:25:25.890116 : got 0 old value and 55 new value
+when 2026-12-29 04:25:25.907998 : print  old value and Тихо... new value
+when 2026-12-29 04:25:25.980768 : detected 0 old value and 55 new value
+when 2026-12-29 04:25:25.982651 : got 0 old value and 55 new value
+when 2026-12-29 04:25:25.983185 : print  old value and Тихо... new value
+when 2026-12-29 04:25:26.066926 : detected 0 old value and 55 new value
+when 2026-12-29 04:25:26.066943 : got 0 old value and 55 new value
+when 2026-12-29 04:25:26.066956 : print  old value and Тихо... new value
+when 2026-12-29 04:25:38.912972 : detected 0 old value and 55 new value
+when 2026-12-29 04:25:38.925604 : got 0 old value and 55 new value
+when 2026-12-29 04:25:38.940183 : print  old value and Тихо... new value
+when 2026-12-29 04:25:38.969457 : detected 0 old value and 55 new value
+when 2026-12-29 04:25:38.970464 : got 0 old value and 55 new value
+when 2026-12-29 04:25:38.970699 : print  old value and Тихо... new value
+when 2026-12-29 04:25:39.048404 : detected 0 old value and 55 new value
+when 2026-12-29 04:25:39.048428 : got 0 old value and 55 new value
+when 2026-12-29 04:25:39.048445 : print  old value and Тихо... new value
+when 2026-12-29 04:26:55.155915 : detected 0 old value and 55 new value
+when 2026-12-29 04:26:55.171545 : got 0 old value and 55 new value
+when 2026-12-29 04:26:55.193079 : print  old value and Тихо... new value
+when 2026-12-29 04:26:55.237548 : detected 0 old value and 55 new value
+when 2026-12-29 04:26:55.244237 : got 0 old value and 55 new value
+when 2026-12-29 04:26:55.244395 : print  old value and Тихо... new value
+when 2026-12-29 04:26:55.375416 : detected 0 old value and 55 new value
+when 2026-12-29 04:26:55.375437 : got 0 old value and 55 new value
+when 2026-12-29 04:26:55.375454 : print  old value and Тихо... new value
+when 2026-12-29 05:28:12.337419 : got 0 old value and 0 new value
+when 2026-12-29 05:28:12.361953 : print  old value and Тихо... new value
+when 2026-12-29 05:29:49.470292 : got 0 old value and 0 new value
+when 2026-12-29 05:29:49.495859 : print  old value and Тихо... new value
+when 2026-12-29 05:30:35.326403 : got 0 old value and 0 new value
+when 2026-12-29 05:30:35.361303 : print  old value and Тихо... new value
+when 2026-12-29 05:32:47.540315 : got 0 old value and 0 new value
+when 2026-12-29 05:32:47.655540 : print  old value and Тихо... new value
+when 2026-12-29 05:33:20.050182 : got 0 old value and 0 new value
+when 2026-12-29 05:33:20.069247 : print  old value and Тихо... new value
+when 2026-12-29 05:34:57.974319 : got 0 old value and 0 new value
+when 2026-12-29 05:34:57.993345 : print  old value and Тихо... new value
+when 2026-12-29 05:43:46.780937 : detected 0 old value and 55 new value
+when 2026-12-29 05:43:46.809842 : got 0 old value and 55 new value
+when 2026-12-29 05:43:46.843004 : print  old value and Шумно!!! new value
+when 2026-12-29 05:45:53.965290 : detected 0 old value and 55 new value
+when 2026-12-29 05:45:53.990355 : got 0 old value and 55 new value
+when 2026-12-29 05:45:54.023370 : print  old value and Шумно!!! new value
+when 2026-12-29 05:52:21.169955 : detected 0 old value and 55 new value
+when 2026-12-29 05:52:21.191554 : got 0 old value and 55 new value
+when 2026-12-29 05:52:21.212601 : print  old value and Шумно!!! new value
