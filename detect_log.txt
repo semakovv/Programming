@@ -2830,3 +2830,6 @@ when 2026-12-29 12:15:47.502523: detected 55 decibels
 when 2026-12-29 12:15:47.552888: detected 0 decibels
 when 2026-12-29 12:15:47.552888: detected 0 decibels
 when 2026-12-29 12:15:47.704865: detected 55 decibels
+when 2026-12-29 14:50:03.269124: detected 55 decibels
+when 2026-12-29 14:59:55.113188: detected 55 decibels
+when 2026-12-29 15:01:05.616461: detected 30 decibels
